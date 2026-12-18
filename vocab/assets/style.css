@@ -424,8 +424,8 @@ tr:last-child td { border-bottom: none; }
 
 /* audio script lines: the guide line wraps above its repeat hint */
 .page-vocab .sc { flex-wrap: wrap; }
-.page-vocab .sc .sc-text { flex: 1 1 0; min-width: 0; }
-.page-vocab .sc .sc-hint { flex: 1 1 100%; padding-left: 59px; }
+.page-vocab .sc .sc-text { flex: 1 1 auto; min-width: 0; }
+.page-vocab .sc .sc-hint { flex: 0 0 100%; padding-left: 59px; }
 .page-vocab .sc-rep .sc-hint { padding-left: 0; }
 
 /* siblings + how to */
