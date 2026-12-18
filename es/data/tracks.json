@@ -1,0 +1,914 @@
+{
+ "site": "https://jennypress.github.io/hangul-tiger/es",
+ "lang": "es",
+ "tracks": [
+  {
+   "id": "hub",
+   "code": "QR 00",
+   "part": "hub",
+   "pages": [
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    127,
+    128,
+    131,
+    132,
+    133,
+    134,
+    136
+   ],
+   "title": "El centro de audio",
+   "glyph": "78",
+   "duration": 37.7
+  },
+  {
+   "id": "a-01",
+   "code": "A-01",
+   "part": "a",
+   "pages": [
+    11,
+    25
+   ],
+   "title": "Diez sonidos, diez formas",
+   "glyph": "ㅏ ㅓ ㅗ ㅜ ㅡ ㅣ ㅑ ㅕ ㅛ ㅠ",
+   "duration": 44.7
+  },
+  {
+   "id": "a-02",
+   "code": "A-02",
+   "part": "a",
+   "pages": [
+    12
+   ],
+   "title": "ㅏ · a",
+   "glyph": "ㅏ",
+   "duration": 25.8
+  },
+  {
+   "id": "a-03",
+   "code": "A-03",
+   "part": "a",
+   "pages": [
+    13
+   ],
+   "title": "ㅓ · eo",
+   "glyph": "ㅓ",
+   "duration": 29.9
+  },
+  {
+   "id": "a-04",
+   "code": "A-04",
+   "part": "a",
+   "pages": [
+    14
+   ],
+   "title": "ㅗ · o",
+   "glyph": "ㅗ",
+   "duration": 28.4
+  },
+  {
+   "id": "a-05",
+   "code": "A-05",
+   "part": "a",
+   "pages": [
+    15
+   ],
+   "title": "ㅜ · u",
+   "glyph": "ㅜ",
+   "duration": 27.2
+  },
+  {
+   "id": "a-06",
+   "code": "A-06",
+   "part": "a",
+   "pages": [
+    16
+   ],
+   "title": "ㅡ · eu",
+   "glyph": "ㅡ",
+   "duration": 24.6
+  },
+  {
+   "id": "a-07",
+   "code": "A-07",
+   "part": "a",
+   "pages": [
+    17
+   ],
+   "title": "ㅣ · i",
+   "glyph": "ㅣ",
+   "duration": 24.7
+  },
+  {
+   "id": "a-08",
+   "code": "A-08",
+   "part": "a",
+   "pages": [
+    18
+   ],
+   "title": "ㅑ · ya",
+   "glyph": "ㅑ",
+   "duration": 24.8
+  },
+  {
+   "id": "a-09",
+   "code": "A-09",
+   "part": "a",
+   "pages": [
+    19
+   ],
+   "title": "ㅕ · yeo",
+   "glyph": "ㅕ",
+   "duration": 25.5
+  },
+  {
+   "id": "a-10",
+   "code": "A-10",
+   "part": "a",
+   "pages": [
+    20
+   ],
+   "title": "ㅛ · yo",
+   "glyph": "ㅛ",
+   "duration": 23.6
+  },
+  {
+   "id": "a-11",
+   "code": "A-11",
+   "part": "a",
+   "pages": [
+    21
+   ],
+   "title": "ㅠ · yu",
+   "glyph": "ㅠ",
+   "duration": 27.0
+  },
+  {
+   "id": "a-12",
+   "code": "A-12",
+   "part": "a",
+   "pages": [
+    22,
+    26
+   ],
+   "title": "La clínica de ㅓ / ㅗ / ㅡ",
+   "glyph": "ㅓ ㅗ ㅡ",
+   "duration": 66.9
+  },
+  {
+   "id": "a-13",
+   "code": "A-13",
+   "part": "a",
+   "pages": [
+    24
+   ],
+   "title": "Primeras sílabas, primeras palabras",
+   "glyph": "가 나 다",
+   "duration": 73.4
+  },
+  {
+   "id": "b-01",
+   "code": "B-01",
+   "part": "b",
+   "pages": [
+    27,
+    47,
+    50
+   ],
+   "title": "Catorce formas",
+   "glyph": "ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅅ ㅇ ㅈ ㅊ ㅋ ㅌ ㅍ ㅎ",
+   "duration": 57.4
+  },
+  {
+   "id": "b-02",
+   "code": "B-02",
+   "part": "b",
+   "pages": [
+    28
+   ],
+   "title": "ㄱ · giyeok",
+   "glyph": "ㄱ",
+   "duration": 29.4
+  },
+  {
+   "id": "b-03",
+   "code": "B-03",
+   "part": "b",
+   "pages": [
+    29
+   ],
+   "title": "ㄴ · nieun",
+   "glyph": "ㄴ",
+   "duration": 29.6
+  },
+  {
+   "id": "b-04",
+   "code": "B-04",
+   "part": "b",
+   "pages": [
+    30
+   ],
+   "title": "ㄷ · digeut",
+   "glyph": "ㄷ",
+   "duration": 29.8
+  },
+  {
+   "id": "b-05",
+   "code": "B-05",
+   "part": "b",
+   "pages": [
+    31
+   ],
+   "title": "ㄹ · rieul",
+   "glyph": "ㄹ",
+   "duration": 28.1
+  },
+  {
+   "id": "b-06",
+   "code": "B-06",
+   "part": "b",
+   "pages": [
+    32
+   ],
+   "title": "ㅁ · mieum",
+   "glyph": "ㅁ",
+   "duration": 29.2
+  },
+  {
+   "id": "b-07",
+   "code": "B-07",
+   "part": "b",
+   "pages": [
+    33
+   ],
+   "title": "ㅂ · bieup",
+   "glyph": "ㅂ",
+   "duration": 28.1
+  },
+  {
+   "id": "b-08",
+   "code": "B-08",
+   "part": "b",
+   "pages": [
+    34
+   ],
+   "title": "ㅅ · siot",
+   "glyph": "ㅅ",
+   "duration": 29.1
+  },
+  {
+   "id": "b-09",
+   "code": "B-09",
+   "part": "b",
+   "pages": [
+    35
+   ],
+   "title": "ㅇ · ieung",
+   "glyph": "ㅇ",
+   "duration": 28.1
+  },
+  {
+   "id": "b-10",
+   "code": "B-10",
+   "part": "b",
+   "pages": [
+    36
+   ],
+   "title": "ㅈ · jieut",
+   "glyph": "ㅈ",
+   "duration": 29.3
+  },
+  {
+   "id": "b-11",
+   "code": "B-11",
+   "part": "b",
+   "pages": [
+    37
+   ],
+   "title": "ㅊ · chieut",
+   "glyph": "ㅊ",
+   "duration": 29.0
+  },
+  {
+   "id": "b-12",
+   "code": "B-12",
+   "part": "b",
+   "pages": [
+    38
+   ],
+   "title": "ㅋ · kieuk",
+   "glyph": "ㅋ",
+   "duration": 30.1
+  },
+  {
+   "id": "b-13",
+   "code": "B-13",
+   "part": "b",
+   "pages": [
+    39
+   ],
+   "title": "ㅌ · tieut",
+   "glyph": "ㅌ",
+   "duration": 28.4
+  },
+  {
+   "id": "b-14",
+   "code": "B-14",
+   "part": "b",
+   "pages": [
+    40
+   ],
+   "title": "ㅍ · pieup",
+   "glyph": "ㅍ",
+   "duration": 27.7
+  },
+  {
+   "id": "b-15",
+   "code": "B-15",
+   "part": "b",
+   "pages": [
+    41
+   ],
+   "title": "ㅎ · hieut",
+   "glyph": "ㅎ",
+   "duration": 29.3
+  },
+  {
+   "id": "b-16",
+   "code": "B-16",
+   "part": "b",
+   "pages": [
+    43,
+    44,
+    48,
+    49
+   ],
+   "title": "Clínica del bloque de sílaba",
+   "glyph": "가 고 안 곰",
+   "duration": 45.8
+  },
+  {
+   "id": "b-17",
+   "code": "B-17",
+   "part": "b",
+   "pages": [
+    45,
+    46
+   ],
+   "title": "Veinte palabras reales",
+   "glyph": "나무 바다 모자",
+   "duration": 80.6
+  },
+  {
+   "id": "c-01",
+   "code": "C-01",
+   "part": "c",
+   "pages": [
+    51,
+    69,
+    70
+   ],
+   "title": "Dobles y pares",
+   "glyph": "ㄲ ㄸ ㅃ ㅆ ㅉ",
+   "duration": 70.1
+  },
+  {
+   "id": "c-02",
+   "code": "C-02",
+   "part": "c",
+   "pages": [
+    52
+   ],
+   "title": "ㄲ · ssanggiyeok",
+   "glyph": "ㄲ",
+   "duration": 28.0
+  },
+  {
+   "id": "c-03",
+   "code": "C-03",
+   "part": "c",
+   "pages": [
+    53
+   ],
+   "title": "ㄸ · ssangdigeut",
+   "glyph": "ㄸ",
+   "duration": 29.3
+  },
+  {
+   "id": "c-04",
+   "code": "C-04",
+   "part": "c",
+   "pages": [
+    54
+   ],
+   "title": "ㅃ · ssangbieup",
+   "glyph": "ㅃ",
+   "duration": 27.3
+  },
+  {
+   "id": "c-05",
+   "code": "C-05",
+   "part": "c",
+   "pages": [
+    55
+   ],
+   "title": "ㅆ · ssangsiot",
+   "glyph": "ㅆ",
+   "duration": 30.9
+  },
+  {
+   "id": "c-06",
+   "code": "C-06",
+   "part": "c",
+   "pages": [
+    56
+   ],
+   "title": "ㅉ · ssangjieut",
+   "glyph": "ㅉ",
+   "duration": 32.3
+  },
+  {
+   "id": "c-07",
+   "code": "C-07",
+   "part": "c",
+   "pages": [
+    57
+   ],
+   "title": "가 / 카 / 까 — la clínica",
+   "glyph": "가 카 까",
+   "duration": 74.0
+  },
+  {
+   "id": "c-08",
+   "code": "C-08",
+   "part": "c",
+   "pages": [
+    58
+   ],
+   "title": "ㅐ / ㅔ",
+   "glyph": "ㅐ ㅔ",
+   "duration": 27.5
+  },
+  {
+   "id": "c-09",
+   "code": "C-09",
+   "part": "c",
+   "pages": [
+    59
+   ],
+   "title": "ㅒ / ㅖ",
+   "glyph": "ㅒ ㅖ",
+   "duration": 28.7
+  },
+  {
+   "id": "c-10",
+   "code": "C-10",
+   "part": "c",
+   "pages": [
+    60
+   ],
+   "title": "ㅘ / ㅙ",
+   "glyph": "ㅘ ㅙ",
+   "duration": 30.2
+  },
+  {
+   "id": "c-11",
+   "code": "C-11",
+   "part": "c",
+   "pages": [
+    61
+   ],
+   "title": "ㅚ · oe",
+   "glyph": "ㅚ",
+   "duration": 24.7
+  },
+  {
+   "id": "c-12",
+   "code": "C-12",
+   "part": "c",
+   "pages": [
+    62
+   ],
+   "title": "ㅝ / ㅞ",
+   "glyph": "ㅝ ㅞ",
+   "duration": 27.6
+  },
+  {
+   "id": "c-13",
+   "code": "C-13",
+   "part": "c",
+   "pages": [
+    63
+   ],
+   "title": "ㅟ · wi",
+   "glyph": "ㅟ",
+   "duration": 26.4
+  },
+  {
+   "id": "c-14",
+   "code": "C-14",
+   "part": "c",
+   "pages": [
+    64
+   ],
+   "title": "ㅢ · ui",
+   "glyph": "ㅢ",
+   "duration": 30.2
+  },
+  {
+   "id": "c-15",
+   "code": "C-15",
+   "part": "c",
+   "pages": [
+    66
+   ],
+   "title": "Amplía la sílaba",
+   "glyph": "까 꺼 꼬 꾸 끄 끼",
+   "duration": 110.1
+  },
+  {
+   "id": "c-16",
+   "code": "C-16",
+   "part": "c",
+   "pages": [
+    67,
+    68
+   ],
+   "title": "Veinte palabras con dobles",
+   "glyph": "빵 아빠 꽃",
+   "duration": 108.2
+  },
+  {
+   "id": "d-01",
+   "code": "D-01",
+   "part": "d",
+   "pages": [
+    71,
+    79,
+    87,
+    90
+   ],
+   "title": "El final de la sílaba",
+   "glyph": "악 안 옷 알 밤 밥 강",
+   "duration": 47.6
+  },
+  {
+   "id": "d-02",
+   "code": "D-02",
+   "part": "d",
+   "pages": [
+    72
+   ],
+   "title": "악 · final /k/",
+   "glyph": "악",
+   "duration": 26.3
+  },
+  {
+   "id": "d-03",
+   "code": "D-03",
+   "part": "d",
+   "pages": [
+    73
+   ],
+   "title": "안 · final /n/",
+   "glyph": "안",
+   "duration": 29.3
+  },
+  {
+   "id": "d-04",
+   "code": "D-04",
+   "part": "d",
+   "pages": [
+    74
+   ],
+   "title": "옷 · final /t/",
+   "glyph": "옷",
+   "duration": 26.2
+  },
+  {
+   "id": "d-05",
+   "code": "D-05",
+   "part": "d",
+   "pages": [
+    75
+   ],
+   "title": "알 · final /l/",
+   "glyph": "알",
+   "duration": 30.0
+  },
+  {
+   "id": "d-06",
+   "code": "D-06",
+   "part": "d",
+   "pages": [
+    76
+   ],
+   "title": "밤 · final /m/",
+   "glyph": "밤",
+   "duration": 28.6
+  },
+  {
+   "id": "d-07",
+   "code": "D-07",
+   "part": "d",
+   "pages": [
+    77
+   ],
+   "title": "밥 · final /p/",
+   "glyph": "밥",
+   "duration": 25.5
+  },
+  {
+   "id": "d-08",
+   "code": "D-08",
+   "part": "d",
+   "pages": [
+    78
+   ],
+   "title": "강 · final /ng/",
+   "glyph": "강",
+   "duration": 28.4
+  },
+  {
+   "id": "d-09",
+   "code": "D-09",
+   "part": "d",
+   "pages": [
+    80,
+    81,
+    88,
+    89
+   ],
+   "title": "Once finales dobles",
+   "glyph": "닭 삶 값",
+   "duration": 79.8
+  },
+  {
+   "id": "d-10",
+   "code": "D-10",
+   "part": "d",
+   "pages": [
+    82,
+    83
+   ],
+   "title": "Enlace: cuando el final pasa a la sílaba siguiente",
+   "glyph": "꽃이 → 꼬치",
+   "duration": 51.1
+  },
+  {
+   "id": "d-11",
+   "code": "D-11",
+   "part": "d",
+   "pages": [
+    84,
+    85,
+    86
+   ],
+   "title": "Veinticinco palabras de la calle coreana",
+   "glyph": "밥 집 옷 꽃 강",
+   "duration": 113.1
+  },
+  {
+   "id": "e-01",
+   "code": "E-01",
+   "part": "e",
+   "pages": [
+    91,
+    99,
+    100,
+    101,
+    102
+   ],
+   "title": "Por qué se mueve el sonido",
+   "glyph": "학교 → 학꾜",
+   "duration": 54.0
+  },
+  {
+   "id": "e-02",
+   "code": "E-02",
+   "part": "e",
+   "pages": [
+    92
+   ],
+   "title": "Tensificación · 경음화",
+   "glyph": "학교 → 학꾜",
+   "duration": 56.6
+  },
+  {
+   "id": "e-03",
+   "code": "E-03",
+   "part": "e",
+   "pages": [
+    93
+   ],
+   "title": "Nasalización · 비음화",
+   "glyph": "입니다 → 임니다",
+   "duration": 79.1
+  },
+  {
+   "id": "e-04",
+   "code": "E-04",
+   "part": "e",
+   "pages": [
+    94
+   ],
+   "title": "Aspiración · 유기음화",
+   "glyph": "좋다 → 조타",
+   "duration": 55.0
+  },
+  {
+   "id": "e-05",
+   "code": "E-05",
+   "part": "e",
+   "pages": [
+    95
+   ],
+   "title": "Palatalización y la ㅎ que desaparece",
+   "glyph": "같이 → 가치",
+   "duration": 59.2
+  },
+  {
+   "id": "e-06",
+   "code": "E-06",
+   "part": "e",
+   "pages": [
+    96
+   ],
+   "title": "Tres reglas que dan el toque final",
+   "glyph": "한여름 → 한녀름",
+   "duration": 84.2
+  },
+  {
+   "id": "e-07",
+   "code": "E-07",
+   "part": "e",
+   "pages": [
+    97,
+    98
+   ],
+   "title": "Doce frases con cambios de sonido",
+   "glyph": "학교에 가요 → 하꾜에 가요",
+   "duration": 99.9
+  },
+  {
+   "id": "f-01",
+   "code": "F-01",
+   "part": "f",
+   "pages": [
+    103,
+    123,
+    124
+   ],
+   "title": "Palabras que puedes usar mañana mismo",
+   "glyph": "안녕하세요",
+   "duration": 56.0
+  },
+  {
+   "id": "f-02",
+   "code": "F-02",
+   "part": "f",
+   "pages": [
+    104,
+    105
+   ],
+   "title": "Saludos y presentarte",
+   "glyph": "안녕하세요",
+   "duration": 69.5
+  },
+  {
+   "id": "f-03",
+   "code": "F-03",
+   "part": "f",
+   "pages": [
+    106,
+    107
+   ],
+   "title": "Palabras de K-pop y K-drama",
+   "glyph": "최애",
+   "duration": 72.8
+  },
+  {
+   "id": "f-04",
+   "code": "F-04",
+   "part": "f",
+   "pages": [
+    108,
+    109
+   ],
+   "title": "En el aeropuerto",
+   "glyph": "공항",
+   "duration": 80.8
+  },
+  {
+   "id": "f-05",
+   "code": "F-05",
+   "part": "f",
+   "pages": [
+    110,
+    111
+   ],
+   "title": "Metro, taxi, direcciones",
+   "glyph": "지하철",
+   "duration": 64.6
+  },
+  {
+   "id": "f-06",
+   "code": "F-06",
+   "part": "f",
+   "pages": [
+    112,
+    113
+   ],
+   "title": "Cafetería y comida callejera",
+   "glyph": "커피",
+   "duration": 74.6
+  },
+  {
+   "id": "f-07",
+   "code": "F-07",
+   "part": "f",
+   "pages": [
+    114,
+    115
+   ],
+   "title": "Tienda de conveniencia y compras",
+   "glyph": "편의점",
+   "duration": 64.4
+  },
+  {
+   "id": "f-08",
+   "code": "F-08",
+   "part": "f",
+   "pages": [
+    116
+   ],
+   "title": "Hotel y wifi",
+   "glyph": "호텔",
+   "duration": 59.8
+  },
+  {
+   "id": "f-09",
+   "code": "F-09",
+   "part": "f",
+   "pages": [
+    117
+   ],
+   "title": "Lugares y letreros",
+   "glyph": "서울",
+   "duration": 56.2
+  },
+  {
+   "id": "f-10",
+   "code": "F-10",
+   "part": "f",
+   "pages": [
+    118
+   ],
+   "title": "Palabras de la cultura coreana",
+   "glyph": "한글",
+   "duration": 50.7
+  },
+  {
+   "id": "f-11",
+   "code": "F-11",
+   "part": "f",
+   "pages": [
+    119,
+    120
+   ],
+   "title": "Números y dinero",
+   "glyph": "일 이 삼",
+   "duration": 81.9
+  },
+  {
+   "id": "f-12",
+   "code": "F-12",
+   "part": "f",
+   "pages": [
+    121,
+    122
+   ],
+   "title": "Lee el letrero y el menú",
+   "glyph": "화장실",
+   "duration": 66.7
+  },
+  {
+   "id": "f-13",
+   "code": "F-13",
+   "part": "f",
+   "pages": [
+    125,
+    126
+   ],
+   "title": "Prueba 6 y el último desafío",
+   "glyph": "저 사람이 진짜 좋아요",
+   "duration": 47.5
+  }
+ ]
+}

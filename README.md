@@ -39,3 +39,11 @@ No frameworks, no build step at runtime, no login, no cookies. `data/tracks.json
 Track text mirrors the printed pages: `assets/hangul-wb/wb/content_letters.py` (43 letter pages) and the page copy of the 136-page interior PDF. Pronunciation brackets follow 표준발음법; romanisation follows the Revised Romanization (국립국어원).
 
 Audio is bilingual: English guidance in an English voice, Korean pronunciation in a Korean voice, joined with pauses for repetition. Scripts live at `sites/hangul-tiger-audio/scripts.json` (readable copies in `sites/hangul-tiger-audio/src/`, original Korean-only scripts kept in `src_kr/`).
+
+## Edición en español
+
+- **Centro de audio (ES):** https://jennypress.github.io/hangul-tiger/es/hub
+- **Regla de URL:** `https://jennypress.github.io/hangul-tiger/es/<track lowercase>` — p. ej. `/es/a-02`, `/es/f-13`
+- Todo vive bajo `es/` (`es/hub/`, `es/a-01 … f-13/`, `es/audio/*.mp3`, `es/assets/`); la edición en inglés de la raíz no cambia.
+- El audio en español usa la misma pronunciación coreana (`ko-kr-podcaster-4`, con `a-03`/`a-04` ya ajustados) y guías habladas en español (`Sulafat`). El texto de las páginas y el guion de audio están en español.
+- Generado por `sites/hangul-tiger-es/` (`scripts_es.py`, `gen_audio_es.py`, `build_site_es.py`).
