@@ -18,14 +18,16 @@ Static website behind the 78 QR codes printed in **《Hangul with the Tiger》**
 | E-01 – E-07 | Part 5 · Sound Change | 91–102 |
 | F-01 – F-13 | Part 6 · Real Words | 103–126 |
 
-Every track lives at `<track>/index.html` so the extensionless QR URL (`…/a-02`) resolves to a 200 OK page on GitHub Pages. Each page carries one MP3 at `audio/<track>.mp3` (Korean voice, `ko-kr-storyteller-9`) with a **Slow 0.75× / Normal 1×** playback toggle, previous/next navigation and a link back to the hub.
+Every track lives at `<track>/index.html` so the extensionless QR URL (`…/a-02`) resolves to a 200 OK page on GitHub Pages. Each page carries one MP3 at `audio/<track>.mp3` with a **Slow 0.75× / Normal 1×** playback toggle, previous/next navigation and a link back to the hub.
+
+**Bilingual audio:** every instruction and explanation is spoken in English (`Aoede`), and only the Korean letters, words and example sentences are spoken in Korean (`ko-kr-storyteller-9`). Each track page lists its full audio script under **What you'll hear** (English guide lines + Korean words/sentences + the repeat list).
 
 ## Structure
 
 ```
 hub/index.html      the Audio Hub (track directory + welcome track)
 a-01 … f-13/        one page per track (QR destination)
-audio/*.mp3         78 narrated tracks (≈51 min total)
+audio/*.mp3         78 narrated tracks (≈59 min total)
 assets/             style.css, app.js, cover, marks, favicon
 404.html            friendly not-found page that redirects known track paths
 ```
@@ -36,4 +38,4 @@ No frameworks, no build step at runtime, no login, no cookies. `data/tracks.json
 
 Track text mirrors the printed pages: `assets/hangul-wb/wb/content_letters.py` (43 letter pages) and the page copy of the 136-page interior PDF. Pronunciation brackets follow 표준발음법; romanisation follows the Revised Romanization (국립국어원).
 
-Audio was generated with an AI Korean voice for pronunciation practice; scripts are kept in the workspace at `sites/hangul-tiger-audio/src/`.
+Audio is bilingual: English guidance in an English voice, Korean pronunciation in a Korean voice, joined with pauses for repetition. Scripts live at `sites/hangul-tiger-audio/scripts.json` (readable copies in `sites/hangul-tiger-audio/src/`, original Korean-only scripts kept in `src_kr/`).

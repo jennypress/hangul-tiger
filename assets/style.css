@@ -278,6 +278,28 @@ tr:last-child td { border-bottom: none; }
 .note.kachi { border-color: var(--orange-2); border-style: dashed; }
 .note.kachi .note-who { color: var(--orange-2); }
 
+/* ------------------------------------------------------------------ audio script */
+.scriptblock { border-left: 5px solid var(--orange); }
+.scriptlist { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 5px; }
+.sc { display: flex; align-items: baseline; gap: 9px; }
+.sc-tag {
+  flex: none; width: 50px; font-size: .6rem; letter-spacing: .1em; text-transform: uppercase;
+  font-weight: 800; color: var(--muted); padding-top: 3px;
+}
+.sc-en .sc-text { color: var(--ink-2); font-size: .95rem; line-height: 1.45; }
+.sc-ko .sc-tag { color: var(--orange-2); }
+.sc-ko .sc-text {
+  font-family: var(--kr); font-size: 1.12rem; font-weight: 700; color: var(--indigo); line-height: 1.42;
+}
+.sc-rep {
+  flex-wrap: wrap; margin-top: 6px; padding: 9px 11px 8px; background: var(--cream);
+  border: 1px dashed var(--orange-2); border-radius: 12px;
+}
+.sc-rep .sc-tag { color: var(--orange-2); padding-top: 5px; }
+.sc-rep .sc-text { font-family: var(--kr); font-size: 1.08rem; font-weight: 700; color: var(--indigo); line-height: 1.5; }
+.sc-word { white-space: nowrap; }
+.sc-hint { flex: 1 1 100%; font-size: .74rem; color: var(--muted); }
+
 /* ------------------------------------------------------------------ pager */
 .pager { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 18px; }
 .pager-link {
