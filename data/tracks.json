@@ -36,7 +36,7 @@
    ],
    "title": "Ten sounds, ten shapes",
    "glyph": "ㅏ ㅓ ㅗ ㅜ ㅡ ㅣ ㅑ ㅕ ㅛ ㅠ",
-   "duration": 48.8
+   "duration": 44.0
   },
   {
    "id": "a-02",
@@ -47,7 +47,7 @@
    ],
    "title": "ㅏ · a",
    "glyph": "ㅏ",
-   "duration": 25.9
+   "duration": 24.4
   },
   {
    "id": "a-03",
@@ -58,7 +58,7 @@
    ],
    "title": "ㅓ · eo",
    "glyph": "ㅓ",
-   "duration": 26.2
+   "duration": 24.9
   },
   {
    "id": "a-04",
@@ -69,7 +69,7 @@
    ],
    "title": "ㅗ · o",
    "glyph": "ㅗ",
-   "duration": 24.6
+   "duration": 24.4
   },
   {
    "id": "a-05",
@@ -80,7 +80,7 @@
    ],
    "title": "ㅜ · u",
    "glyph": "ㅜ",
-   "duration": 26.2
+   "duration": 26.1
   },
   {
    "id": "a-06",
@@ -91,7 +91,7 @@
    ],
    "title": "ㅡ · eu",
    "glyph": "ㅡ",
-   "duration": 26.8
+   "duration": 23.5
   },
   {
    "id": "a-07",
@@ -102,7 +102,7 @@
    ],
    "title": "ㅣ · i",
    "glyph": "ㅣ",
-   "duration": 25.2
+   "duration": 24.7
   },
   {
    "id": "a-08",
@@ -113,7 +113,7 @@
    ],
    "title": "ㅑ · ya",
    "glyph": "ㅑ",
-   "duration": 23.7
+   "duration": 25.3
   },
   {
    "id": "a-09",
@@ -135,7 +135,7 @@
    ],
    "title": "ㅛ · yo",
    "glyph": "ㅛ",
-   "duration": 25.0
+   "duration": 22.8
   },
   {
    "id": "a-11",
@@ -146,7 +146,7 @@
    ],
    "title": "ㅠ · yu",
    "glyph": "ㅠ",
-   "duration": 25.6
+   "duration": 24.8
   },
   {
    "id": "a-12",
@@ -158,7 +158,7 @@
    ],
    "title": "The ㅓ / ㅗ / ㅡ clinic",
    "glyph": "ㅓ ㅗ ㅡ",
-   "duration": 60.0
+   "duration": 62.4
   },
   {
    "id": "a-13",
@@ -169,7 +169,7 @@
    ],
    "title": "First syllables, first words",
    "glyph": "가 나 다",
-   "duration": 66.7
+   "duration": 71.9
   },
   {
    "id": "b-01",
@@ -182,7 +182,7 @@
    ],
    "title": "Fourteen shapes",
    "glyph": "ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅅ ㅇ ㅈ ㅊ ㅋ ㅌ ㅍ ㅎ",
-   "duration": 68.9
+   "duration": 56.3
   },
   {
    "id": "b-02",
@@ -193,7 +193,7 @@
    ],
    "title": "ㄱ · giyeok",
    "glyph": "ㄱ",
-   "duration": 28.8
+   "duration": 29.1
   },
   {
    "id": "b-03",
@@ -204,7 +204,7 @@
    ],
    "title": "ㄴ · nieun",
    "glyph": "ㄴ",
-   "duration": 29.1
+   "duration": 28.7
   },
   {
    "id": "b-04",
@@ -215,7 +215,7 @@
    ],
    "title": "ㄷ · digeut",
    "glyph": "ㄷ",
-   "duration": 28.2
+   "duration": 29.2
   },
   {
    "id": "b-05",
@@ -226,7 +226,7 @@
    ],
    "title": "ㄹ · rieul",
    "glyph": "ㄹ",
-   "duration": 28.4
+   "duration": 27.5
   },
   {
    "id": "b-06",
@@ -237,7 +237,7 @@
    ],
    "title": "ㅁ · mieum",
    "glyph": "ㅁ",
-   "duration": 29.1
+   "duration": 28.6
   },
   {
    "id": "b-07",
@@ -248,7 +248,7 @@
    ],
    "title": "ㅂ · bieup",
    "glyph": "ㅂ",
-   "duration": 27.8
+   "duration": 26.4
   },
   {
    "id": "b-08",
@@ -259,7 +259,7 @@
    ],
    "title": "ㅅ · siot",
    "glyph": "ㅅ",
-   "duration": 28.4
+   "duration": 28.1
   },
   {
    "id": "b-09",
@@ -270,7 +270,7 @@
    ],
    "title": "ㅇ · ieung",
    "glyph": "ㅇ",
-   "duration": 27.3
+   "duration": 26.4
   },
   {
    "id": "b-10",
@@ -281,7 +281,7 @@
    ],
    "title": "ㅈ · jieut",
    "glyph": "ㅈ",
-   "duration": 26.8
+   "duration": 28.2
   },
   {
    "id": "b-11",
@@ -292,7 +292,7 @@
    ],
    "title": "ㅊ · chieut",
    "glyph": "ㅊ",
-   "duration": 25.9
+   "duration": 27.0
   },
   {
    "id": "b-12",
@@ -303,7 +303,7 @@
    ],
    "title": "ㅋ · kieuk",
    "glyph": "ㅋ",
-   "duration": 28.5
+   "duration": 28.8
   },
   {
    "id": "b-13",
@@ -314,7 +314,7 @@
    ],
    "title": "ㅌ · tieut",
    "glyph": "ㅌ",
-   "duration": 27.6
+   "duration": 27.3
   },
   {
    "id": "b-14",
@@ -325,7 +325,7 @@
    ],
    "title": "ㅍ · pieup",
    "glyph": "ㅍ",
-   "duration": 26.3
+   "duration": 26.5
   },
   {
    "id": "b-15",
@@ -336,7 +336,7 @@
    ],
    "title": "ㅎ · hieut",
    "glyph": "ㅎ",
-   "duration": 27.6
+   "duration": 28.4
   },
   {
    "id": "b-16",
@@ -350,7 +350,7 @@
    ],
    "title": "Syllable block clinic",
    "glyph": "가 고 안 곰",
-   "duration": 46.8
+   "duration": 44.7
   },
   {
    "id": "b-17",
@@ -362,7 +362,7 @@
    ],
    "title": "Twenty real words",
    "glyph": "나무 바다 모자",
-   "duration": 80.9
+   "duration": 80.2
   },
   {
    "id": "c-01",
@@ -375,7 +375,7 @@
    ],
    "title": "Doubles and pairs",
    "glyph": "ㄲ ㄸ ㅃ ㅆ ㅉ",
-   "duration": 67.4
+   "duration": 68.2
   },
   {
    "id": "c-02",
@@ -386,7 +386,7 @@
    ],
    "title": "ㄲ · ssanggiyeok",
    "glyph": "ㄲ",
-   "duration": 26.6
+   "duration": 27.5
   },
   {
    "id": "c-03",
@@ -397,7 +397,7 @@
    ],
    "title": "ㄸ · ssangdigeut",
    "glyph": "ㄸ",
-   "duration": 26.4
+   "duration": 27.6
   },
   {
    "id": "c-04",
@@ -408,7 +408,7 @@
    ],
    "title": "ㅃ · ssangbieup",
    "glyph": "ㅃ",
-   "duration": 26.2
+   "duration": 26.8
   },
   {
    "id": "c-05",
@@ -419,7 +419,7 @@
    ],
    "title": "ㅆ · ssangsiot",
    "glyph": "ㅆ",
-   "duration": 31.4
+   "duration": 30.1
   },
   {
    "id": "c-06",
@@ -430,7 +430,7 @@
    ],
    "title": "ㅉ · ssangjieut",
    "glyph": "ㅉ",
-   "duration": 27.8
+   "duration": 31.1
   },
   {
    "id": "c-07",
@@ -441,7 +441,7 @@
    ],
    "title": "가 / 카 / 까 — the clinic",
    "glyph": "가 카 까",
-   "duration": 78.5
+   "duration": 70.7
   },
   {
    "id": "c-08",
@@ -452,7 +452,7 @@
    ],
    "title": "ㅐ / ㅔ",
    "glyph": "ㅐ ㅔ",
-   "duration": 27.3
+   "duration": 26.3
   },
   {
    "id": "c-09",
@@ -463,7 +463,7 @@
    ],
    "title": "ㅒ / ㅖ",
    "glyph": "ㅒ ㅖ",
-   "duration": 26.7
+   "duration": 27.4
   },
   {
    "id": "c-10",
@@ -474,7 +474,7 @@
    ],
    "title": "ㅘ / ㅙ",
    "glyph": "ㅘ ㅙ",
-   "duration": 31.6
+   "duration": 29.4
   },
   {
    "id": "c-11",
@@ -485,7 +485,7 @@
    ],
    "title": "ㅚ · oe",
    "glyph": "ㅚ",
-   "duration": 24.6
+   "duration": 23.6
   },
   {
    "id": "c-12",
@@ -496,7 +496,7 @@
    ],
    "title": "ㅝ / ㅞ",
    "glyph": "ㅝ ㅞ",
-   "duration": 27.6
+   "duration": 26.4
   },
   {
    "id": "c-13",
@@ -507,7 +507,7 @@
    ],
    "title": "ㅟ · wi",
    "glyph": "ㅟ",
-   "duration": 26.7
+   "duration": 23.0
   },
   {
    "id": "c-14",
@@ -518,7 +518,7 @@
    ],
    "title": "ㅢ · ui",
    "glyph": "ㅢ",
-   "duration": 31.0
+   "duration": 30.5
   },
   {
    "id": "c-15",
@@ -529,7 +529,7 @@
    ],
    "title": "Expand the syllable",
    "glyph": "까 꺼 꼬 꾸 끄 끼",
-   "duration": 101.8
+   "duration": 109.8
   },
   {
    "id": "c-16",
@@ -541,7 +541,7 @@
    ],
    "title": "Twenty words with doubles",
    "glyph": "빵 아빠 꽃",
-   "duration": 105.1
+   "duration": 106.9
   },
   {
    "id": "d-01",
@@ -555,7 +555,7 @@
    ],
    "title": "The bottom of the syllable",
    "glyph": "악 안 옷 알 밤 밥 강",
-   "duration": 50.7
+   "duration": 46.0
   },
   {
    "id": "d-02",
@@ -566,7 +566,7 @@
    ],
    "title": "악 · final /k/",
    "glyph": "악",
-   "duration": 24.7
+   "duration": 23.6
   },
   {
    "id": "d-03",
@@ -577,7 +577,7 @@
    ],
    "title": "안 · final /n/",
    "glyph": "안",
-   "duration": 27.1
+   "duration": 28.2
   },
   {
    "id": "d-04",
@@ -588,7 +588,7 @@
    ],
    "title": "옷 · final /t/",
    "glyph": "옷",
-   "duration": 24.3
+   "duration": 24.5
   },
   {
    "id": "d-05",
@@ -599,7 +599,7 @@
    ],
    "title": "알 · final /l/",
    "glyph": "알",
-   "duration": 27.0
+   "duration": 28.2
   },
   {
    "id": "d-06",
@@ -610,7 +610,7 @@
    ],
    "title": "밤 · final /m/",
    "glyph": "밤",
-   "duration": 27.6
+   "duration": 27.5
   },
   {
    "id": "d-07",
@@ -621,7 +621,7 @@
    ],
    "title": "밥 · final /p/",
    "glyph": "밥",
-   "duration": 23.2
+   "duration": 23.3
   },
   {
    "id": "d-08",
@@ -632,7 +632,7 @@
    ],
    "title": "강 · final /ng/",
    "glyph": "강",
-   "duration": 28.9
+   "duration": 27.7
   },
   {
    "id": "d-09",
@@ -646,7 +646,7 @@
    ],
    "title": "Eleven double finals",
    "glyph": "닭 삶 값",
-   "duration": 81.1
+   "duration": 77.7
   },
   {
    "id": "d-10",
@@ -658,7 +658,7 @@
    ],
    "title": "Linking: when the final moves over",
    "glyph": "꽃이 → 꼬치",
-   "duration": 48.7
+   "duration": 49.9
   },
   {
    "id": "d-11",
@@ -671,7 +671,7 @@
    ],
    "title": "Twenty-five words on a Korean street",
    "glyph": "밥 집 옷 꽃 강",
-   "duration": 112.3
+   "duration": 111.9
   },
   {
    "id": "e-01",
@@ -686,7 +686,7 @@
    ],
    "title": "Why the sound moves",
    "glyph": "학교 → 학꾜",
-   "duration": 49.9
+   "duration": 53.3
   },
   {
    "id": "e-02",
@@ -697,7 +697,7 @@
    ],
    "title": "Tensing · 경음화",
    "glyph": "학교 → 학꾜",
-   "duration": 50.8
+   "duration": 54.9
   },
   {
    "id": "e-03",
@@ -708,7 +708,7 @@
    ],
    "title": "Nasalisation · 비음화",
    "glyph": "입니다 → 임니다",
-   "duration": 75.0
+   "duration": 77.3
   },
   {
    "id": "e-04",
@@ -719,7 +719,7 @@
    ],
    "title": "Aspiration · 유기음화",
    "glyph": "좋다 → 조타",
-   "duration": 53.0
+   "duration": 54.1
   },
   {
    "id": "e-05",
@@ -730,7 +730,7 @@
    ],
    "title": "Palatalisation & the disappearing ㅎ",
    "glyph": "같이 → 가치",
-   "duration": 58.2
+   "duration": 59.6
   },
   {
    "id": "e-06",
@@ -741,7 +741,7 @@
    ],
    "title": "Three rules that finish the job",
    "glyph": "한여름 → 한녀름",
-   "duration": 83.8
+   "duration": 82.5
   },
   {
    "id": "e-07",
@@ -753,7 +753,7 @@
    ],
    "title": "Twelve sentences with sound changes",
    "glyph": "학교에 가요 → 하꾜에 가요",
-   "duration": 97.5
+   "duration": 99.6
   },
   {
    "id": "f-01",
@@ -766,7 +766,7 @@
    ],
    "title": "Words you can use tomorrow",
    "glyph": "안녕하세요",
-   "duration": 51.1
+   "duration": 50.2
   },
   {
    "id": "f-02",
@@ -778,7 +778,7 @@
    ],
    "title": "Greetings & introducing yourself",
    "glyph": "안녕하세요",
-   "duration": 73.7
+   "duration": 70.5
   },
   {
    "id": "f-03",
@@ -790,7 +790,7 @@
    ],
    "title": "K-pop & K-drama words",
    "glyph": "최애",
-   "duration": 64.6
+   "duration": 73.4
   },
   {
    "id": "f-04",
@@ -802,7 +802,7 @@
    ],
    "title": "At the airport",
    "glyph": "공항",
-   "duration": 81.0
+   "duration": 78.8
   },
   {
    "id": "f-05",
@@ -814,7 +814,7 @@
    ],
    "title": "Subway, taxi, directions",
    "glyph": "지하철",
-   "duration": 65.0
+   "duration": 64.4
   },
   {
    "id": "f-06",
@@ -826,7 +826,7 @@
    ],
    "title": "Café & street food",
    "glyph": "커피",
-   "duration": 73.7
+   "duration": 73.2
   },
   {
    "id": "f-07",
@@ -838,7 +838,7 @@
    ],
    "title": "Convenience store & shopping",
    "glyph": "편의점",
-   "duration": 77.7
+   "duration": 63.7
   },
   {
    "id": "f-08",
@@ -849,7 +849,7 @@
    ],
    "title": "Hotel & wifi",
    "glyph": "호텔",
-   "duration": 60.8
+   "duration": 59.1
   },
   {
    "id": "f-09",
@@ -860,7 +860,7 @@
    ],
    "title": "Places & signs",
    "glyph": "서울",
-   "duration": 56.7
+   "duration": 55.7
   },
   {
    "id": "f-10",
@@ -871,7 +871,7 @@
    ],
    "title": "K-culture words",
    "glyph": "한글",
-   "duration": 56.4
+   "duration": 50.0
   },
   {
    "id": "f-11",
@@ -883,7 +883,7 @@
    ],
    "title": "Numbers & money",
    "glyph": "일 이 삼",
-   "duration": 87.8
+   "duration": 80.2
   },
   {
    "id": "f-12",
@@ -895,7 +895,7 @@
    ],
    "title": "Read the sign & menu",
    "glyph": "화장실",
-   "duration": 67.8
+   "duration": 66.4
   },
   {
    "id": "f-13",
@@ -907,7 +907,7 @@
    ],
    "title": "Quiz 6 & the last challenge",
    "glyph": "저 사람이 진짜 좋아요",
-   "duration": 45.3
+   "duration": 46.7
   }
  ]
 }

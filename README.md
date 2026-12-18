@@ -20,14 +20,14 @@ Static website behind the 78 QR codes printed in **《Hangul with the Tiger》**
 
 Every track lives at `<track>/index.html` so the extensionless QR URL (`…/a-02`) resolves to a 200 OK page on GitHub Pages. Each page carries one MP3 at `audio/<track>.mp3` with a **Slow 0.75× / Normal 1×** playback toggle, previous/next navigation and a link back to the hub.
 
-**Bilingual audio:** every instruction and explanation is spoken in English (`Aoede`), and only the Korean letters, words and example sentences are spoken in Korean (`ko-kr-storyteller-9`). Each track page lists its full audio script under **What you'll hear** (English guide lines + Korean words/sentences + the repeat list).
+**Bilingual audio:** every instruction and explanation is spoken in English (`Aoede`), and only the Korean letters, words and example sentences are spoken in Korean (`ko-kr-podcaster-4`). Each track page lists its full audio script under **What you'll hear** (English guide lines + Korean words/sentences + the repeat list).
 
 ## Structure
 
 ```
 hub/index.html      the Audio Hub (track directory + welcome track)
 a-01 … f-13/        one page per track (QR destination)
-audio/*.mp3         78 narrated tracks (≈59 min total)
+audio/*.mp3         78 narrated tracks (≈58 min total)
 assets/             style.css, app.js, cover, marks, favicon
 404.html            friendly not-found page that redirects known track paths
 ```
