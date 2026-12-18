@@ -1,0 +1,4477 @@
+{
+ "project": "Korean Everyday Words with the Tiger",
+ "author": "Jenny Press",
+ "series": "Jenny Press Adult Beginner Series · Book Two",
+ "site_base": "https://jennypress.github.io/hangul-tiger/vocab",
+ "hub_url": "https://jennypress.github.io/hangul-tiger/vocab/hub",
+ "hub_audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/hub.mp3",
+ "hub_duration": 34.93,
+ "track_count": 72,
+ "word_count": 576,
+ "tracks": [
+  {
+   "id": "v-01-a",
+   "code": "01-A",
+   "part": 1,
+   "title_en": "Body & Health",
+   "title_ko": "신체 & 건강",
+   "subtitle": "eight everyday words to see, say & write",
+   "page": 9,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-01-a/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-01-a.mp3",
+   "duration": 99.77,
+   "words": [
+    {
+     "hangul": "머리",
+     "romanization": "meo-ri",
+     "english": "head",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w01_01.png"
+    },
+    {
+     "hangul": "얼굴",
+     "romanization": "eol-gul",
+     "english": "face",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w01_02.png"
+    },
+    {
+     "hangul": "눈",
+     "romanization": "nun",
+     "english": "eye",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w01_03.png"
+    },
+    {
+     "hangul": "코",
+     "romanization": "ko",
+     "english": "nose",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w01_04.png"
+    },
+    {
+     "hangul": "입",
+     "romanization": "ip",
+     "english": "mouth",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w01_05.png"
+    },
+    {
+     "hangul": "귀",
+     "romanization": "gwi",
+     "english": "ear",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w01_06.png"
+    },
+    {
+     "hangul": "이",
+     "romanization": "i",
+     "english": "tooth",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w01_07.png"
+    },
+    {
+     "hangul": "혀",
+     "romanization": "hyeo",
+     "english": "tongue",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w01_08.png"
+    }
+   ]
+  },
+  {
+   "id": "v-01-b",
+   "code": "01-B",
+   "part": 1,
+   "title_en": "More Face & Body",
+   "title_ko": "얼굴과 몸",
+   "subtitle": "lips, shoulders, hands and more",
+   "page": 10,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-01-b/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-01-b.mp3",
+   "duration": 101.11,
+   "words": [
+    {
+     "hangul": "입술",
+     "romanization": "ip-sul",
+     "english": "lip",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w01_09.png"
+    },
+    {
+     "hangul": "이마",
+     "romanization": "i-ma",
+     "english": "forehead",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w01_10.png"
+    },
+    {
+     "hangul": "볼",
+     "romanization": "bol",
+     "english": "cheek",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w01_11.png"
+    },
+    {
+     "hangul": "목",
+     "romanization": "mok",
+     "english": "neck",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w01_12.png"
+    },
+    {
+     "hangul": "어깨",
+     "romanization": "eo-kkae",
+     "english": "shoulder",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w01_13.png"
+    },
+    {
+     "hangul": "팔",
+     "romanization": "pal",
+     "english": "arm",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w01_14.png"
+    },
+    {
+     "hangul": "손",
+     "romanization": "son",
+     "english": "hand",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w01_15.png"
+    },
+    {
+     "hangul": "손가락",
+     "romanization": "son-ga-rak",
+     "english": "finger",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w01_16.png"
+    }
+   ]
+  },
+  {
+   "id": "v-01-c",
+   "code": "01-C",
+   "part": 1,
+   "title_en": "Body",
+   "title_ko": "몸",
+   "subtitle": "from chest to toes",
+   "page": 11,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-01-c/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-01-c.mp3",
+   "duration": 101.48,
+   "words": [
+    {
+     "hangul": "가슴",
+     "romanization": "ga-seum",
+     "english": "chest",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w01_17.png"
+    },
+    {
+     "hangul": "배",
+     "romanization": "bae",
+     "english": "stomach",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w01_18.png"
+    },
+    {
+     "hangul": "허리",
+     "romanization": "heo-ri",
+     "english": "waist",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w01_19.png"
+    },
+    {
+     "hangul": "등",
+     "romanization": "deung",
+     "english": "back",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w01_20.png"
+    },
+    {
+     "hangul": "다리",
+     "romanization": "da-ri",
+     "english": "leg",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w01_21.png"
+    },
+    {
+     "hangul": "무릎",
+     "romanization": "mu-reup",
+     "english": "knee",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w01_22.png"
+    },
+    {
+     "hangul": "발",
+     "romanization": "bal",
+     "english": "foot",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w01_23.png"
+    },
+    {
+     "hangul": "발가락",
+     "romanization": "bal-ga-rak",
+     "english": "toe",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w01_24.png"
+    }
+   ]
+  },
+  {
+   "id": "v-01-d",
+   "code": "01-D",
+   "part": 1,
+   "title_en": "Catching a Cold",
+   "title_ko": "감기와 병",
+   "subtitle": "words for when you feel sick",
+   "page": 12,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-01-d/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-01-d.mp3",
+   "duration": 98.93,
+   "words": [
+    {
+     "hangul": "감기",
+     "romanization": "gam-gi",
+     "english": "cold",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w01_25.png"
+    },
+    {
+     "hangul": "열",
+     "romanization": "yeol",
+     "english": "fever",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w01_26.png"
+    },
+    {
+     "hangul": "기침",
+     "romanization": "gi-chim",
+     "english": "cough",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w01_27.png"
+    },
+    {
+     "hangul": "콧물",
+     "romanization": "kon-mul",
+     "english": "runny nose",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w01_28.png"
+    },
+    {
+     "hangul": "두통",
+     "romanization": "du-tong",
+     "english": "headache",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w01_29.png"
+    },
+    {
+     "hangul": "약",
+     "romanization": "yak",
+     "english": "medicine",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w01_30.png"
+    },
+    {
+     "hangul": "병원",
+     "romanization": "byeong-won",
+     "english": "hospital",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w01_31.png"
+    },
+    {
+     "hangul": "의사",
+     "romanization": "ui-sa",
+     "english": "doctor",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w01_32.png"
+    }
+   ]
+  },
+  {
+   "id": "v-01-e",
+   "code": "01-E",
+   "part": 1,
+   "title_en": "At the Clinic",
+   "title_ko": "병원에서",
+   "subtitle": "people and things that help you get better",
+   "page": 13,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-01-e/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-01-e.mp3",
+   "duration": 107.93,
+   "words": [
+    {
+     "hangul": "간호사",
+     "romanization": "gan-ho-sa",
+     "english": "nurse",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w01_33.png"
+    },
+    {
+     "hangul": "주사",
+     "romanization": "ju-sa",
+     "english": "injection",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w01_34.png"
+    },
+    {
+     "hangul": "반창고",
+     "romanization": "ban-chang-go",
+     "english": "bandage",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w01_35.png"
+    },
+    {
+     "hangul": "체온계",
+     "romanization": "che-on-gye",
+     "english": "thermometer",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w01_36.png"
+    },
+    {
+     "hangul": "휴지",
+     "romanization": "hyu-ji",
+     "english": "tissue",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w01_37.png"
+    },
+    {
+     "hangul": "소화제",
+     "romanization": "so-hwa-je",
+     "english": "digestive medicine",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w01_38.png"
+    },
+    {
+     "hangul": "안약",
+     "romanization": "an-yak",
+     "english": "eye drops",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w01_39.png"
+    },
+    {
+     "hangul": "건강",
+     "romanization": "geon-gang",
+     "english": "health",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w01_40.png"
+    }
+   ]
+  },
+  {
+   "id": "v-01-f",
+   "code": "01-F",
+   "part": 1,
+   "title_en": "Staying Healthy",
+   "title_ko": "건강한 생활",
+   "subtitle": "everyday body words and healthy habits",
+   "page": 14,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-01-f/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-01-f.mp3",
+   "duration": 107.12,
+   "words": [
+    {
+     "hangul": "운동",
+     "romanization": "un-dong",
+     "english": "exercise",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w01_41.png"
+    },
+    {
+     "hangul": "잠",
+     "romanization": "jam",
+     "english": "sleep",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w01_42.png"
+    },
+    {
+     "hangul": "땀",
+     "romanization": "ttam",
+     "english": "sweat",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w01_43.png"
+    },
+    {
+     "hangul": "눈물",
+     "romanization": "nun-mul",
+     "english": "tears",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w01_44.png"
+    },
+    {
+     "hangul": "숨",
+     "romanization": "sum",
+     "english": "breath",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w01_45.png"
+    },
+    {
+     "hangul": "심장",
+     "romanization": "sim-jang",
+     "english": "heart",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w01_46.png"
+    },
+    {
+     "hangul": "아프다",
+     "romanization": "a-peu-da",
+     "english": "to hurt, be sick",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w01_47.png"
+    },
+    {
+     "hangul": "피곤",
+     "romanization": "pi-gon",
+     "english": "tired",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w01_48.png"
+    }
+   ]
+  },
+  {
+   "id": "v-02-a",
+   "code": "02-A",
+   "part": 2,
+   "title_en": "Fruits & Vegetables",
+   "title_ko": "과일 & 채소",
+   "subtitle": "eight everyday words to see, say & write",
+   "page": 17,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-02-a/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-02-a.mp3",
+   "duration": 107.52,
+   "words": [
+    {
+     "hangul": "사과",
+     "romanization": "sa-gwa",
+     "english": "apple",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w02_01.png"
+    },
+    {
+     "hangul": "딸기",
+     "romanization": "ttal-gi",
+     "english": "strawberry",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w02_02.png"
+    },
+    {
+     "hangul": "수박",
+     "romanization": "su-bak",
+     "english": "watermelon",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w02_03.png"
+    },
+    {
+     "hangul": "포도",
+     "romanization": "po-do",
+     "english": "grapes",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w02_04.png"
+    },
+    {
+     "hangul": "양파",
+     "romanization": "yang-pa",
+     "english": "onion",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w02_05.png"
+    },
+    {
+     "hangul": "감자",
+     "romanization": "gam-ja",
+     "english": "potato",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w02_06.png"
+    },
+    {
+     "hangul": "마늘",
+     "romanization": "ma-neul",
+     "english": "garlic",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w02_07.png"
+    },
+    {
+     "hangul": "버섯",
+     "romanization": "beo-seot",
+     "english": "mushroom",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w02_08.png"
+    }
+   ]
+  },
+  {
+   "id": "v-02-b",
+   "code": "02-B",
+   "part": 2,
+   "title_en": "Sweet Fruits",
+   "title_ko": "달콤한 과일",
+   "subtitle": "peaches, lemons, cherries and more",
+   "page": 18,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-02-b/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-02-b.mp3",
+   "duration": 107.46,
+   "words": [
+    {
+     "hangul": "복숭아",
+     "romanization": "bok-sung-a",
+     "english": "peach",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w02_09.png"
+    },
+    {
+     "hangul": "레몬",
+     "romanization": "re-mon",
+     "english": "lemon",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w02_10.png"
+    },
+    {
+     "hangul": "체리",
+     "romanization": "che-ri",
+     "english": "cherry",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w02_11.png"
+    },
+    {
+     "hangul": "바나나",
+     "romanization": "ba-na-na",
+     "english": "banana",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w02_12.png"
+    },
+    {
+     "hangul": "배",
+     "romanization": "bae",
+     "english": "pear",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w02_13.png"
+    },
+    {
+     "hangul": "귤",
+     "romanization": "gyul",
+     "english": "tangerine",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w02_14.png"
+    },
+    {
+     "hangul": "망고",
+     "romanization": "mang-go",
+     "english": "mango",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w02_15.png"
+    },
+    {
+     "hangul": "키위",
+     "romanization": "ki-wi",
+     "english": "kiwi",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w02_16.png"
+    }
+   ]
+  },
+  {
+   "id": "v-02-c",
+   "code": "02-C",
+   "part": 2,
+   "title_en": "More Fruits",
+   "title_ko": "과일 더 보기",
+   "subtitle": "plums, berries and tropical fruit",
+   "page": 19,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-02-c/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-02-c.mp3",
+   "duration": 112.79,
+   "words": [
+    {
+     "hangul": "자두",
+     "romanization": "ja-du",
+     "english": "plum",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w02_17.png"
+    },
+    {
+     "hangul": "살구",
+     "romanization": "sal-gu",
+     "english": "apricot",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w02_18.png"
+    },
+    {
+     "hangul": "석류",
+     "romanization": "seong-nyu",
+     "english": "pomegranate",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w02_19.png"
+    },
+    {
+     "hangul": "파인애플",
+     "romanization": "pa-in-ae-peul",
+     "english": "pineapple",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w02_20.png"
+    },
+    {
+     "hangul": "블루베리",
+     "romanization": "beul-lu-be-ri",
+     "english": "blueberry",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w02_21.png"
+    },
+    {
+     "hangul": "아보카도",
+     "romanization": "a-bo-ka-do",
+     "english": "avocado",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w02_22.png"
+    },
+    {
+     "hangul": "코코넛",
+     "romanization": "ko-ko-neot",
+     "english": "coconut",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w02_23.png"
+    },
+    {
+     "hangul": "참외",
+     "romanization": "cha-moe",
+     "english": "Korean melon",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w02_24.png"
+    }
+   ]
+  },
+  {
+   "id": "v-02-d",
+   "code": "02-D",
+   "part": 2,
+   "title_en": "Everyday Vegetables",
+   "title_ko": "채소",
+   "subtitle": "carrots, cabbage and more from the market",
+   "page": 20,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-02-d/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-02-d.mp3",
+   "duration": 105.83,
+   "words": [
+    {
+     "hangul": "당근",
+     "romanization": "dang-geun",
+     "english": "carrot",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w02_25.png"
+    },
+    {
+     "hangul": "오이",
+     "romanization": "o-i",
+     "english": "cucumber",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w02_26.png"
+    },
+    {
+     "hangul": "피망",
+     "romanization": "pi-mang",
+     "english": "bell pepper",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w02_27.png"
+    },
+    {
+     "hangul": "토마토",
+     "romanization": "to-ma-to",
+     "english": "tomato",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w02_28.png"
+    },
+    {
+     "hangul": "배추",
+     "romanization": "bae-chu",
+     "english": "napa cabbage",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w02_29.png"
+    },
+    {
+     "hangul": "브로콜리",
+     "romanization": "beu-ro-kol-li",
+     "english": "broccoli",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w02_30.png"
+    },
+    {
+     "hangul": "옥수수",
+     "romanization": "ok-su-su",
+     "english": "corn",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w02_31.png"
+    },
+    {
+     "hangul": "호박",
+     "romanization": "ho-bak",
+     "english": "pumpkin",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w02_32.png"
+    }
+   ]
+  },
+  {
+   "id": "v-02-e",
+   "code": "02-E",
+   "part": 2,
+   "title_en": "Greens & Roots",
+   "title_ko": "잎채소와 뿌리채소",
+   "subtitle": "leafy greens, radish and spicy peppers",
+   "page": 21,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-02-e/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-02-e.mp3",
+   "duration": 111.91,
+   "words": [
+    {
+     "hangul": "시금치",
+     "romanization": "si-geum-chi",
+     "english": "spinach",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w02_33.png"
+    },
+    {
+     "hangul": "상추",
+     "romanization": "sang-chu",
+     "english": "lettuce",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w02_34.png"
+    },
+    {
+     "hangul": "대파",
+     "romanization": "dae-pa",
+     "english": "green onion",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w02_35.png"
+    },
+    {
+     "hangul": "무",
+     "romanization": "mu",
+     "english": "radish",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w02_36.png"
+    },
+    {
+     "hangul": "고구마",
+     "romanization": "go-gu-ma",
+     "english": "sweet potato",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w02_37.png"
+    },
+    {
+     "hangul": "콩나물",
+     "romanization": "kong-na-mul",
+     "english": "bean sprouts",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w02_38.png"
+    },
+    {
+     "hangul": "가지",
+     "romanization": "ga-ji",
+     "english": "eggplant",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w02_39.png"
+    },
+    {
+     "hangul": "고추",
+     "romanization": "go-chu",
+     "english": "chili pepper",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w02_40.png"
+    }
+   ]
+  },
+  {
+   "id": "v-02-f",
+   "code": "02-F",
+   "part": 2,
+   "title_en": "Herbs & More",
+   "title_ko": "향채와 버섯",
+   "subtitle": "fragrant greens, peppers and mushrooms",
+   "page": 22,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-02-f/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-02-f.mp3",
+   "duration": 109.9,
+   "words": [
+    {
+     "hangul": "깻잎",
+     "romanization": "kkaen-nip",
+     "english": "perilla leaf",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w02_41.png"
+    },
+    {
+     "hangul": "미나리",
+     "romanization": "mi-na-ri",
+     "english": "water parsley",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w02_42.png"
+    },
+    {
+     "hangul": "셀러리",
+     "romanization": "sel-leo-ri",
+     "english": "celery",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w02_43.png"
+    },
+    {
+     "hangul": "양배추",
+     "romanization": "yang-bae-chu",
+     "english": "cabbage",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w02_44.png"
+    },
+    {
+     "hangul": "파프리카",
+     "romanization": "pa-peu-ri-ka",
+     "english": "paprika",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w02_45.png"
+    },
+    {
+     "hangul": "아스파라거스",
+     "romanization": "a-seu-pa-ra-geo-seu",
+     "english": "asparagus",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w02_46.png"
+    },
+    {
+     "hangul": "표고버섯",
+     "romanization": "pyo-go-beo-seot",
+     "english": "shiitake",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w02_47.png"
+    },
+    {
+     "hangul": "감",
+     "romanization": "gam",
+     "english": "persimmon",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w02_48.png"
+    }
+   ]
+  },
+  {
+   "id": "v-03-a",
+   "code": "03-A",
+   "part": 3,
+   "title_en": "Food & Drinks",
+   "title_ko": "음식 & 마실 것",
+   "subtitle": "eight everyday words to see, say & write",
+   "page": 25,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-03-a/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-03-a.mp3",
+   "duration": 101.75,
+   "words": [
+    {
+     "hangul": "밥",
+     "romanization": "bap",
+     "english": "rice, meal",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w03_01.png"
+    },
+    {
+     "hangul": "국",
+     "romanization": "guk",
+     "english": "soup",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w03_02.png"
+    },
+    {
+     "hangul": "김치",
+     "romanization": "gim-chi",
+     "english": "kimchi",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w03_03.png"
+    },
+    {
+     "hangul": "빵",
+     "romanization": "ppang",
+     "english": "bread",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w03_04.png"
+    },
+    {
+     "hangul": "계란",
+     "romanization": "gye-ran",
+     "english": "egg",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w03_05.png"
+    },
+    {
+     "hangul": "고기",
+     "romanization": "go-gi",
+     "english": "meat",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w03_06.png"
+    },
+    {
+     "hangul": "생선",
+     "romanization": "saeng-seon",
+     "english": "fish",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w03_07.png"
+    },
+    {
+     "hangul": "라면",
+     "romanization": "ra-myeon",
+     "english": "ramyeon",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w03_08.png"
+    }
+   ]
+  },
+  {
+   "id": "v-03-b",
+   "code": "03-B",
+   "part": 3,
+   "title_en": "Korean Favorites",
+   "title_ko": "한국 음식",
+   "subtitle": "dishes you will meet on every table",
+   "page": 26,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-03-b/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-03-b.mp3",
+   "duration": 106.86,
+   "words": [
+    {
+     "hangul": "떡볶이",
+     "romanization": "tteok-bokki",
+     "english": "tteokbokki",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w03_09.png"
+    },
+    {
+     "hangul": "비빔밥",
+     "romanization": "bi-bim-bap",
+     "english": "bibimbap",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w03_10.png"
+    },
+    {
+     "hangul": "불고기",
+     "romanization": "bul-go-gi",
+     "english": "bulgogi",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w03_11.png"
+    },
+    {
+     "hangul": "김밥",
+     "romanization": "gim-bap",
+     "english": "gimbap",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w03_12.png"
+    },
+    {
+     "hangul": "만두",
+     "romanization": "man-du",
+     "english": "dumpling",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w03_13.png"
+    },
+    {
+     "hangul": "전",
+     "romanization": "jeon",
+     "english": "Korean pancake",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w03_14.png"
+    },
+    {
+     "hangul": "죽",
+     "romanization": "juk",
+     "english": "porridge",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w03_15.png"
+    },
+    {
+     "hangul": "국수",
+     "romanization": "guk-su",
+     "english": "noodles",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w03_16.png"
+    }
+   ]
+  },
+  {
+   "id": "v-03-c",
+   "code": "03-C",
+   "part": 3,
+   "title_en": "World Favorites",
+   "title_ko": "세계 음식",
+   "subtitle": "foods from around the world",
+   "page": 27,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-03-c/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-03-c.mp3",
+   "duration": 105.49,
+   "words": [
+    {
+     "hangul": "피자",
+     "romanization": "pi-ja",
+     "english": "pizza",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w03_17.png"
+    },
+    {
+     "hangul": "햄버거",
+     "romanization": "haem-beo-geo",
+     "english": "hamburger",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w03_18.png"
+    },
+    {
+     "hangul": "파스타",
+     "romanization": "pa-seu-ta",
+     "english": "pasta",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w03_19.png"
+    },
+    {
+     "hangul": "샌드위치",
+     "romanization": "saen-deu-wi-chi",
+     "english": "sandwich",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w03_20.png"
+    },
+    {
+     "hangul": "스테이크",
+     "romanization": "seu-te-i-keu",
+     "english": "steak",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w03_21.png"
+    },
+    {
+     "hangul": "치킨",
+     "romanization": "chi-kin",
+     "english": "fried chicken",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w03_22.png"
+    },
+    {
+     "hangul": "샐러드",
+     "romanization": "sael-leo-deu",
+     "english": "salad",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w03_23.png"
+    },
+    {
+     "hangul": "수프",
+     "romanization": "su-peu",
+     "english": "soup",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w03_24.png"
+    }
+   ]
+  },
+  {
+   "id": "v-03-d",
+   "code": "03-D",
+   "part": 3,
+   "title_en": "Drinks",
+   "title_ko": "마실 것",
+   "subtitle": "what you sip, gulp and stir",
+   "page": 28,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-03-d/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-03-d.mp3",
+   "duration": 104.74,
+   "words": [
+    {
+     "hangul": "물",
+     "romanization": "mul",
+     "english": "water",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w03_25.png"
+    },
+    {
+     "hangul": "커피",
+     "romanization": "keo-pi",
+     "english": "coffee",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w03_26.png"
+    },
+    {
+     "hangul": "차",
+     "romanization": "cha",
+     "english": "tea",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w03_27.png"
+    },
+    {
+     "hangul": "우유",
+     "romanization": "u-yu",
+     "english": "milk",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w03_28.png"
+    },
+    {
+     "hangul": "주스",
+     "romanization": "ju-seu",
+     "english": "juice",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w03_29.png"
+    },
+    {
+     "hangul": "탄산수",
+     "romanization": "tan-san-su",
+     "english": "sparkling water",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w03_30.png"
+    },
+    {
+     "hangul": "녹차",
+     "romanization": "nok-cha",
+     "english": "green tea",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w03_31.png"
+    },
+    {
+     "hangul": "아이스커피",
+     "romanization": "a-i-seu-keo-pi",
+     "english": "iced coffee",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w03_32.png"
+    }
+   ]
+  },
+  {
+   "id": "v-03-e",
+   "code": "03-E",
+   "part": 3,
+   "title_en": "Seasonings & Snacks",
+   "title_ko": "양념과 간식",
+   "subtitle": "salt, sugar, sauce and treats",
+   "page": 29,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-03-e/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-03-e.mp3",
+   "duration": 108.1,
+   "words": [
+    {
+     "hangul": "소금",
+     "romanization": "so-geum",
+     "english": "salt",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w03_33.png"
+    },
+    {
+     "hangul": "설탕",
+     "romanization": "seol-tang",
+     "english": "sugar",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w03_34.png"
+    },
+    {
+     "hangul": "간장",
+     "romanization": "gan-jang",
+     "english": "soy sauce",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w03_35.png"
+    },
+    {
+     "hangul": "고추장",
+     "romanization": "go-chu-jang",
+     "english": "red pepper paste",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w03_36.png"
+    },
+    {
+     "hangul": "참기름",
+     "romanization": "cham-gi-reum",
+     "english": "sesame oil",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w03_37.png"
+    },
+    {
+     "hangul": "후추",
+     "romanization": "hu-chu",
+     "english": "pepper",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w03_38.png"
+    },
+    {
+     "hangul": "과자",
+     "romanization": "gwa-ja",
+     "english": "snack",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w03_39.png"
+    },
+    {
+     "hangul": "초콜릿",
+     "romanization": "cho-kol-lit",
+     "english": "chocolate",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w03_40.png"
+    }
+   ]
+  },
+  {
+   "id": "v-03-f",
+   "code": "03-F",
+   "part": 3,
+   "title_en": "Sweet Treats",
+   "title_ko": "단 간식",
+   "subtitle": "cakes, candy and cold desserts",
+   "page": 30,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-03-f/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-03-f.mp3",
+   "duration": 100.13,
+   "words": [
+    {
+     "hangul": "케이크",
+     "romanization": "ke-i-keu",
+     "english": "cake",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w03_41.png"
+    },
+    {
+     "hangul": "아이스크림",
+     "romanization": "a-i-seu-keu-rim",
+     "english": "ice cream",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w03_42.png"
+    },
+    {
+     "hangul": "사탕",
+     "romanization": "sa-tang",
+     "english": "candy",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w03_43.png"
+    },
+    {
+     "hangul": "쿠키",
+     "romanization": "ku-ki",
+     "english": "cookie",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w03_44.png"
+    },
+    {
+     "hangul": "젤리",
+     "romanization": "jel-li",
+     "english": "jelly",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w03_45.png"
+    },
+    {
+     "hangul": "도넛",
+     "romanization": "do-neot",
+     "english": "donut",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w03_46.png"
+    },
+    {
+     "hangul": "꿀",
+     "romanization": "kkul",
+     "english": "honey",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w03_47.png"
+    },
+    {
+     "hangul": "요거트",
+     "romanization": "yo-geo-teu",
+     "english": "yogurt",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w03_48.png"
+    }
+   ]
+  },
+  {
+   "id": "v-04-a",
+   "code": "04-A",
+   "part": 4,
+   "title_en": "Kitchen & Dining",
+   "title_ko": "주방 & 식탁",
+   "subtitle": "eight everyday words to see, say & write",
+   "page": 33,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-04-a/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-04-a.mp3",
+   "duration": 107.42,
+   "words": [
+    {
+     "hangul": "냉장고",
+     "romanization": "naeng-jang-go",
+     "english": "refrigerator",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w04_01.png"
+    },
+    {
+     "hangul": "냄비",
+     "romanization": "naem-bi",
+     "english": "pot",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w04_02.png"
+    },
+    {
+     "hangul": "프라이팬",
+     "romanization": "peu-ra-i-paen",
+     "english": "frying pan",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w04_03.png"
+    },
+    {
+     "hangul": "그릇",
+     "romanization": "geu-reut",
+     "english": "bowl",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w04_04.png"
+    },
+    {
+     "hangul": "컵",
+     "romanization": "keop",
+     "english": "cup",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w04_05.png"
+    },
+    {
+     "hangul": "숟가락",
+     "romanization": "sut-ga-rak",
+     "english": "spoon",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w04_06.png"
+    },
+    {
+     "hangul": "젓가락",
+     "romanization": "jeot-ga-rak",
+     "english": "chopsticks",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w04_07.png"
+    },
+    {
+     "hangul": "도마",
+     "romanization": "do-ma",
+     "english": "cutting board",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w04_08.png"
+    }
+   ]
+  },
+  {
+   "id": "v-04-b",
+   "code": "04-B",
+   "part": 4,
+   "title_en": "On the Table",
+   "title_ko": "식탁 위에서",
+   "subtitle": "knives, plates and the dining table",
+   "page": 34,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-04-b/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-04-b.mp3",
+   "duration": 105.73,
+   "words": [
+    {
+     "hangul": "칼",
+     "romanization": "kal",
+     "english": "knife",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w04_09.png"
+    },
+    {
+     "hangul": "가위",
+     "romanization": "ga-wi",
+     "english": "scissors",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w04_10.png"
+    },
+    {
+     "hangul": "주전자",
+     "romanization": "ju-jeon-ja",
+     "english": "kettle",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w04_11.png"
+    },
+    {
+     "hangul": "접시",
+     "romanization": "jeop-si",
+     "english": "plate",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w04_12.png"
+    },
+    {
+     "hangul": "포크",
+     "romanization": "po-keu",
+     "english": "fork",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w04_13.png"
+    },
+    {
+     "hangul": "냅킨",
+     "romanization": "naep-kin",
+     "english": "napkin",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w04_14.png"
+    },
+    {
+     "hangul": "식탁",
+     "romanization": "sik-tak",
+     "english": "dining table",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w04_15.png"
+    },
+    {
+     "hangul": "머그컵",
+     "romanization": "meo-geu-keop",
+     "english": "mug",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w04_16.png"
+    }
+   ]
+  },
+  {
+   "id": "v-04-c",
+   "code": "04-C",
+   "part": 4,
+   "title_en": "Kitchen Machines",
+   "title_ko": "주방 기계",
+   "subtitle": "appliances that cook and heat your food",
+   "page": 35,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-04-c/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-04-c.mp3",
+   "duration": 111.95,
+   "words": [
+    {
+     "hangul": "전자레인지",
+     "romanization": "jeon-ja-re-in-ji",
+     "english": "microwave",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w04_17.png"
+    },
+    {
+     "hangul": "오븐",
+     "romanization": "o-beun",
+     "english": "oven",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w04_18.png"
+    },
+    {
+     "hangul": "가스레인지",
+     "romanization": "ga-seu-re-in-ji",
+     "english": "gas stove",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w04_19.png"
+    },
+    {
+     "hangul": "밥솥",
+     "romanization": "bap-sot",
+     "english": "rice cooker",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w04_20.png"
+    },
+    {
+     "hangul": "믹서기",
+     "romanization": "mik-seo-gi",
+     "english": "blender",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w04_21.png"
+    },
+    {
+     "hangul": "토스터",
+     "romanization": "to-seu-teo",
+     "english": "toaster",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w04_22.png"
+    },
+    {
+     "hangul": "싱크대",
+     "romanization": "sing-keu-dae",
+     "english": "kitchen sink",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w04_23.png"
+    },
+    {
+     "hangul": "찬장",
+     "romanization": "chan-jang",
+     "english": "cupboard",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w04_24.png"
+    }
+   ]
+  },
+  {
+   "id": "v-04-d",
+   "code": "04-D",
+   "part": 4,
+   "title_en": "Cooking Tools",
+   "title_ko": "요리 도구",
+   "subtitle": "ladles, spatulas and other kitchen helpers",
+   "page": 36,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-04-d/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-04-d.mp3",
+   "duration": 114.58,
+   "words": [
+    {
+     "hangul": "수저",
+     "romanization": "su-je",
+     "english": "spoon and chopsticks",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w04_25.png"
+    },
+    {
+     "hangul": "행주",
+     "romanization": "haeng-ju",
+     "english": "dishcloth",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w04_26.png"
+    },
+    {
+     "hangul": "국자",
+     "romanization": "guk-ja",
+     "english": "ladle",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w04_27.png"
+    },
+    {
+     "hangul": "뒤집개",
+     "romanization": "dwi-jip-gae",
+     "english": "spatula",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w04_28.png"
+    },
+    {
+     "hangul": "채칼",
+     "romanization": "chae-kal",
+     "english": "slicer",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w04_29.png"
+    },
+    {
+     "hangul": "깔때기",
+     "romanization": "kkal-ttae-gi",
+     "english": "funnel",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w04_30.png"
+    },
+    {
+     "hangul": "계량컵",
+     "romanization": "gye-ryang-keop",
+     "english": "measuring cup",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w04_31.png"
+    },
+    {
+     "hangul": "밀폐용기",
+     "romanization": "mil-pye-yong-gi",
+     "english": "food container",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w04_32.png"
+    }
+   ]
+  },
+  {
+   "id": "v-04-e",
+   "code": "04-E",
+   "part": 4,
+   "title_en": "Lunchbox & Bottles",
+   "title_ko": "도시락과 물병",
+   "subtitle": "things you pack and carry every day",
+   "page": 37,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-04-e/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-04-e.mp3",
+   "duration": 108.16,
+   "words": [
+    {
+     "hangul": "보온병",
+     "romanization": "bo-on-byeong",
+     "english": "thermos",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w04_33.png"
+    },
+    {
+     "hangul": "얼음",
+     "romanization": "eol-eum",
+     "english": "ice",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w04_34.png"
+    },
+    {
+     "hangul": "얼음틀",
+     "romanization": "eol-eum-teul",
+     "english": "ice tray",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w04_35.png"
+    },
+    {
+     "hangul": "도시락",
+     "romanization": "do-si-rak",
+     "english": "lunch box",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w04_36.png"
+    },
+    {
+     "hangul": "랩",
+     "romanization": "raep",
+     "english": "plastic wrap",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w04_37.png"
+    },
+    {
+     "hangul": "호일",
+     "romanization": "ho-il",
+     "english": "foil",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w04_38.png"
+    },
+    {
+     "hangul": "물병",
+     "romanization": "mul-byeong",
+     "english": "water bottle",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w04_39.png"
+    },
+    {
+     "hangul": "빨대",
+     "romanization": "ppal-dae",
+     "english": "straw",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w04_40.png"
+    }
+   ]
+  },
+  {
+   "id": "v-04-f",
+   "code": "04-F",
+   "part": 4,
+   "title_en": "Kitchen Helpers",
+   "title_ko": "주방 소품",
+   "subtitle": "whisks, scales and soap for washing up",
+   "page": 38,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-04-f/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-04-f.mp3",
+   "duration": 107.3,
+   "words": [
+    {
+     "hangul": "거품기",
+     "romanization": "geo-pum-gi",
+     "english": "whisk",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w04_41.png"
+    },
+    {
+     "hangul": "강판",
+     "romanization": "gang-pan",
+     "english": "grater",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w04_42.png"
+    },
+    {
+     "hangul": "저울",
+     "romanization": "jeo-ul",
+     "english": "scale",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w04_43.png"
+    },
+    {
+     "hangul": "타이머",
+     "romanization": "ta-i-meo",
+     "english": "timer",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w04_44.png"
+    },
+    {
+     "hangul": "앞치마",
+     "romanization": "ap-chi-ma",
+     "english": "apron",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w04_45.png"
+    },
+    {
+     "hangul": "오븐 장갑",
+     "romanization": "o-beun jang-gap",
+     "english": "oven mitt",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w04_46.png"
+    },
+    {
+     "hangul": "수세미",
+     "romanization": "su-se-mi",
+     "english": "dish sponge",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w04_47.png"
+    },
+    {
+     "hangul": "세제",
+     "romanization": "se-je",
+     "english": "dish soap",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w04_48.png"
+    }
+   ]
+  },
+  {
+   "id": "v-05-a",
+   "code": "05-A",
+   "part": 5,
+   "title_en": "Room & Home",
+   "title_ko": "내 방 & 집 안",
+   "subtitle": "eight everyday words to see, say & write",
+   "page": 41,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-05-a/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-05-a.mp3",
+   "duration": 100.99,
+   "words": [
+    {
+     "hangul": "침대",
+     "romanization": "chil-dae",
+     "english": "bed",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w05_01.png"
+    },
+    {
+     "hangul": "베개",
+     "romanization": "be-gae",
+     "english": "pillow",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w05_02.png"
+    },
+    {
+     "hangul": "이불",
+     "romanization": "i-bul",
+     "english": "blanket",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w05_03.png"
+    },
+    {
+     "hangul": "책상",
+     "romanization": "chaek-sang",
+     "english": "desk",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w05_04.png"
+    },
+    {
+     "hangul": "의자",
+     "romanization": "ui-ja",
+     "english": "chair",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w05_05.png"
+    },
+    {
+     "hangul": "거울",
+     "romanization": "geo-ul",
+     "english": "mirror",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w05_06.png"
+    },
+    {
+     "hangul": "창문",
+     "romanization": "chang-mun",
+     "english": "window",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w05_07.png"
+    },
+    {
+     "hangul": "문",
+     "romanization": "mun",
+     "english": "door",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w05_08.png"
+    }
+   ]
+  },
+  {
+   "id": "v-05-b",
+   "code": "05-B",
+   "part": 5,
+   "title_en": "Rooms in the House",
+   "title_ko": "집 안 곳곳",
+   "subtitle": "rooms and parts of every home",
+   "page": 42,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-05-b/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-05-b.mp3",
+   "duration": 107.25,
+   "words": [
+    {
+     "hangul": "방",
+     "romanization": "bang",
+     "english": "room",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w05_09.png"
+    },
+    {
+     "hangul": "거실",
+     "romanization": "geo-sil",
+     "english": "living room",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w05_10.png"
+    },
+    {
+     "hangul": "부엌",
+     "romanization": "bu-eok",
+     "english": "kitchen",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w05_11.png"
+    },
+    {
+     "hangul": "화장실",
+     "romanization": "hwa-jang-sil",
+     "english": "bathroom",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w05_12.png"
+    },
+    {
+     "hangul": "현관",
+     "romanization": "hyeon-gwan",
+     "english": "entrance",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w05_13.png"
+    },
+    {
+     "hangul": "마루",
+     "romanization": "ma-ru",
+     "english": "wooden floor",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w05_14.png"
+    },
+    {
+     "hangul": "벽",
+     "romanization": "byeok",
+     "english": "wall",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w05_15.png"
+    },
+    {
+     "hangul": "천장",
+     "romanization": "cheon-jang",
+     "english": "ceiling",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w05_16.png"
+    }
+   ]
+  },
+  {
+   "id": "v-05-c",
+   "code": "05-C",
+   "part": 5,
+   "title_en": "Furniture & Things",
+   "title_ko": "가구와 소품",
+   "subtitle": "the things that make a room yours",
+   "page": 43,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-05-c/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-05-c.mp3",
+   "duration": 104.08,
+   "words": [
+    {
+     "hangul": "소파",
+     "romanization": "so-pa",
+     "english": "sofa",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w05_17.png"
+    },
+    {
+     "hangul": "텔레비전",
+     "romanization": "tel-le-bi-jeon",
+     "english": "television",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w05_18.png"
+    },
+    {
+     "hangul": "책장",
+     "romanization": "chaek-jang",
+     "english": "bookshelf",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w05_19.png"
+    },
+    {
+     "hangul": "옷장",
+     "romanization": "ot-jang",
+     "english": "closet",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w05_20.png"
+    },
+    {
+     "hangul": "서랍",
+     "romanization": "seo-rap",
+     "english": "drawer",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w05_21.png"
+    },
+    {
+     "hangul": "화분",
+     "romanization": "hwa-bun",
+     "english": "flowerpot",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w05_22.png"
+    },
+    {
+     "hangul": "시계",
+     "romanization": "si-gye",
+     "english": "clock",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w05_23.png"
+    },
+    {
+     "hangul": "전등",
+     "romanization": "jeon-deung",
+     "english": "lamp",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w05_24.png"
+    }
+   ]
+  },
+  {
+   "id": "v-05-d",
+   "code": "05-D",
+   "part": 5,
+   "title_en": "In the Bathroom",
+   "title_ko": "욕실에서",
+   "subtitle": "everyday things for washing up",
+   "page": 44,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-05-d/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-05-d.mp3",
+   "duration": 108.17,
+   "words": [
+    {
+     "hangul": "욕조",
+     "romanization": "yok-jo",
+     "english": "bathtub",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w05_25.png"
+    },
+    {
+     "hangul": "샤워기",
+     "romanization": "sya-wo-gi",
+     "english": "shower",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w05_26.png"
+    },
+    {
+     "hangul": "변기",
+     "romanization": "byeon-gi",
+     "english": "toilet",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w05_27.png"
+    },
+    {
+     "hangul": "세면대",
+     "romanization": "se-myeon-dae",
+     "english": "sink",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w05_28.png"
+    },
+    {
+     "hangul": "수건",
+     "romanization": "su-geon",
+     "english": "towel",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w05_29.png"
+    },
+    {
+     "hangul": "칫솔",
+     "romanization": "chi-sol",
+     "english": "toothbrush",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w05_30.png"
+    },
+    {
+     "hangul": "치약",
+     "romanization": "chi-yak",
+     "english": "toothpaste",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w05_31.png"
+    },
+    {
+     "hangul": "비누",
+     "romanization": "bi-nu",
+     "english": "soap",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w05_32.png"
+    }
+   ]
+  },
+  {
+   "id": "v-05-e",
+   "code": "05-E",
+   "part": 5,
+   "title_en": "Outside the House",
+   "title_ko": "집 밖",
+   "subtitle": "doors, stairs and the front of the house",
+   "page": 45,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-05-e/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-05-e.mp3",
+   "duration": 108.16,
+   "words": [
+    {
+     "hangul": "계단",
+     "romanization": "gye-dan",
+     "english": "stairs",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w05_33.png"
+    },
+    {
+     "hangul": "베란다",
+     "romanization": "be-ran-da",
+     "english": "balcony",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w05_34.png"
+    },
+    {
+     "hangul": "지붕",
+     "romanization": "ji-bung",
+     "english": "roof",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w05_35.png"
+    },
+    {
+     "hangul": "담장",
+     "romanization": "dam-jang",
+     "english": "fence wall",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w05_36.png"
+    },
+    {
+     "hangul": "대문",
+     "romanization": "dae-mun",
+     "english": "gate",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w05_37.png"
+    },
+    {
+     "hangul": "열쇠",
+     "romanization": "yeol-soe",
+     "english": "key",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w05_38.png"
+    },
+    {
+     "hangul": "초인종",
+     "romanization": "cho-in-jong",
+     "english": "doorbell",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w05_39.png"
+    },
+    {
+     "hangul": "우편함",
+     "romanization": "u-pyeon-ham",
+     "english": "mailbox",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w05_40.png"
+    }
+   ]
+  },
+  {
+   "id": "v-05-f",
+   "code": "05-F",
+   "part": 5,
+   "title_en": "Cleaning & Cozy",
+   "title_ko": "청소와 정리",
+   "subtitle": "curtains, cushions and cleaning tools",
+   "page": 46,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-05-f/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-05-f.mp3",
+   "duration": 110.57,
+   "words": [
+    {
+     "hangul": "커튼",
+     "romanization": "keo-teun",
+     "english": "curtain",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w05_41.png"
+    },
+    {
+     "hangul": "양탄자",
+     "romanization": "yang-tan-ja",
+     "english": "rug",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w05_42.png"
+    },
+    {
+     "hangul": "쿠션",
+     "romanization": "ku-syeon",
+     "english": "cushion",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w05_43.png"
+    },
+    {
+     "hangul": "담요",
+     "romanization": "dam-yo",
+     "english": "throw blanket",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w05_44.png"
+    },
+    {
+     "hangul": "자물쇠",
+     "romanization": "ja-mul-soe",
+     "english": "padlock",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w05_45.png"
+    },
+    {
+     "hangul": "청소기",
+     "romanization": "cheong-so-gi",
+     "english": "vacuum cleaner",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w05_46.png"
+    },
+    {
+     "hangul": "쓰레기통",
+     "romanization": "sseu-re-gi-tong",
+     "english": "trash can",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w05_47.png"
+    },
+    {
+     "hangul": "빗자루",
+     "romanization": "bit-ja-ru",
+     "english": "broom",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w05_48.png"
+    }
+   ]
+  },
+  {
+   "id": "v-06-a",
+   "code": "06-A",
+   "part": 6,
+   "title_en": "Clothes & Accessories",
+   "title_ko": "옷 & 패션 소품",
+   "subtitle": "eight everyday words to see, say & write",
+   "page": 49,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-06-a/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-06-a.mp3",
+   "duration": 101.29,
+   "words": [
+    {
+     "hangul": "티셔츠",
+     "romanization": "ti-syeo-cheu",
+     "english": "T-shirt",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w06_01.png"
+    },
+    {
+     "hangul": "바지",
+     "romanization": "ba-ji",
+     "english": "pants",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w06_02.png"
+    },
+    {
+     "hangul": "치마",
+     "romanization": "chi-ma",
+     "english": "skirt",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w06_03.png"
+    },
+    {
+     "hangul": "외투",
+     "romanization": "oe-tu",
+     "english": "coat",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w06_04.png"
+    },
+    {
+     "hangul": "양말",
+     "romanization": "yang-mal",
+     "english": "socks",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w06_05.png"
+    },
+    {
+     "hangul": "신발",
+     "romanization": "sin-bal",
+     "english": "shoes",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w06_06.png"
+    },
+    {
+     "hangul": "모자",
+     "romanization": "mo-ja",
+     "english": "hat",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w06_07.png"
+    },
+    {
+     "hangul": "안경",
+     "romanization": "an-gyeong",
+     "english": "glasses",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w06_08.png"
+    }
+   ]
+  },
+  {
+   "id": "v-06-b",
+   "code": "06-B",
+   "part": 6,
+   "title_en": "Tops & Coats",
+   "title_ko": "윗옷과 겉옷",
+   "subtitle": "shirts, jackets and everything you layer",
+   "page": 50,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-06-b/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-06-b.mp3",
+   "duration": 105.13,
+   "words": [
+    {
+     "hangul": "셔츠",
+     "romanization": "syeo-cheu",
+     "english": "shirt",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w06_09.png"
+    },
+    {
+     "hangul": "블라우스",
+     "romanization": "beul-la-u-seu",
+     "english": "blouse",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w06_10.png"
+    },
+    {
+     "hangul": "원피스",
+     "romanization": "won-pi-seu",
+     "english": "dress",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w06_11.png"
+    },
+    {
+     "hangul": "코트",
+     "romanization": "ko-teu",
+     "english": "coat",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w06_12.png"
+    },
+    {
+     "hangul": "재킷",
+     "romanization": "jae-kit",
+     "english": "jacket",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w06_13.png"
+    },
+    {
+     "hangul": "바람막이",
+     "romanization": "ba-ram-ma-gi",
+     "english": "windbreaker",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w06_14.png"
+    },
+    {
+     "hangul": "조끼",
+     "romanization": "jo-kki",
+     "english": "vest",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w06_15.png"
+    },
+    {
+     "hangul": "후드티",
+     "romanization": "hu-deu-ti",
+     "english": "hoodie",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w06_16.png"
+    }
+   ]
+  },
+  {
+   "id": "v-06-c",
+   "code": "06-C",
+   "part": 6,
+   "title_en": "Pants & Special Clothes",
+   "title_ko": "바지와 특별한 옷",
+   "subtitle": "what you wear for work, sport, sleep and play",
+   "page": 51,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-06-c/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-06-c.mp3",
+   "duration": 105.05,
+   "words": [
+    {
+     "hangul": "청바지",
+     "romanization": "cheong-ba-ji",
+     "english": "jeans",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w06_17.png"
+    },
+    {
+     "hangul": "반바지",
+     "romanization": "ban-ba-ji",
+     "english": "shorts",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w06_18.png"
+    },
+    {
+     "hangul": "운동복",
+     "romanization": "un-dong-bok",
+     "english": "tracksuit",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w06_19.png"
+    },
+    {
+     "hangul": "잠옷",
+     "romanization": "jam-ot",
+     "english": "pajamas",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w06_20.png"
+    },
+    {
+     "hangul": "수영복",
+     "romanization": "su-yeong-bok",
+     "english": "swimsuit",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w06_21.png"
+    },
+    {
+     "hangul": "속옷",
+     "romanization": "sok-ot",
+     "english": "underwear",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w06_22.png"
+    },
+    {
+     "hangul": "내복",
+     "romanization": "nae-bok",
+     "english": "thermal underwear",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w06_23.png"
+    },
+    {
+     "hangul": "정장",
+     "romanization": "jeong-jang",
+     "english": "suit",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w06_24.png"
+    }
+   ]
+  },
+  {
+   "id": "v-06-d",
+   "code": "06-D",
+   "part": 6,
+   "title_en": "Shoes & Feet",
+   "title_ko": "신발",
+   "subtitle": "sneakers, boots and everything for your feet",
+   "page": 52,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-06-d/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-06-d.mp3",
+   "duration": 106.92,
+   "words": [
+    {
+     "hangul": "운동화",
+     "romanization": "un-dong-hwa",
+     "english": "sneakers",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w06_25.png"
+    },
+    {
+     "hangul": "구두",
+     "romanization": "gu-du",
+     "english": "dress shoes",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w06_26.png"
+    },
+    {
+     "hangul": "샌들",
+     "romanization": "saen-deul",
+     "english": "sandals",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w06_27.png"
+    },
+    {
+     "hangul": "슬리퍼",
+     "romanization": "seul-li-peo",
+     "english": "slippers",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w06_28.png"
+    },
+    {
+     "hangul": "부츠",
+     "romanization": "bu-cheu",
+     "english": "boots",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w06_29.png"
+    },
+    {
+     "hangul": "장화",
+     "romanization": "jang-hwa",
+     "english": "rain boots",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w06_30.png"
+    },
+    {
+     "hangul": "신발끈",
+     "romanization": "sin-bal-kkeun",
+     "english": "shoelace",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w06_31.png"
+    },
+    {
+     "hangul": "깔창",
+     "romanization": "kkal-chang",
+     "english": "insole",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w06_32.png"
+    }
+   ]
+  },
+  {
+   "id": "v-06-e",
+   "code": "06-E",
+   "part": 6,
+   "title_en": "Accessories",
+   "title_ko": "액세서리",
+   "subtitle": "bags, belts, scarves and things you carry",
+   "page": 53,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-06-e/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-06-e.mp3",
+   "duration": 103.65,
+   "words": [
+    {
+     "hangul": "가방",
+     "romanization": "ga-bang",
+     "english": "bag",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w06_33.png"
+    },
+    {
+     "hangul": "배낭",
+     "romanization": "bae-nang",
+     "english": "backpack",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w06_34.png"
+    },
+    {
+     "hangul": "지갑",
+     "romanization": "ji-gap",
+     "english": "wallet",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w06_35.png"
+    },
+    {
+     "hangul": "벨트",
+     "romanization": "bel-teu",
+     "english": "belt",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w06_36.png"
+    },
+    {
+     "hangul": "목도리",
+     "romanization": "mok-do-ri",
+     "english": "scarf",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w06_37.png"
+    },
+    {
+     "hangul": "장갑",
+     "romanization": "jang-gap",
+     "english": "gloves",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w06_38.png"
+    },
+    {
+     "hangul": "우산",
+     "romanization": "u-san",
+     "english": "umbrella",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w06_39.png"
+    },
+    {
+     "hangul": "팔찌",
+     "romanization": "pal-jji",
+     "english": "bracelet",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w06_40.png"
+    }
+   ]
+  },
+  {
+   "id": "v-06-f",
+   "code": "06-F",
+   "part": 6,
+   "title_en": "Jewelry & Details",
+   "title_ko": "장신구와 소품",
+   "subtitle": "little things that finish your look",
+   "page": 54,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-06-f/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-06-f.mp3",
+   "duration": 104.55,
+   "words": [
+    {
+     "hangul": "목걸이",
+     "romanization": "mok-geol-i",
+     "english": "necklace",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w06_41.png"
+    },
+    {
+     "hangul": "귀걸이",
+     "romanization": "gwi-geol-i",
+     "english": "earrings",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w06_42.png"
+    },
+    {
+     "hangul": "반지",
+     "romanization": "ban-ji",
+     "english": "ring",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w06_43.png"
+    },
+    {
+     "hangul": "머리핀",
+     "romanization": "meo-ri-pin",
+     "english": "hairpin",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w06_44.png"
+    },
+    {
+     "hangul": "빗",
+     "romanization": "bit",
+     "english": "comb",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w06_45.png"
+    },
+    {
+     "hangul": "선글라스",
+     "romanization": "seon-geul-la-seu",
+     "english": "sunglasses",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w06_46.png"
+    },
+    {
+     "hangul": "넥타이",
+     "romanization": "nek-ta-i",
+     "english": "necktie",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w06_47.png"
+    },
+    {
+     "hangul": "단추",
+     "romanization": "dan-chu",
+     "english": "button",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w06_48.png"
+    }
+   ]
+  },
+  {
+   "id": "v-07-a",
+   "code": "07-A",
+   "part": 7,
+   "title_en": "Family & People",
+   "title_ko": "가족 & 사람",
+   "subtitle": "eight everyday words to see, say & write",
+   "page": 57,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-07-a/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-07-a.mp3",
+   "duration": 109.01,
+   "words": [
+    {
+     "hangul": "엄마",
+     "romanization": "eom-ma",
+     "english": "mom",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w07_01.png"
+    },
+    {
+     "hangul": "아빠",
+     "romanization": "a-ppa",
+     "english": "dad",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w07_02.png"
+    },
+    {
+     "hangul": "할머니",
+     "romanization": "hal-meo-ni",
+     "english": "grandmother",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w07_03.png"
+    },
+    {
+     "hangul": "할아버지",
+     "romanization": "ha-ra-beo-ji",
+     "english": "grandfather",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w07_04.png"
+    },
+    {
+     "hangul": "언니",
+     "romanization": "eon-ni",
+     "english": "older sister",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w07_05.png"
+    },
+    {
+     "hangul": "오빠",
+     "romanization": "o-ppa",
+     "english": "older brother",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w07_06.png"
+    },
+    {
+     "hangul": "동생",
+     "romanization": "dong-saeng",
+     "english": "younger sibling",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w07_07.png"
+    },
+    {
+     "hangul": "누나",
+     "romanization": "nu-na",
+     "english": "older sister",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w07_08.png"
+    }
+   ]
+  },
+  {
+   "id": "v-07-b",
+   "code": "07-B",
+   "part": 7,
+   "title_en": "Siblings & Relatives",
+   "title_ko": "형제와 친척",
+   "subtitle": "brothers, sisters and the wider family",
+   "page": 58,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-07-b/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-07-b.mp3",
+   "duration": 114.15,
+   "words": [
+    {
+     "hangul": "형",
+     "romanization": "hyeong",
+     "english": "older brother",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w07_09.png"
+    },
+    {
+     "hangul": "남동생",
+     "romanization": "nam-dong-saeng",
+     "english": "younger brother",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w07_10.png"
+    },
+    {
+     "hangul": "여동생",
+     "romanization": "yeo-dong-saeng",
+     "english": "younger sister",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w07_11.png"
+    },
+    {
+     "hangul": "삼촌",
+     "romanization": "sam-chon",
+     "english": "uncle",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w07_12.png"
+    },
+    {
+     "hangul": "이모",
+     "romanization": "i-mo",
+     "english": "aunt",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w07_13.png"
+    },
+    {
+     "hangul": "고모",
+     "romanization": "go-mo",
+     "english": "aunt on dad's side",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w07_14.png"
+    },
+    {
+     "hangul": "외삼촌",
+     "romanization": "oe-sam-chon",
+     "english": "uncle on mom's side",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w07_15.png"
+    },
+    {
+     "hangul": "사촌",
+     "romanization": "sa-chon",
+     "english": "cousin",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w07_16.png"
+    }
+   ]
+  },
+  {
+   "id": "v-07-c",
+   "code": "07-C",
+   "part": 7,
+   "title_en": "Family Members",
+   "title_ko": "가족",
+   "subtitle": "the people closest to you",
+   "page": 59,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-07-c/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-07-c.mp3",
+   "duration": 108.4,
+   "words": [
+    {
+     "hangul": "가족",
+     "romanization": "ga-jok",
+     "english": "family",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w07_17.png"
+    },
+    {
+     "hangul": "부모님",
+     "romanization": "bu-mo-nim",
+     "english": "parents",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w07_18.png"
+    },
+    {
+     "hangul": "아들",
+     "romanization": "a-deul",
+     "english": "son",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w07_19.png"
+    },
+    {
+     "hangul": "딸",
+     "romanization": "ttal",
+     "english": "daughter",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w07_20.png"
+    },
+    {
+     "hangul": "남편",
+     "romanization": "nam-pyeon",
+     "english": "husband",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w07_21.png"
+    },
+    {
+     "hangul": "아내",
+     "romanization": "a-nae",
+     "english": "wife",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w07_22.png"
+    },
+    {
+     "hangul": "손자",
+     "romanization": "son-ja",
+     "english": "grandson",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w07_23.png"
+    },
+    {
+     "hangul": "손녀",
+     "romanization": "son-nyeo",
+     "english": "granddaughter",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w07_24.png"
+    }
+   ]
+  },
+  {
+   "id": "v-07-d",
+   "code": "07-D",
+   "part": 7,
+   "title_en": "Friends & School",
+   "title_ko": "친구와 학교",
+   "subtitle": "people you meet every day",
+   "page": 60,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-07-d/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-07-d.mp3",
+   "duration": 106.77,
+   "words": [
+    {
+     "hangul": "친구",
+     "romanization": "chin-gu",
+     "english": "friend",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w07_25.png"
+    },
+    {
+     "hangul": "선생님",
+     "romanization": "seon-saeng-nim",
+     "english": "teacher",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w07_26.png"
+    },
+    {
+     "hangul": "학생",
+     "romanization": "hak-saeng",
+     "english": "student",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w07_27.png"
+    },
+    {
+     "hangul": "아기",
+     "romanization": "a-gi",
+     "english": "baby",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w07_28.png"
+    },
+    {
+     "hangul": "어른",
+     "romanization": "eo-reun",
+     "english": "adult",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w07_29.png"
+    },
+    {
+     "hangul": "아이",
+     "romanization": "a-i",
+     "english": "child",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w07_30.png"
+    },
+    {
+     "hangul": "남자",
+     "romanization": "nam-ja",
+     "english": "man",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w07_31.png"
+    },
+    {
+     "hangul": "여자",
+     "romanization": "yeo-ja",
+     "english": "woman",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w07_32.png"
+    }
+   ]
+  },
+  {
+   "id": "v-07-e",
+   "code": "07-E",
+   "part": 7,
+   "title_en": "People Around Us",
+   "title_ko": "주변 사람들",
+   "subtitle": "neighbors, workers and the people we meet",
+   "page": 61,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-07-e/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-07-e.mp3",
+   "duration": 110.44,
+   "words": [
+    {
+     "hangul": "사람",
+     "romanization": "sa-ram",
+     "english": "person",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w07_33.png"
+    },
+    {
+     "hangul": "이름",
+     "romanization": "i-reum",
+     "english": "name",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w07_34.png"
+    },
+    {
+     "hangul": "이웃",
+     "romanization": "i-ut",
+     "english": "neighbor",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w07_35.png"
+    },
+    {
+     "hangul": "손님",
+     "romanization": "son-nim",
+     "english": "guest, customer",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w07_36.png"
+    },
+    {
+     "hangul": "주인",
+     "romanization": "ju-in",
+     "english": "owner",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w07_37.png"
+    },
+    {
+     "hangul": "직원",
+     "romanization": "jig-won",
+     "english": "employee",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w07_38.png"
+    },
+    {
+     "hangul": "사장님",
+     "romanization": "sa-jang-nim",
+     "english": "boss",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w07_39.png"
+    },
+    {
+     "hangul": "동료",
+     "romanization": "dong-ryo",
+     "english": "colleague",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w07_40.png"
+    }
+   ]
+  },
+  {
+   "id": "v-07-f",
+   "code": "07-F",
+   "part": 7,
+   "title_en": "Special Days & People",
+   "title_ko": "특별한 날과 사람",
+   "subtitle": "weddings, family and friendly faces",
+   "page": 62,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-07-f/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-07-f.mp3",
+   "duration": 109.2,
+   "words": [
+    {
+     "hangul": "부부",
+     "romanization": "bu-bu",
+     "english": "married couple",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w07_41.png"
+    },
+    {
+     "hangul": "형제",
+     "romanization": "hyeong-je",
+     "english": "brothers",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w07_42.png"
+    },
+    {
+     "hangul": "자매",
+     "romanization": "ja-mae",
+     "english": "sisters",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w07_43.png"
+    },
+    {
+     "hangul": "신랑",
+     "romanization": "sin-rang",
+     "english": "bridegroom",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w07_44.png"
+    },
+    {
+     "hangul": "신부",
+     "romanization": "sin-bu",
+     "english": "bride",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w07_45.png"
+    },
+    {
+     "hangul": "아저씨",
+     "romanization": "a-jeo-ssi",
+     "english": "mister",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w07_46.png"
+    },
+    {
+     "hangul": "아주머니",
+     "romanization": "a-ju-meo-ni",
+     "english": "ma'am",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w07_47.png"
+    },
+    {
+     "hangul": "어린이",
+     "romanization": "eo-rin-i",
+     "english": "child",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w07_48.png"
+    }
+   ]
+  },
+  {
+   "id": "v-08-a",
+   "code": "08-A",
+   "part": 8,
+   "title_en": "Time & Weather",
+   "title_ko": "날짜·시간·날씨",
+   "subtitle": "eight everyday words to see, say & write",
+   "page": 65,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-08-a/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-08-a.mp3",
+   "duration": 104.35,
+   "words": [
+    {
+     "hangul": "오늘",
+     "romanization": "o-neul",
+     "english": "today",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w08_01.png"
+    },
+    {
+     "hangul": "내일",
+     "romanization": "nae-il",
+     "english": "tomorrow",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w08_02.png"
+    },
+    {
+     "hangul": "어제",
+     "romanization": "eo-je",
+     "english": "yesterday",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w08_03.png"
+    },
+    {
+     "hangul": "아침",
+     "romanization": "a-chim",
+     "english": "morning",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w08_04.png"
+    },
+    {
+     "hangul": "점심",
+     "romanization": "jeom-sim",
+     "english": "lunch",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w08_05.png"
+    },
+    {
+     "hangul": "저녁",
+     "romanization": "jeo-nyeok",
+     "english": "evening",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w08_06.png"
+    },
+    {
+     "hangul": "밤",
+     "romanization": "bam",
+     "english": "night",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w08_07.png"
+    },
+    {
+     "hangul": "새벽",
+     "romanization": "sae-byeok",
+     "english": "dawn",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w08_08.png"
+    }
+   ]
+  },
+  {
+   "id": "v-08-b",
+   "code": "08-B",
+   "part": 8,
+   "title_en": "Four Seasons & Weekdays",
+   "title_ko": "사계절과 요일",
+   "subtitle": "spring, summer, autumn, winter and the days of the week",
+   "page": 66,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-08-b/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-08-b.mp3",
+   "duration": 112.99,
+   "words": [
+    {
+     "hangul": "봄",
+     "romanization": "bom",
+     "english": "spring",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w08_09.png"
+    },
+    {
+     "hangul": "여름",
+     "romanization": "yeo-reum",
+     "english": "summer",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w08_10.png"
+    },
+    {
+     "hangul": "가을",
+     "romanization": "ga-eul",
+     "english": "autumn",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w08_11.png"
+    },
+    {
+     "hangul": "겨울",
+     "romanization": "gyeo-ul",
+     "english": "winter",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w08_12.png"
+    },
+    {
+     "hangul": "월요일",
+     "romanization": "wo-ryo-il",
+     "english": "Monday",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w08_13.png"
+    },
+    {
+     "hangul": "화요일",
+     "romanization": "hwa-yo-il",
+     "english": "Tuesday",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w08_14.png"
+    },
+    {
+     "hangul": "수요일",
+     "romanization": "su-yo-il",
+     "english": "Wednesday",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w08_15.png"
+    },
+    {
+     "hangul": "목요일",
+     "romanization": "mo-gyo-il",
+     "english": "Thursday",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w08_16.png"
+    }
+   ]
+  },
+  {
+   "id": "v-08-c",
+   "code": "08-C",
+   "part": 8,
+   "title_en": "Days & Parts of the Day",
+   "title_ko": "요일과 하루",
+   "subtitle": "the end of the week and times of the day",
+   "page": 67,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-08-c/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-08-c.mp3",
+   "duration": 105.67,
+   "words": [
+    {
+     "hangul": "금요일",
+     "romanization": "geu-myo-il",
+     "english": "Friday",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w08_17.png"
+    },
+    {
+     "hangul": "토요일",
+     "romanization": "to-yo-il",
+     "english": "Saturday",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w08_18.png"
+    },
+    {
+     "hangul": "일요일",
+     "romanization": "i-ryo-il",
+     "english": "Sunday",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w08_19.png"
+    },
+    {
+     "hangul": "주말",
+     "romanization": "ju-mal",
+     "english": "weekend",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w08_20.png"
+    },
+    {
+     "hangul": "평일",
+     "romanization": "pyeong-il",
+     "english": "weekday",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w08_21.png"
+    },
+    {
+     "hangul": "오전",
+     "romanization": "o-jeon",
+     "english": "morning, a.m.",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w08_22.png"
+    },
+    {
+     "hangul": "오후",
+     "romanization": "o-hu",
+     "english": "afternoon, p.m.",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w08_23.png"
+    },
+    {
+     "hangul": "정오",
+     "romanization": "jeong-o",
+     "english": "noon",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w08_24.png"
+    }
+   ]
+  },
+  {
+   "id": "v-08-d",
+   "code": "08-D",
+   "part": 8,
+   "title_en": "Weather",
+   "title_ko": "날씨",
+   "subtitle": "sun, rain, wind and what the sky brings",
+   "page": 68,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-08-d/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-08-d.mp3",
+   "duration": 102.38,
+   "words": [
+    {
+     "hangul": "날씨",
+     "romanization": "nal-ssi",
+     "english": "weather",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w08_25.png"
+    },
+    {
+     "hangul": "비",
+     "romanization": "bi",
+     "english": "rain",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w08_26.png"
+    },
+    {
+     "hangul": "눈",
+     "romanization": "nun",
+     "english": "snow",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w08_27.png"
+    },
+    {
+     "hangul": "바람",
+     "romanization": "ba-ram",
+     "english": "wind",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w08_28.png"
+    },
+    {
+     "hangul": "구름",
+     "romanization": "gu-reum",
+     "english": "cloud",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w08_29.png"
+    },
+    {
+     "hangul": "맑음",
+     "romanization": "mal-geum",
+     "english": "clear weather",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w08_30.png"
+    },
+    {
+     "hangul": "흐림",
+     "romanization": "heu-rim",
+     "english": "cloudy weather",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w08_31.png"
+    },
+    {
+     "hangul": "무지개",
+     "romanization": "mu-ji-gae",
+     "english": "rainbow",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w08_32.png"
+    }
+   ]
+  },
+  {
+   "id": "v-08-e",
+   "code": "08-E",
+   "part": 8,
+   "title_en": "Heat, Cold & Storms",
+   "title_ko": "더위와 추위",
+   "subtitle": "weather words for every kind of day",
+   "page": 69,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-08-e/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-08-e.mp3",
+   "duration": 107.0,
+   "words": [
+    {
+     "hangul": "기온",
+     "romanization": "gi-on",
+     "english": "temperature",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w08_33.png"
+    },
+    {
+     "hangul": "더위",
+     "romanization": "deo-wi",
+     "english": "heat",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w08_34.png"
+    },
+    {
+     "hangul": "추위",
+     "romanization": "chu-wi",
+     "english": "cold",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w08_35.png"
+    },
+    {
+     "hangul": "장마",
+     "romanization": "jang-ma",
+     "english": "rainy season",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w08_36.png"
+    },
+    {
+     "hangul": "태풍",
+     "romanization": "tae-pung",
+     "english": "typhoon",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w08_37.png"
+    },
+    {
+     "hangul": "안개",
+     "romanization": "an-gae",
+     "english": "fog",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w08_38.png"
+    },
+    {
+     "hangul": "천둥",
+     "romanization": "cheon-dung",
+     "english": "thunder",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w08_39.png"
+    },
+    {
+     "hangul": "번개",
+     "romanization": "beon-gae",
+     "english": "lightning",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w08_40.png"
+    }
+   ]
+  },
+  {
+   "id": "v-08-f",
+   "code": "08-F",
+   "part": 8,
+   "title_en": "Telling the Time",
+   "title_ko": "시간 말하기",
+   "subtitle": "hours, minutes and the days that pass",
+   "page": 70,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-08-f/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-08-f.mp3",
+   "duration": 101.57,
+   "words": [
+    {
+     "hangul": "시",
+     "romanization": "si",
+     "english": "hour, o'clock",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w08_41.png"
+    },
+    {
+     "hangul": "분",
+     "romanization": "bun",
+     "english": "minute",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w08_42.png"
+    },
+    {
+     "hangul": "초",
+     "romanization": "cho",
+     "english": "second",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w08_43.png"
+    },
+    {
+     "hangul": "시간",
+     "romanization": "si-gan",
+     "english": "time",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w08_44.png"
+    },
+    {
+     "hangul": "하루",
+     "romanization": "ha-ru",
+     "english": "day",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w08_45.png"
+    },
+    {
+     "hangul": "주",
+     "romanization": "ju",
+     "english": "week",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w08_46.png"
+    },
+    {
+     "hangul": "달",
+     "romanization": "dal",
+     "english": "month",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w08_47.png"
+    },
+    {
+     "hangul": "년",
+     "romanization": "nyeon",
+     "english": "year",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w08_48.png"
+    }
+   ]
+  },
+  {
+   "id": "v-09-a",
+   "code": "09-A",
+   "part": 9,
+   "title_en": "Colors, Shapes & Opposites",
+   "title_ko": "색깔·모양·반대말",
+   "subtitle": "eight everyday words to see, say & write",
+   "page": 73,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-09-a/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-09-a.mp3",
+   "duration": 106.12,
+   "words": [
+    {
+     "hangul": "빨강",
+     "romanization": "ppal-gang",
+     "english": "red",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w09_01.png"
+    },
+    {
+     "hangul": "파랑",
+     "romanization": "pa-rang",
+     "english": "blue",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w09_02.png"
+    },
+    {
+     "hangul": "노랑",
+     "romanization": "no-rang",
+     "english": "yellow",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w09_03.png"
+    },
+    {
+     "hangul": "초록",
+     "romanization": "cho-rok",
+     "english": "green",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w09_04.png"
+    },
+    {
+     "hangul": "주황",
+     "romanization": "ju-hwang",
+     "english": "orange",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w09_05.png"
+    },
+    {
+     "hangul": "보라",
+     "romanization": "bo-ra",
+     "english": "purple",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w09_06.png"
+    },
+    {
+     "hangul": "하양",
+     "romanization": "ha-yang",
+     "english": "white",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w09_07.png"
+    },
+    {
+     "hangul": "검정",
+     "romanization": "geom-jeong",
+     "english": "black",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w09_08.png"
+    }
+   ]
+  },
+  {
+   "id": "v-09-b",
+   "code": "09-B",
+   "part": 9,
+   "title_en": "More Colors & Shapes",
+   "title_ko": "색깔과 모양",
+   "subtitle": "pink, brown, gray and the first shapes",
+   "page": 74,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-09-b/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-09-b.mp3",
+   "duration": 107.23,
+   "words": [
+    {
+     "hangul": "분홍",
+     "romanization": "bun-hong",
+     "english": "pink",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w09_09.png"
+    },
+    {
+     "hangul": "갈색",
+     "romanization": "gal-saek",
+     "english": "brown",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w09_10.png"
+    },
+    {
+     "hangul": "회색",
+     "romanization": "hoe-saek",
+     "english": "gray",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w09_11.png"
+    },
+    {
+     "hangul": "금색",
+     "romanization": "geum-saek",
+     "english": "gold",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w09_12.png"
+    },
+    {
+     "hangul": "은색",
+     "romanization": "eun-saek",
+     "english": "silver",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w09_13.png"
+    },
+    {
+     "hangul": "동그라미",
+     "romanization": "dong-geu-ra-mi",
+     "english": "circle",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w09_14.png"
+    },
+    {
+     "hangul": "세모",
+     "romanization": "se-mo",
+     "english": "triangle",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w09_15.png"
+    },
+    {
+     "hangul": "네모",
+     "romanization": "ne-mo",
+     "english": "square",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w09_16.png"
+    }
+   ]
+  },
+  {
+   "id": "v-09-c",
+   "code": "09-C",
+   "part": 9,
+   "title_en": "More Shapes",
+   "title_ko": "여러 가지 모양",
+   "subtitle": "stars, hearts and lines",
+   "page": 75,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-09-c/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-09-c.mp3",
+   "duration": 108.19,
+   "words": [
+    {
+     "hangul": "별",
+     "romanization": "byeol",
+     "english": "star",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w09_17.png"
+    },
+    {
+     "hangul": "하트",
+     "romanization": "ha-teu",
+     "english": "heart",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w09_18.png"
+    },
+    {
+     "hangul": "마름모",
+     "romanization": "ma-reum-mo",
+     "english": "diamond",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w09_19.png"
+    },
+    {
+     "hangul": "오각형",
+     "romanization": "o-gak-hyeong",
+     "english": "pentagon",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w09_20.png"
+    },
+    {
+     "hangul": "육각형",
+     "romanization": "yuk-gak-hyeong",
+     "english": "hexagon",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w09_21.png"
+    },
+    {
+     "hangul": "타원",
+     "romanization": "ta-won",
+     "english": "oval",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w09_22.png"
+    },
+    {
+     "hangul": "반원",
+     "romanization": "ban-won",
+     "english": "semicircle",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w09_23.png"
+    },
+    {
+     "hangul": "선",
+     "romanization": "seon",
+     "english": "line",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w09_24.png"
+    }
+   ]
+  },
+  {
+   "id": "v-09-d",
+   "code": "09-D",
+   "part": 9,
+   "title_en": "Big & Small Opposites",
+   "title_ko": "반대말 (1)",
+   "subtitle": "size and height pairs",
+   "page": 76,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-09-d/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-09-d.mp3",
+   "duration": 112.56,
+   "words": [
+    {
+     "hangul": "크다",
+     "romanization": "keu-da",
+     "english": "big",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w09_25.png"
+    },
+    {
+     "hangul": "작다",
+     "romanization": "jak-da",
+     "english": "small",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w09_26.png"
+    },
+    {
+     "hangul": "길다",
+     "romanization": "gil-da",
+     "english": "long",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w09_27.png"
+    },
+    {
+     "hangul": "짧다",
+     "romanization": "jjal-da",
+     "english": "short",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w09_28.png"
+    },
+    {
+     "hangul": "높다",
+     "romanization": "nop-da",
+     "english": "high, tall",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w09_29.png"
+    },
+    {
+     "hangul": "낮다",
+     "romanization": "nat-da",
+     "english": "low",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w09_30.png"
+    },
+    {
+     "hangul": "많다",
+     "romanization": "man-ta",
+     "english": "many",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w09_31.png"
+    },
+    {
+     "hangul": "적다",
+     "romanization": "jeok-da",
+     "english": "few",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w09_32.png"
+    }
+   ]
+  },
+  {
+   "id": "v-09-e",
+   "code": "09-E",
+   "part": 9,
+   "title_en": "Hot/Cold & Fast/Slow",
+   "title_ko": "반대말 (2)",
+   "subtitle": "temperature, speed and weight pairs",
+   "page": 77,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-09-e/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-09-e.mp3",
+   "duration": 108.65,
+   "words": [
+    {
+     "hangul": "뜨겁다",
+     "romanization": "tteu-geop-da",
+     "english": "hot",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w09_33.png"
+    },
+    {
+     "hangul": "차갑다",
+     "romanization": "cha-gap-da",
+     "english": "cold",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w09_34.png"
+    },
+    {
+     "hangul": "빠르다",
+     "romanization": "ppa-reu-da",
+     "english": "fast",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w09_35.png"
+    },
+    {
+     "hangul": "느리다",
+     "romanization": "neu-ri-da",
+     "english": "slow",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w09_36.png"
+    },
+    {
+     "hangul": "무겁다",
+     "romanization": "mu-geop-da",
+     "english": "heavy",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w09_37.png"
+    },
+    {
+     "hangul": "가볍다",
+     "romanization": "ga-byeop-da",
+     "english": "light",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w09_38.png"
+    },
+    {
+     "hangul": "밝다",
+     "romanization": "bak-da",
+     "english": "bright",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w09_39.png"
+    },
+    {
+     "hangul": "어둡다",
+     "romanization": "eo-dup-da",
+     "english": "dark",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w09_40.png"
+    }
+   ]
+  },
+  {
+   "id": "v-09-f",
+   "code": "09-F",
+   "part": 9,
+   "title_en": "Good, Bad & More",
+   "title_ko": "반대말 (3)",
+   "subtitle": "likes, tastes, beauty and new things",
+   "page": 78,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-09-f/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-09-f.mp3",
+   "duration": 115.62,
+   "words": [
+    {
+     "hangul": "좋다",
+     "romanization": "jo-ta",
+     "english": "good",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w09_41.png"
+    },
+    {
+     "hangul": "싫다",
+     "romanization": "sil-ta",
+     "english": "disliked",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w09_42.png"
+    },
+    {
+     "hangul": "맛있다",
+     "romanization": "ma-sit-da",
+     "english": "delicious",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w09_43.png"
+    },
+    {
+     "hangul": "맵다",
+     "romanization": "maep-da",
+     "english": "spicy",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w09_44.png"
+    },
+    {
+     "hangul": "예쁘다",
+     "romanization": "ye-ppeu-da",
+     "english": "pretty",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w09_45.png"
+    },
+    {
+     "hangul": "귀엽다",
+     "romanization": "gwi-yeop-da",
+     "english": "cute",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w09_46.png"
+    },
+    {
+     "hangul": "새것",
+     "romanization": "sae-geot",
+     "english": "new thing",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w09_47.png"
+    },
+    {
+     "hangul": "헌것",
+     "romanization": "heon-geot",
+     "english": "old thing",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w09_48.png"
+    }
+   ]
+  },
+  {
+   "id": "v-10-a",
+   "code": "10-A",
+   "part": 10,
+   "title_en": "Places in Town",
+   "title_ko": "동네 & 장소",
+   "subtitle": "eight everyday words to see, say & write",
+   "page": 81,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-10-a/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-10-a.mp3",
+   "duration": 103.11,
+   "words": [
+    {
+     "hangul": "집",
+     "romanization": "jip",
+     "english": "house, home",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w10_01.png"
+    },
+    {
+     "hangul": "학교",
+     "romanization": "hak-gyo",
+     "english": "school",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w10_02.png"
+    },
+    {
+     "hangul": "회사",
+     "romanization": "hoe-sa",
+     "english": "company, office",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w10_03.png"
+    },
+    {
+     "hangul": "마트",
+     "romanization": "ma-teu",
+     "english": "mart",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w10_04.png"
+    },
+    {
+     "hangul": "편의점",
+     "romanization": "pyeon-ui-jeom",
+     "english": "convenience store",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w10_05.png"
+    },
+    {
+     "hangul": "카페",
+     "romanization": "ka-pe",
+     "english": "cafe",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w10_06.png"
+    },
+    {
+     "hangul": "약국",
+     "romanization": "yak-guk",
+     "english": "pharmacy",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w10_07.png"
+    },
+    {
+     "hangul": "공원",
+     "romanization": "gong-won",
+     "english": "park",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w10_08.png"
+    }
+   ]
+  },
+  {
+   "id": "v-10-b",
+   "code": "10-B",
+   "part": 10,
+   "title_en": "Around the Corner",
+   "title_ko": "골목길 가게들",
+   "subtitle": "the shops and stops in your neighborhood",
+   "page": 82,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-10-b/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-10-b.mp3",
+   "duration": 112.32,
+   "words": [
+    {
+     "hangul": "지하철역",
+     "romanization": "ji-ha-cheol-yeok",
+     "english": "subway station",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w10_09.png"
+    },
+    {
+     "hangul": "버스 정류장",
+     "romanization": "beo-seu jeong-ryu-jang",
+     "english": "bus stop",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w10_10.png"
+    },
+    {
+     "hangul": "은행",
+     "romanization": "eun-haeng",
+     "english": "bank",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w10_11.png"
+    },
+    {
+     "hangul": "우체국",
+     "romanization": "u-che-guk",
+     "english": "post office",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w10_12.png"
+    },
+    {
+     "hangul": "식당",
+     "romanization": "sik-dang",
+     "english": "restaurant",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w10_13.png"
+    },
+    {
+     "hangul": "빵집",
+     "romanization": "ppang-jip",
+     "english": "bakery",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w10_14.png"
+    },
+    {
+     "hangul": "서점",
+     "romanization": "seo-jeom",
+     "english": "bookstore",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w10_15.png"
+    },
+    {
+     "hangul": "세탁소",
+     "romanization": "se-tak-so",
+     "english": "laundry",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w10_16.png"
+    }
+   ]
+  },
+  {
+   "id": "v-10-c",
+   "code": "10-C",
+   "part": 10,
+   "title_en": "Shops & Culture",
+   "title_ko": "가게와 문화 공간",
+   "subtitle": "places for shopping, reading and watching",
+   "page": 83,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-10-c/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-10-c.mp3",
+   "duration": 117.77,
+   "words": [
+    {
+     "hangul": "미용실",
+     "romanization": "mi-yong-sil",
+     "english": "hair salon",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w10_17.png"
+    },
+    {
+     "hangul": "도서관",
+     "romanization": "do-seo-gwan",
+     "english": "library",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w10_18.png"
+    },
+    {
+     "hangul": "영화관",
+     "romanization": "yeong-hwa-gwan",
+     "english": "cinema",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w10_19.png"
+    },
+    {
+     "hangul": "백화점",
+     "romanization": "baek-hwa-jeom",
+     "english": "department store",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w10_20.png"
+    },
+    {
+     "hangul": "시장",
+     "romanization": "si-jang",
+     "english": "market",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w10_21.png"
+    },
+    {
+     "hangul": "슈퍼마켓",
+     "romanization": "syu-peo-ma-ket",
+     "english": "grocery store",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w10_22.png"
+    },
+    {
+     "hangul": "문구점",
+     "romanization": "mun-gu-jeom",
+     "english": "stationery shop",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w10_23.png"
+    },
+    {
+     "hangul": "꽃집",
+     "romanization": "kkot-jip",
+     "english": "flower shop",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w10_24.png"
+    }
+   ]
+  },
+  {
+   "id": "v-10-d",
+   "code": "10-D",
+   "part": 10,
+   "title_en": "Public Places",
+   "title_ko": "공공 장소",
+   "subtitle": "stations, services and big buildings",
+   "page": 84,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-10-d/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-10-d.mp3",
+   "duration": 110.1,
+   "words": [
+    {
+     "hangul": "경찰서",
+     "romanization": "gyeong-chal-seo",
+     "english": "police station",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w10_25.png"
+    },
+    {
+     "hangul": "소방서",
+     "romanization": "so-bang-seo",
+     "english": "fire station",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w10_26.png"
+    },
+    {
+     "hangul": "주유소",
+     "romanization": "ju-yu-so",
+     "english": "gas station",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w10_27.png"
+    },
+    {
+     "hangul": "주차장",
+     "romanization": "ju-cha-jang",
+     "english": "parking lot",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w10_28.png"
+    },
+    {
+     "hangul": "아파트",
+     "romanization": "a-pa-teu",
+     "english": "apartment",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w10_29.png"
+    },
+    {
+     "hangul": "공항",
+     "romanization": "gong-hang",
+     "english": "airport",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w10_30.png"
+    },
+    {
+     "hangul": "기차역",
+     "romanization": "gi-cha-yeok",
+     "english": "train station",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w10_31.png"
+    },
+    {
+     "hangul": "버스터미널",
+     "romanization": "beo-seu-teo-mi-neol",
+     "english": "bus terminal",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w10_32.png"
+    }
+   ]
+  },
+  {
+   "id": "v-10-e",
+   "code": "10-E",
+   "part": 10,
+   "title_en": "On the Street",
+   "title_ko": "거리",
+   "subtitle": "roads, crossings and buildings",
+   "page": 85,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-10-e/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-10-e.mp3",
+   "duration": 105.0,
+   "words": [
+    {
+     "hangul": "길",
+     "romanization": "gil",
+     "english": "road, way",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w10_33.png"
+    },
+    {
+     "hangul": "골목",
+     "romanization": "gol-mok",
+     "english": "alley",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w10_34.png"
+    },
+    {
+     "hangul": "인도",
+     "romanization": "in-do",
+     "english": "sidewalk",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w10_35.png"
+    },
+    {
+     "hangul": "육교",
+     "romanization": "yuk-gyo",
+     "english": "overpass",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w10_36.png"
+    },
+    {
+     "hangul": "횡단보도",
+     "romanization": "hoeng-dan-bo-do",
+     "english": "crosswalk",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w10_37.png"
+    },
+    {
+     "hangul": "신호등",
+     "romanization": "sin-ho-deung",
+     "english": "traffic light",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w10_38.png"
+    },
+    {
+     "hangul": "가게",
+     "romanization": "ga-ge",
+     "english": "shop",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w10_39.png"
+    },
+    {
+     "hangul": "건물",
+     "romanization": "geon-mul",
+     "english": "building",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w10_40.png"
+    }
+   ]
+  },
+  {
+   "id": "v-10-f",
+   "code": "10-F",
+   "part": 10,
+   "title_en": "Getting Around",
+   "title_ko": "교통과 동네",
+   "subtitle": "buses, trains and places to play",
+   "page": 86,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-10-f/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-10-f.mp3",
+   "duration": 105.88,
+   "words": [
+    {
+     "hangul": "버스",
+     "romanization": "beo-seu",
+     "english": "bus",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w10_41.png"
+    },
+    {
+     "hangul": "지하철",
+     "romanization": "ji-ha-cheol",
+     "english": "subway",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w10_42.png"
+    },
+    {
+     "hangul": "택시",
+     "romanization": "taek-si",
+     "english": "taxi",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w10_43.png"
+    },
+    {
+     "hangul": "기차",
+     "romanization": "gi-cha",
+     "english": "train",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w10_44.png"
+    },
+    {
+     "hangul": "비행기",
+     "romanization": "bi-haeng-gi",
+     "english": "airplane",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w10_45.png"
+    },
+    {
+     "hangul": "자전거",
+     "romanization": "ja-jeon-geo",
+     "english": "bicycle",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w10_46.png"
+    },
+    {
+     "hangul": "놀이터",
+     "romanization": "no-i-teo",
+     "english": "playground",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w10_47.png"
+    },
+    {
+     "hangul": "도시",
+     "romanization": "do-si",
+     "english": "city",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w10_48.png"
+    }
+   ]
+  },
+  {
+   "id": "v-11-a",
+   "code": "11-A",
+   "part": 11,
+   "title_en": "Animals & Nature",
+   "title_ko": "동물 & 자연",
+   "subtitle": "eight everyday words to see, say & write",
+   "page": 89,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-11-a/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-11-a.mp3",
+   "duration": 107.98,
+   "words": [
+    {
+     "hangul": "강아지",
+     "romanization": "gang-a-ji",
+     "english": "puppy, dog",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w11_01.png"
+    },
+    {
+     "hangul": "고양이",
+     "romanization": "go-yang-i",
+     "english": "cat",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w11_02.png"
+    },
+    {
+     "hangul": "호랑이",
+     "romanization": "ho-rang-i",
+     "english": "tiger",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w11_03.png"
+    },
+    {
+     "hangul": "까치",
+     "romanization": "kka-chi",
+     "english": "magpie",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w11_04.png"
+    },
+    {
+     "hangul": "새",
+     "romanization": "sae",
+     "english": "bird",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w11_05.png"
+    },
+    {
+     "hangul": "물고기",
+     "romanization": "mul-go-gi",
+     "english": "fish",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w11_06.png"
+    },
+    {
+     "hangul": "토끼",
+     "romanization": "to-kki",
+     "english": "rabbit",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w11_07.png"
+    },
+    {
+     "hangul": "곰",
+     "romanization": "gom",
+     "english": "bear",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w11_08.png"
+    }
+   ]
+  },
+  {
+   "id": "v-11-b",
+   "code": "11-B",
+   "part": 11,
+   "title_en": "Wild Animals",
+   "title_ko": "야생 동물",
+   "subtitle": "animals from the forest and the savanna",
+   "page": 90,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-11-b/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-11-b.mp3",
+   "duration": 113.18,
+   "words": [
+    {
+     "hangul": "사자",
+     "romanization": "sa-ja",
+     "english": "lion",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w11_09.png"
+    },
+    {
+     "hangul": "코끼리",
+     "romanization": "ko-kki-ri",
+     "english": "elephant",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w11_10.png"
+    },
+    {
+     "hangul": "기린",
+     "romanization": "gi-rin",
+     "english": "giraffe",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w11_11.png"
+    },
+    {
+     "hangul": "원숭이",
+     "romanization": "won-sung-i",
+     "english": "monkey",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w11_12.png"
+    },
+    {
+     "hangul": "판다",
+     "romanization": "pan-da",
+     "english": "panda",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w11_13.png"
+    },
+    {
+     "hangul": "여우",
+     "romanization": "yeo-u",
+     "english": "fox",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w11_14.png"
+    },
+    {
+     "hangul": "늑대",
+     "romanization": "neuk-dae",
+     "english": "wolf",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w11_15.png"
+    },
+    {
+     "hangul": "사슴",
+     "romanization": "sa-seum",
+     "english": "deer",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w11_16.png"
+    }
+   ]
+  },
+  {
+   "id": "v-11-c",
+   "code": "11-C",
+   "part": 11,
+   "title_en": "Farm Animals & Bugs",
+   "title_ko": "농장 동물과 곤충",
+   "subtitle": "animals on the farm and tiny creatures",
+   "page": 91,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-11-c/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-11-c.mp3",
+   "duration": 106.78,
+   "words": [
+    {
+     "hangul": "소",
+     "romanization": "so",
+     "english": "cow",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w11_17.png"
+    },
+    {
+     "hangul": "돼지",
+     "romanization": "dwae-ji",
+     "english": "pig",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w11_18.png"
+    },
+    {
+     "hangul": "말",
+     "romanization": "mal",
+     "english": "horse",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w11_19.png"
+    },
+    {
+     "hangul": "양",
+     "romanization": "yang",
+     "english": "sheep",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w11_20.png"
+    },
+    {
+     "hangul": "염소",
+     "romanization": "yeom-so",
+     "english": "goat",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w11_21.png"
+    },
+    {
+     "hangul": "닭",
+     "romanization": "dak",
+     "english": "chicken",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w11_22.png"
+    },
+    {
+     "hangul": "오리",
+     "romanization": "o-ri",
+     "english": "duck",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w11_23.png"
+    },
+    {
+     "hangul": "개미",
+     "romanization": "gae-mi",
+     "english": "ant",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w11_24.png"
+    }
+   ]
+  },
+  {
+   "id": "v-11-d",
+   "code": "11-D",
+   "part": 11,
+   "title_en": "Small Creatures & Sea Life",
+   "title_ko": "작은 동물과 바다 생물",
+   "subtitle": "winged, crawling and swimming animals",
+   "page": 92,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-11-d/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-11-d.mp3",
+   "duration": 114.06,
+   "words": [
+    {
+     "hangul": "꿀벌",
+     "romanization": "kkul-beol",
+     "english": "honeybee",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w11_25.png"
+    },
+    {
+     "hangul": "나비",
+     "romanization": "na-bi",
+     "english": "butterfly",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w11_26.png"
+    },
+    {
+     "hangul": "거미",
+     "romanization": "geo-mi",
+     "english": "spider",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w11_27.png"
+    },
+    {
+     "hangul": "개구리",
+     "romanization": "gae-gu-ri",
+     "english": "frog",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w11_28.png"
+    },
+    {
+     "hangul": "뱀",
+     "romanization": "baem",
+     "english": "snake",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w11_29.png"
+    },
+    {
+     "hangul": "거북이",
+     "romanization": "geo-bu-gi",
+     "english": "turtle",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w11_30.png"
+    },
+    {
+     "hangul": "다람쥐",
+     "romanization": "da-ram-jwi",
+     "english": "squirrel",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w11_31.png"
+    },
+    {
+     "hangul": "고래",
+     "romanization": "go-rae",
+     "english": "whale",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w11_32.png"
+    }
+   ]
+  },
+  {
+   "id": "v-11-e",
+   "code": "11-E",
+   "part": 11,
+   "title_en": "Nature",
+   "title_ko": "자연",
+   "subtitle": "trees, flowers, mountains and the sea",
+   "page": 93,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-11-e/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-11-e.mp3",
+   "duration": 102.54,
+   "words": [
+    {
+     "hangul": "나무",
+     "romanization": "na-mu",
+     "english": "tree",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w11_33.png"
+    },
+    {
+     "hangul": "꽃",
+     "romanization": "kkot",
+     "english": "flower",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w11_34.png"
+    },
+    {
+     "hangul": "풀",
+     "romanization": "pul",
+     "english": "grass",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w11_35.png"
+    },
+    {
+     "hangul": "산",
+     "romanization": "san",
+     "english": "mountain",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w11_36.png"
+    },
+    {
+     "hangul": "바다",
+     "romanization": "ba-da",
+     "english": "sea",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w11_37.png"
+    },
+    {
+     "hangul": "하늘",
+     "romanization": "ha-neul",
+     "english": "sky",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w11_38.png"
+    },
+    {
+     "hangul": "해",
+     "romanization": "hae",
+     "english": "sun",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w11_39.png"
+    },
+    {
+     "hangul": "돌",
+     "romanization": "dol",
+     "english": "stone",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w11_40.png"
+    }
+   ]
+  },
+  {
+   "id": "v-11-f",
+   "code": "11-F",
+   "part": 11,
+   "title_en": "Land & Water",
+   "title_ko": "땅과 물",
+   "subtitle": "rivers, forests, islands and more",
+   "page": 94,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-11-f/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-11-f.mp3",
+   "duration": 107.85,
+   "words": [
+    {
+     "hangul": "흙",
+     "romanization": "heuk",
+     "english": "soil",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w11_41.png"
+    },
+    {
+     "hangul": "모래",
+     "romanization": "mo-rae",
+     "english": "sand",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w11_42.png"
+    },
+    {
+     "hangul": "강",
+     "romanization": "gang",
+     "english": "river",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w11_43.png"
+    },
+    {
+     "hangul": "호수",
+     "romanization": "ho-su",
+     "english": "lake",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w11_44.png"
+    },
+    {
+     "hangul": "섬",
+     "romanization": "seom",
+     "english": "island",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w11_45.png"
+    },
+    {
+     "hangul": "숲",
+     "romanization": "sup",
+     "english": "forest",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w11_46.png"
+    },
+    {
+     "hangul": "초원",
+     "romanization": "cho-won",
+     "english": "meadow",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w11_47.png"
+    },
+    {
+     "hangul": "폭포",
+     "romanization": "pok-po",
+     "english": "waterfall",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w11_48.png"
+    }
+   ]
+  },
+  {
+   "id": "v-12-a",
+   "code": "12-A",
+   "part": 12,
+   "title_en": "Everyday Verbs",
+   "title_ko": "매일 쓰는 기초 동사",
+   "subtitle": "eight everyday words to see, say & write",
+   "page": 97,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-12-a/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-12-a.mp3",
+   "duration": 100.53,
+   "words": [
+    {
+     "hangul": "자다",
+     "romanization": "ja-da",
+     "english": "to sleep",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w12_01.png"
+    },
+    {
+     "hangul": "일어나다",
+     "romanization": "i-reo-na-da",
+     "english": "to get up",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w12_02.png"
+    },
+    {
+     "hangul": "먹다",
+     "romanization": "meok-da",
+     "english": "to eat",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w12_03.png"
+    },
+    {
+     "hangul": "마시다",
+     "romanization": "ma-si-da",
+     "english": "to drink",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w12_04.png"
+    },
+    {
+     "hangul": "가다",
+     "romanization": "ga-da",
+     "english": "to go",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w12_05.png"
+    },
+    {
+     "hangul": "오다",
+     "romanization": "o-da",
+     "english": "to come",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w12_06.png"
+    },
+    {
+     "hangul": "보다",
+     "romanization": "bo-da",
+     "english": "to see, look",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w12_07.png"
+    },
+    {
+     "hangul": "듣다",
+     "romanization": "deut-da",
+     "english": "to listen",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w12_08.png"
+    }
+   ]
+  },
+  {
+   "id": "v-12-b",
+   "code": "12-B",
+   "part": 12,
+   "title_en": "Talking & Writing",
+   "title_ko": "말하고 읽고 쓰기",
+   "subtitle": "verbs for words and books",
+   "page": 98,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-12-b/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-12-b.mp3",
+   "duration": 97.69,
+   "words": [
+    {
+     "hangul": "말하다",
+     "romanization": "mal-ha-da",
+     "english": "to speak",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w12_09.png"
+    },
+    {
+     "hangul": "읽다",
+     "romanization": "ik-da",
+     "english": "to read",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w12_10.png"
+    },
+    {
+     "hangul": "쓰다",
+     "romanization": "sseu-da",
+     "english": "to write",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w12_11.png"
+    },
+    {
+     "hangul": "걷다",
+     "romanization": "geot-da",
+     "english": "to walk",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w12_12.png"
+    },
+    {
+     "hangul": "뛰다",
+     "romanization": "ttwi-da",
+     "english": "to run",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w12_13.png"
+    },
+    {
+     "hangul": "사다",
+     "romanization": "sa-da",
+     "english": "to buy",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w12_14.png"
+    },
+    {
+     "hangul": "팔다",
+     "romanization": "pal-da",
+     "english": "to sell",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w12_15.png"
+    },
+    {
+     "hangul": "주다",
+     "romanization": "ju-da",
+     "english": "to give",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w12_16.png"
+    }
+   ]
+  },
+  {
+   "id": "v-12-c",
+   "code": "12-C",
+   "part": 12,
+   "title_en": "Opening, Sitting & Feelings",
+   "title_ko": "열고 앉고 웃고 울고",
+   "subtitle": "more actions you do every day",
+   "page": 99,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-12-c/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-12-c.mp3",
+   "duration": 103.91,
+   "words": [
+    {
+     "hangul": "받다",
+     "romanization": "bat-da",
+     "english": "to receive",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w12_17.png"
+    },
+    {
+     "hangul": "열다",
+     "romanization": "yeol-da",
+     "english": "to open",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w12_18.png"
+    },
+    {
+     "hangul": "닫다",
+     "romanization": "dat-da",
+     "english": "to close",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w12_19.png"
+    },
+    {
+     "hangul": "앉다",
+     "romanization": "an-da",
+     "english": "to sit",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w12_20.png"
+    },
+    {
+     "hangul": "서다",
+     "romanization": "seo-da",
+     "english": "to stand",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w12_21.png"
+    },
+    {
+     "hangul": "웃다",
+     "romanization": "ut-da",
+     "english": "to laugh, smile",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w12_22.png"
+    },
+    {
+     "hangul": "울다",
+     "romanization": "ul-da",
+     "english": "to cry",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w12_23.png"
+    },
+    {
+     "hangul": "씻다",
+     "romanization": "ssit-da",
+     "english": "to wash",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w12_24.png"
+    }
+   ]
+  },
+  {
+   "id": "v-12-d",
+   "code": "12-D",
+   "part": 12,
+   "title_en": "Play, Work & Rest",
+   "title_ko": "놀고 일하고 쉬기",
+   "subtitle": "verbs for your day",
+   "page": 100,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-12-d/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-12-d.mp3",
+   "duration": 105.28,
+   "words": [
+    {
+     "hangul": "놀다",
+     "romanization": "nol-da",
+     "english": "to play",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w12_25.png"
+    },
+    {
+     "hangul": "공부하다",
+     "romanization": "gong-bu-ha-da",
+     "english": "to study",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w12_26.png"
+    },
+    {
+     "hangul": "일하다",
+     "romanization": "il-ha-da",
+     "english": "to work",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w12_27.png"
+    },
+    {
+     "hangul": "요리하다",
+     "romanization": "yo-ri-ha-da",
+     "english": "to cook",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w12_28.png"
+    },
+    {
+     "hangul": "청소하다",
+     "romanization": "cheong-so-ha-da",
+     "english": "to clean",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w12_29.png"
+    },
+    {
+     "hangul": "빨래하다",
+     "romanization": "ppal-lae-ha-da",
+     "english": "to do laundry",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w12_30.png"
+    },
+    {
+     "hangul": "쉬다",
+     "romanization": "swi-da",
+     "english": "to rest",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w12_31.png"
+    },
+    {
+     "hangul": "만나다",
+     "romanization": "man-na-da",
+     "english": "to meet",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w12_32.png"
+    }
+   ]
+  },
+  {
+   "id": "v-12-e",
+   "code": "12-E",
+   "part": 12,
+   "title_en": "Waiting, Calling & Having Fun",
+   "title_ko": "기다리고 전화하고 놀기",
+   "subtitle": "verbs for plans with other people",
+   "page": 101,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-12-e/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-12-e.mp3",
+   "duration": 105.72,
+   "words": [
+    {
+     "hangul": "기다리다",
+     "romanization": "gi-da-ri-da",
+     "english": "to wait",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w12_33.png"
+    },
+    {
+     "hangul": "전화하다",
+     "romanization": "jeon-hwa-ha-da",
+     "english": "to phone",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w12_34.png"
+    },
+    {
+     "hangul": "찍다",
+     "romanization": "jjik-da",
+     "english": "to take a photo",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w12_35.png"
+    },
+    {
+     "hangul": "그리다",
+     "romanization": "geu-ri-da",
+     "english": "to draw",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w12_36.png"
+    },
+    {
+     "hangul": "노래하다",
+     "romanization": "no-rae-ha-da",
+     "english": "to sing",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w12_37.png"
+    },
+    {
+     "hangul": "춤추다",
+     "romanization": "chum-chu-da",
+     "english": "to dance",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w12_38.png"
+    },
+    {
+     "hangul": "타다",
+     "romanization": "ta-da",
+     "english": "to ride, take",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w12_39.png"
+    },
+    {
+     "hangul": "내리다",
+     "romanization": "nae-ri-da",
+     "english": "to get off",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w12_40.png"
+    }
+   ]
+  },
+  {
+   "id": "v-12-f",
+   "code": "12-F",
+   "part": 12,
+   "title_en": "Start, Find & Finish",
+   "title_ko": "시작하고 찾고 버리기",
+   "subtitle": "verbs for finishing everyday jobs",
+   "page": 102,
+   "url": "https://jennypress.github.io/hangul-tiger/vocab/v-12-f/",
+   "audio": "https://jennypress.github.io/hangul-tiger/vocab/audio/v-12-f.mp3",
+   "duration": 106.84,
+   "words": [
+    {
+     "hangul": "시작하다",
+     "romanization": "si-jak-ha-da",
+     "english": "to start",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w12_41.png"
+    },
+    {
+     "hangul": "끝나다",
+     "romanization": "kkeut-na-da",
+     "english": "to end, finish",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w12_42.png"
+    },
+    {
+     "hangul": "찾다",
+     "romanization": "chat-da",
+     "english": "to find, look for",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w12_43.png"
+    },
+    {
+     "hangul": "잃다",
+     "romanization": "il-ta",
+     "english": "to lose",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w12_44.png"
+    },
+    {
+     "hangul": "넣다",
+     "romanization": "neot-da",
+     "english": "to put in",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w12_45.png"
+    },
+    {
+     "hangul": "빼다",
+     "romanization": "ppae-da",
+     "english": "to take out",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w12_46.png"
+    },
+    {
+     "hangul": "잡다",
+     "romanization": "jap-da",
+     "english": "to catch, hold",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w12_47.png"
+    },
+    {
+     "hangul": "버리다",
+     "romanization": "beo-ri-da",
+     "english": "to throw away",
+     "icon": "https://jennypress.github.io/hangul-tiger/vocab/assets/icons/w12_48.png"
+    }
+   ]
+  }
+ ]
+}
