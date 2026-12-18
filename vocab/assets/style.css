@@ -422,6 +422,12 @@ tr:last-child td { border-bottom: none; }
 .vw-ex-en { color: var(--muted); }
 .vw-ex-en::before { content: " · "; }
 
+/* audio script lines: the guide line wraps above its repeat hint */
+.page-vocab .sc { flex-wrap: wrap; }
+.page-vocab .sc .sc-text { flex: 1 1 0; min-width: 0; }
+.page-vocab .sc .sc-hint { flex: 1 1 100%; padding-left: 59px; }
+.page-vocab .sc-rep .sc-hint { padding-left: 0; }
+
 /* siblings + how to */
 .siblings { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
 .siblings a {
