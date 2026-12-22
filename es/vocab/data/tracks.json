@@ -1,0 +1,4478 @@
+{
+ "project": "Palabras cotidianas en coreano con el Tigre",
+ "author": "Jenny Press",
+ "series": "Jenny Press · Serie de Principiantes Adultos · Libro Dos · Edición en español",
+ "language": "es",
+ "site_base": "https://jennypress.github.io/hangul-tiger/es/vocab",
+ "hub_url": "https://jennypress.github.io/hangul-tiger/es/vocab/hub",
+ "hub_audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/hub.mp3",
+ "hub_duration": 40.97,
+ "track_count": 72,
+ "word_count": 576,
+ "tracks": [
+  {
+   "id": "v-01-a",
+   "code": "01-A",
+   "part": 1,
+   "title": "Cuerpo y salud",
+   "title_ko": "신체 & 건강",
+   "subtitle": "ocho palabras para ver, decir y escribir",
+   "page": 9,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-01-a/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-01-a.mp3",
+   "duration": 102.87,
+   "words": [
+    {
+     "hangul": "머리",
+     "transcription": "mŏ-ri",
+     "meaning": "cabeza",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w01_01.png"
+    },
+    {
+     "hangul": "얼굴",
+     "transcription": "ŏl-gul",
+     "meaning": "cara",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w01_02.png"
+    },
+    {
+     "hangul": "눈",
+     "transcription": "nun",
+     "meaning": "ojo",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w01_03.png"
+    },
+    {
+     "hangul": "코",
+     "transcription": "ko",
+     "meaning": "nariz",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w01_04.png"
+    },
+    {
+     "hangul": "입",
+     "transcription": "ip",
+     "meaning": "boca",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w01_05.png"
+    },
+    {
+     "hangul": "귀",
+     "transcription": "gwi",
+     "meaning": "oreja",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w01_06.png"
+    },
+    {
+     "hangul": "이",
+     "transcription": "i",
+     "meaning": "diente",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w01_07.png"
+    },
+    {
+     "hangul": "혀",
+     "transcription": "hyŏ",
+     "meaning": "lengua",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w01_08.png"
+    }
+   ]
+  },
+  {
+   "id": "v-01-b",
+   "code": "01-B",
+   "part": 1,
+   "title": "Más cara y cuerpo",
+   "title_ko": "얼굴과 몸",
+   "subtitle": "labios, hombros, manos y más",
+   "page": 10,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-01-b/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-01-b.mp3",
+   "duration": 106.41,
+   "words": [
+    {
+     "hangul": "입술",
+     "transcription": "ip-sul",
+     "meaning": "labio",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w01_09.png"
+    },
+    {
+     "hangul": "이마",
+     "transcription": "i-ma",
+     "meaning": "frente",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w01_10.png"
+    },
+    {
+     "hangul": "볼",
+     "transcription": "bol",
+     "meaning": "mejilla",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w01_11.png"
+    },
+    {
+     "hangul": "목",
+     "transcription": "mok",
+     "meaning": "cuello",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w01_12.png"
+    },
+    {
+     "hangul": "어깨",
+     "transcription": "ŏ-kke",
+     "meaning": "hombro",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w01_13.png"
+    },
+    {
+     "hangul": "팔",
+     "transcription": "pal",
+     "meaning": "brazo",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w01_14.png"
+    },
+    {
+     "hangul": "손",
+     "transcription": "son",
+     "meaning": "mano",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w01_15.png"
+    },
+    {
+     "hangul": "손가락",
+     "transcription": "son-ga-rak",
+     "meaning": "dedo",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w01_16.png"
+    }
+   ]
+  },
+  {
+   "id": "v-01-c",
+   "code": "01-C",
+   "part": 1,
+   "title": "El cuerpo",
+   "title_ko": "몸",
+   "subtitle": "de la cabeza a los pies",
+   "page": 11,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-01-c/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-01-c.mp3",
+   "duration": 106.69,
+   "words": [
+    {
+     "hangul": "가슴",
+     "transcription": "ga-sŭm",
+     "meaning": "pecho",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w01_17.png"
+    },
+    {
+     "hangul": "배",
+     "transcription": "be",
+     "meaning": "estómago",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w01_18.png"
+    },
+    {
+     "hangul": "허리",
+     "transcription": "hŏ-ri",
+     "meaning": "cintura",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w01_19.png"
+    },
+    {
+     "hangul": "등",
+     "transcription": "dŭng",
+     "meaning": "espalda",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w01_20.png"
+    },
+    {
+     "hangul": "다리",
+     "transcription": "da-ri",
+     "meaning": "pierna",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w01_21.png"
+    },
+    {
+     "hangul": "무릎",
+     "transcription": "mu-rŭp",
+     "meaning": "rodilla",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w01_22.png"
+    },
+    {
+     "hangul": "발",
+     "transcription": "bal",
+     "meaning": "pie",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w01_23.png"
+    },
+    {
+     "hangul": "발가락",
+     "transcription": "bal-ga-rak",
+     "meaning": "dedo del pie",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w01_24.png"
+    }
+   ]
+  },
+  {
+   "id": "v-01-d",
+   "code": "01-D",
+   "part": 1,
+   "title": "Resfriado y enfermedad",
+   "title_ko": "감기와 병",
+   "subtitle": "palabras para cuando te sientes mal",
+   "page": 12,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-01-d/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-01-d.mp3",
+   "duration": 105.23,
+   "words": [
+    {
+     "hangul": "감기",
+     "transcription": "gam-gi",
+     "meaning": "resfriado",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w01_25.png"
+    },
+    {
+     "hangul": "열",
+     "transcription": "yŏl",
+     "meaning": "fiebre",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w01_26.png"
+    },
+    {
+     "hangul": "기침",
+     "transcription": "gi-chim",
+     "meaning": "tos",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w01_27.png"
+    },
+    {
+     "hangul": "콧물",
+     "transcription": "kon-mul",
+     "meaning": "moco",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w01_28.png"
+    },
+    {
+     "hangul": "두통",
+     "transcription": "du-tong",
+     "meaning": "dolor de cabeza",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w01_29.png"
+    },
+    {
+     "hangul": "약",
+     "transcription": "yak",
+     "meaning": "medicina",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w01_30.png"
+    },
+    {
+     "hangul": "병원",
+     "transcription": "byŏng-wŏn",
+     "meaning": "hospital",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w01_31.png"
+    },
+    {
+     "hangul": "의사",
+     "transcription": "ŭi-sa",
+     "meaning": "médico",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w01_32.png"
+    }
+   ]
+  },
+  {
+   "id": "v-01-e",
+   "code": "01-E",
+   "part": 1,
+   "title": "En la consulta",
+   "title_ko": "병원에서",
+   "subtitle": "personas y cosas que te ayudan a mejorar",
+   "page": 13,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-01-e/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-01-e.mp3",
+   "duration": 115.38,
+   "words": [
+    {
+     "hangul": "간호사",
+     "transcription": "gan-ho-sa",
+     "meaning": "enfermera",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w01_33.png"
+    },
+    {
+     "hangul": "주사",
+     "transcription": "yu-sa",
+     "meaning": "inyección",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w01_34.png"
+    },
+    {
+     "hangul": "반창고",
+     "transcription": "ban-chang-go",
+     "meaning": "venda adhesiva",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w01_35.png"
+    },
+    {
+     "hangul": "체온계",
+     "transcription": "che-on-gye",
+     "meaning": "termómetro",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w01_36.png"
+    },
+    {
+     "hangul": "휴지",
+     "transcription": "hyu-yi",
+     "meaning": "pañuelo de papel",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w01_37.png"
+    },
+    {
+     "hangul": "소화제",
+     "transcription": "so-hwa-ye",
+     "meaning": "digestivo",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w01_38.png"
+    },
+    {
+     "hangul": "안약",
+     "transcription": "an-yak",
+     "meaning": "gotas para los ojos",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w01_39.png"
+    },
+    {
+     "hangul": "건강",
+     "transcription": "gŏn-gang",
+     "meaning": "salud",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w01_40.png"
+    }
+   ]
+  },
+  {
+   "id": "v-01-f",
+   "code": "01-F",
+   "part": 1,
+   "title": "Vida saludable",
+   "title_ko": "건강한 생활",
+   "subtitle": "palabras del cuerpo y hábitos sanos",
+   "page": 14,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-01-f/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-01-f.mp3",
+   "duration": 112.15,
+   "words": [
+    {
+     "hangul": "운동",
+     "transcription": "un-dong",
+     "meaning": "ejercicio",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w01_41.png"
+    },
+    {
+     "hangul": "잠",
+     "transcription": "yam",
+     "meaning": "sueño",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w01_42.png"
+    },
+    {
+     "hangul": "땀",
+     "transcription": "ttam",
+     "meaning": "sudor",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w01_43.png"
+    },
+    {
+     "hangul": "눈물",
+     "transcription": "nun-mul",
+     "meaning": "lágrimas",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w01_44.png"
+    },
+    {
+     "hangul": "숨",
+     "transcription": "sum",
+     "meaning": "respiración",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w01_45.png"
+    },
+    {
+     "hangul": "심장",
+     "transcription": "shim-yang",
+     "meaning": "corazón",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w01_46.png"
+    },
+    {
+     "hangul": "아프다",
+     "transcription": "a-pŭ-da",
+     "meaning": "doler, estar enfermo",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w01_47.png"
+    },
+    {
+     "hangul": "피곤",
+     "transcription": "pi-gon",
+     "meaning": "cansado",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w01_48.png"
+    }
+   ]
+  },
+  {
+   "id": "v-02-a",
+   "code": "02-A",
+   "part": 2,
+   "title": "Frutas y verduras",
+   "title_ko": "과일 & 채소",
+   "subtitle": "ocho palabras para ver, decir y escribir",
+   "page": 17,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-02-a/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-02-a.mp3",
+   "duration": 112.68,
+   "words": [
+    {
+     "hangul": "사과",
+     "transcription": "sa-gwa",
+     "meaning": "manzana",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w02_01.png"
+    },
+    {
+     "hangul": "딸기",
+     "transcription": "ttal-gi",
+     "meaning": "fresa",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w02_02.png"
+    },
+    {
+     "hangul": "수박",
+     "transcription": "su-bak",
+     "meaning": "sandía",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w02_03.png"
+    },
+    {
+     "hangul": "포도",
+     "transcription": "po-do",
+     "meaning": "uvas",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w02_04.png"
+    },
+    {
+     "hangul": "양파",
+     "transcription": "yang-pa",
+     "meaning": "cebolla",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w02_05.png"
+    },
+    {
+     "hangul": "감자",
+     "transcription": "gam-ya",
+     "meaning": "patata",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w02_06.png"
+    },
+    {
+     "hangul": "마늘",
+     "transcription": "ma-nŭl",
+     "meaning": "ajo",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w02_07.png"
+    },
+    {
+     "hangul": "버섯",
+     "transcription": "bŏ-sŏt",
+     "meaning": "champiñón",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w02_08.png"
+    }
+   ]
+  },
+  {
+   "id": "v-02-b",
+   "code": "02-B",
+   "part": 2,
+   "title": "Frutas dulces",
+   "title_ko": "달콤한 과일",
+   "subtitle": "melocotones, limones, cerezas y más",
+   "page": 18,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-02-b/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-02-b.mp3",
+   "duration": 112.92,
+   "words": [
+    {
+     "hangul": "복숭아",
+     "transcription": "bok-sung-a",
+     "meaning": "melocotón",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w02_09.png"
+    },
+    {
+     "hangul": "레몬",
+     "transcription": "re-mon",
+     "meaning": "limón",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w02_10.png"
+    },
+    {
+     "hangul": "체리",
+     "transcription": "che-ri",
+     "meaning": "cereza",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w02_11.png"
+    },
+    {
+     "hangul": "바나나",
+     "transcription": "ba-na-na",
+     "meaning": "plátano",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w02_12.png"
+    },
+    {
+     "hangul": "배",
+     "transcription": "be",
+     "meaning": "pera",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w02_13.png"
+    },
+    {
+     "hangul": "귤",
+     "transcription": "gyul",
+     "meaning": "mandarina",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w02_14.png"
+    },
+    {
+     "hangul": "망고",
+     "transcription": "mang-go",
+     "meaning": "mango",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w02_15.png"
+    },
+    {
+     "hangul": "키위",
+     "transcription": "ki-wi",
+     "meaning": "kiwi",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w02_16.png"
+    }
+   ]
+  },
+  {
+   "id": "v-02-c",
+   "code": "02-C",
+   "part": 2,
+   "title": "Más frutas",
+   "title_ko": "과일 더 보기",
+   "subtitle": "ciruelas, bayas y fruta tropical",
+   "page": 19,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-02-c/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-02-c.mp3",
+   "duration": 116.91,
+   "words": [
+    {
+     "hangul": "자두",
+     "transcription": "ya-du",
+     "meaning": "ciruela",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w02_17.png"
+    },
+    {
+     "hangul": "살구",
+     "transcription": "sal-gu",
+     "meaning": "albaricoque",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w02_18.png"
+    },
+    {
+     "hangul": "석류",
+     "transcription": "sŏng-nyu",
+     "meaning": "granada",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w02_19.png"
+    },
+    {
+     "hangul": "파인애플",
+     "transcription": "pa-in-e-pŭl",
+     "meaning": "piña",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w02_20.png"
+    },
+    {
+     "hangul": "블루베리",
+     "transcription": "bŭl-lu-be-ri",
+     "meaning": "arándano",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w02_21.png"
+    },
+    {
+     "hangul": "아보카도",
+     "transcription": "a-bo-ka-do",
+     "meaning": "aguacate",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w02_22.png"
+    },
+    {
+     "hangul": "코코넛",
+     "transcription": "ko-ko-nŏt",
+     "meaning": "coco",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w02_23.png"
+    },
+    {
+     "hangul": "참외",
+     "transcription": "cha-mwe",
+     "meaning": "melón coreano",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w02_24.png"
+    }
+   ]
+  },
+  {
+   "id": "v-02-d",
+   "code": "02-D",
+   "part": 2,
+   "title": "Verduras de cada día",
+   "title_ko": "채소",
+   "subtitle": "zanahorias, col y más del mercado",
+   "page": 20,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-02-d/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-02-d.mp3",
+   "duration": 112.15,
+   "words": [
+    {
+     "hangul": "당근",
+     "transcription": "dang-gŭn",
+     "meaning": "zanahoria",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w02_25.png"
+    },
+    {
+     "hangul": "오이",
+     "transcription": "o-i",
+     "meaning": "pepino",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w02_26.png"
+    },
+    {
+     "hangul": "피망",
+     "transcription": "pi-mang",
+     "meaning": "pimiento",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w02_27.png"
+    },
+    {
+     "hangul": "토마토",
+     "transcription": "to-ma-to",
+     "meaning": "tomate",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w02_28.png"
+    },
+    {
+     "hangul": "배추",
+     "transcription": "be-chu",
+     "meaning": "col china",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w02_29.png"
+    },
+    {
+     "hangul": "브로콜리",
+     "transcription": "bŭ-ro-kol-li",
+     "meaning": "brócoli",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w02_30.png"
+    },
+    {
+     "hangul": "옥수수",
+     "transcription": "ok-su-su",
+     "meaning": "maíz",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w02_31.png"
+    },
+    {
+     "hangul": "호박",
+     "transcription": "ho-bak",
+     "meaning": "calabaza",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w02_32.png"
+    }
+   ]
+  },
+  {
+   "id": "v-02-e",
+   "code": "02-E",
+   "part": 2,
+   "title": "Hojas y raíces",
+   "title_ko": "잎채소와 뿌리채소",
+   "subtitle": "verduras de hoja, rábano y chiles picantes",
+   "page": 21,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-02-e/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-02-e.mp3",
+   "duration": 116.19,
+   "words": [
+    {
+     "hangul": "시금치",
+     "transcription": "shi-gŭm-chi",
+     "meaning": "espinaca",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w02_33.png"
+    },
+    {
+     "hangul": "상추",
+     "transcription": "sang-chu",
+     "meaning": "lechuga",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w02_34.png"
+    },
+    {
+     "hangul": "대파",
+     "transcription": "de-pa",
+     "meaning": "cebolleta",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w02_35.png"
+    },
+    {
+     "hangul": "무",
+     "transcription": "mu",
+     "meaning": "rábano",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w02_36.png"
+    },
+    {
+     "hangul": "고구마",
+     "transcription": "go-gu-ma",
+     "meaning": "batata",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w02_37.png"
+    },
+    {
+     "hangul": "콩나물",
+     "transcription": "kong-na-mul",
+     "meaning": "brotes de soja",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w02_38.png"
+    },
+    {
+     "hangul": "가지",
+     "transcription": "ga-yi",
+     "meaning": "berenjena",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w02_39.png"
+    },
+    {
+     "hangul": "고추",
+     "transcription": "go-chu",
+     "meaning": "chile",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w02_40.png"
+    }
+   ]
+  },
+  {
+   "id": "v-02-f",
+   "code": "02-F",
+   "part": 2,
+   "title": "Hierbas y setas",
+   "title_ko": "향채와 버섯",
+   "subtitle": "hojas aromáticas, pimientos y setas",
+   "page": 22,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-02-f/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-02-f.mp3",
+   "duration": 116.87,
+   "words": [
+    {
+     "hangul": "깻잎",
+     "transcription": "kken-nip",
+     "meaning": "hoja de perilla",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w02_41.png"
+    },
+    {
+     "hangul": "미나리",
+     "transcription": "mi-na-ri",
+     "meaning": "perejil de agua",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w02_42.png"
+    },
+    {
+     "hangul": "셀러리",
+     "transcription": "sel-lŏ-ri",
+     "meaning": "apio",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w02_43.png"
+    },
+    {
+     "hangul": "양배추",
+     "transcription": "yang-be-chu",
+     "meaning": "repollo",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w02_44.png"
+    },
+    {
+     "hangul": "파프리카",
+     "transcription": "pa-pŭ-ri-ka",
+     "meaning": "pimiento rojo",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w02_45.png"
+    },
+    {
+     "hangul": "아스파라거스",
+     "transcription": "a-sŭ-pa-ra-gŏ-sŭ",
+     "meaning": "espárrago",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w02_46.png"
+    },
+    {
+     "hangul": "표고버섯",
+     "transcription": "pyo-go-bŏ-sŏt",
+     "meaning": "seta shiitake",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w02_47.png"
+    },
+    {
+     "hangul": "감",
+     "transcription": "gam",
+     "meaning": "caqui",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w02_48.png"
+    }
+   ]
+  },
+  {
+   "id": "v-03-a",
+   "code": "03-A",
+   "part": 3,
+   "title": "Comida y bebida",
+   "title_ko": "음식 & 마실 것",
+   "subtitle": "ocho palabras para ver, decir y escribir",
+   "page": 25,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-03-a/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-03-a.mp3",
+   "duration": 103.26,
+   "words": [
+    {
+     "hangul": "밥",
+     "transcription": "bap",
+     "meaning": "arroz, comida",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w03_01.png"
+    },
+    {
+     "hangul": "국",
+     "transcription": "guk",
+     "meaning": "sopa",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w03_02.png"
+    },
+    {
+     "hangul": "김치",
+     "transcription": "gim-chi",
+     "meaning": "kimchi",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w03_03.png"
+    },
+    {
+     "hangul": "빵",
+     "transcription": "ppang",
+     "meaning": "pan",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w03_04.png"
+    },
+    {
+     "hangul": "계란",
+     "transcription": "gye-ran",
+     "meaning": "huevo",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w03_05.png"
+    },
+    {
+     "hangul": "고기",
+     "transcription": "go-gi",
+     "meaning": "carne",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w03_06.png"
+    },
+    {
+     "hangul": "생선",
+     "transcription": "seng-sŏn",
+     "meaning": "pescado",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w03_07.png"
+    },
+    {
+     "hangul": "라면",
+     "transcription": "ra-myŏn",
+     "meaning": "ramyeon",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w03_08.png"
+    }
+   ]
+  },
+  {
+   "id": "v-03-b",
+   "code": "03-B",
+   "part": 3,
+   "title": "Favoritos de Corea",
+   "title_ko": "한국 음식",
+   "subtitle": "platos que encontrarás en todas las mesas",
+   "page": 26,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-03-b/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-03-b.mp3",
+   "duration": 109.07,
+   "words": [
+    {
+     "hangul": "떡볶이",
+     "transcription": "ttŏk-ppo-gi",
+     "meaning": "tteokbokki",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w03_09.png"
+    },
+    {
+     "hangul": "비빔밥",
+     "transcription": "bi-bim-bap",
+     "meaning": "bibimbap",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w03_10.png"
+    },
+    {
+     "hangul": "불고기",
+     "transcription": "bul-go-gi",
+     "meaning": "bulgogi",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w03_11.png"
+    },
+    {
+     "hangul": "김밥",
+     "transcription": "gim-bap",
+     "meaning": "gimbap",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w03_12.png"
+    },
+    {
+     "hangul": "만두",
+     "transcription": "man-du",
+     "meaning": "mandu",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w03_13.png"
+    },
+    {
+     "hangul": "전",
+     "transcription": "yŏn",
+     "meaning": "tortita coreana",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w03_14.png"
+    },
+    {
+     "hangul": "죽",
+     "transcription": "yuk",
+     "meaning": "gachas",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w03_15.png"
+    },
+    {
+     "hangul": "국수",
+     "transcription": "guk-su",
+     "meaning": "fideos",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w03_16.png"
+    }
+   ]
+  },
+  {
+   "id": "v-03-c",
+   "code": "03-C",
+   "part": 3,
+   "title": "Favoritos del mundo",
+   "title_ko": "세계 음식",
+   "subtitle": "comidas de todo el mundo",
+   "page": 27,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-03-c/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-03-c.mp3",
+   "duration": 111.26,
+   "words": [
+    {
+     "hangul": "피자",
+     "transcription": "pi-ya",
+     "meaning": "pizza",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w03_17.png"
+    },
+    {
+     "hangul": "햄버거",
+     "transcription": "hem-bŏ-gŏ",
+     "meaning": "hamburguesa",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w03_18.png"
+    },
+    {
+     "hangul": "파스타",
+     "transcription": "pa-sŭ-ta",
+     "meaning": "pasta",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w03_19.png"
+    },
+    {
+     "hangul": "샌드위치",
+     "transcription": "sen-dŭ-wi-chi",
+     "meaning": "sándwich",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w03_20.png"
+    },
+    {
+     "hangul": "스테이크",
+     "transcription": "sŭ-te-i-kŭ",
+     "meaning": "filete",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w03_21.png"
+    },
+    {
+     "hangul": "치킨",
+     "transcription": "chi-kin",
+     "meaning": "pollo frito",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w03_22.png"
+    },
+    {
+     "hangul": "샐러드",
+     "transcription": "sel-lŏ-dŭ",
+     "meaning": "ensalada",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w03_23.png"
+    },
+    {
+     "hangul": "수프",
+     "transcription": "su-pŭ",
+     "meaning": "sopa cremosa",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w03_24.png"
+    }
+   ]
+  },
+  {
+   "id": "v-03-d",
+   "code": "03-D",
+   "part": 3,
+   "title": "Bebidas",
+   "title_ko": "마실 것",
+   "subtitle": "lo que bebes a sorbos, a tragos y con cuchara",
+   "page": 28,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-03-d/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-03-d.mp3",
+   "duration": 108.42,
+   "words": [
+    {
+     "hangul": "물",
+     "transcription": "mul",
+     "meaning": "agua",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w03_25.png"
+    },
+    {
+     "hangul": "커피",
+     "transcription": "kŏ-pi",
+     "meaning": "café",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w03_26.png"
+    },
+    {
+     "hangul": "차",
+     "transcription": "cha",
+     "meaning": "té",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w03_27.png"
+    },
+    {
+     "hangul": "우유",
+     "transcription": "u-yu",
+     "meaning": "leche",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w03_28.png"
+    },
+    {
+     "hangul": "주스",
+     "transcription": "yu-sŭ",
+     "meaning": "jugo",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w03_29.png"
+    },
+    {
+     "hangul": "탄산수",
+     "transcription": "tan-san-su",
+     "meaning": "agua con gas",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w03_30.png"
+    },
+    {
+     "hangul": "녹차",
+     "transcription": "nok-cha",
+     "meaning": "té verde",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w03_31.png"
+    },
+    {
+     "hangul": "아이스커피",
+     "transcription": "a-i-sŭ-kŏ-pi",
+     "meaning": "café helado",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w03_32.png"
+    }
+   ]
+  },
+  {
+   "id": "v-03-e",
+   "code": "03-E",
+   "part": 3,
+   "title": "Condimentos y snacks",
+   "title_ko": "양념과 간식",
+   "subtitle": "sal, azúcar, salsas y antojos",
+   "page": 29,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-03-e/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-03-e.mp3",
+   "duration": 113.02,
+   "words": [
+    {
+     "hangul": "소금",
+     "transcription": "so-gŭm",
+     "meaning": "sal",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w03_33.png"
+    },
+    {
+     "hangul": "설탕",
+     "transcription": "sŏl-tang",
+     "meaning": "azúcar",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w03_34.png"
+    },
+    {
+     "hangul": "간장",
+     "transcription": "gan-yang",
+     "meaning": "salsa de soja",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w03_35.png"
+    },
+    {
+     "hangul": "고추장",
+     "transcription": "go-chu-yang",
+     "meaning": "pasta de chile",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w03_36.png"
+    },
+    {
+     "hangul": "참기름",
+     "transcription": "cham-gi-rŭm",
+     "meaning": "aceite de sésamo",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w03_37.png"
+    },
+    {
+     "hangul": "후추",
+     "transcription": "hu-chu",
+     "meaning": "pimienta",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w03_38.png"
+    },
+    {
+     "hangul": "과자",
+     "transcription": "gwa-ya",
+     "meaning": "aperitivo",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w03_39.png"
+    },
+    {
+     "hangul": "초콜릿",
+     "transcription": "cho-kol-lit",
+     "meaning": "chocolate",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w03_40.png"
+    }
+   ]
+  },
+  {
+   "id": "v-03-f",
+   "code": "03-F",
+   "part": 3,
+   "title": "Dulces",
+   "title_ko": "단 간식",
+   "subtitle": "pasteles, caramelos y postres fríos",
+   "page": 30,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-03-f/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-03-f.mp3",
+   "duration": 107.84,
+   "words": [
+    {
+     "hangul": "케이크",
+     "transcription": "ke-i-kŭ",
+     "meaning": "pastel",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w03_41.png"
+    },
+    {
+     "hangul": "아이스크림",
+     "transcription": "a-i-sŭ-kŭ-rim",
+     "meaning": "helado",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w03_42.png"
+    },
+    {
+     "hangul": "사탕",
+     "transcription": "sa-tang",
+     "meaning": "caramelo",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w03_43.png"
+    },
+    {
+     "hangul": "쿠키",
+     "transcription": "ku-ki",
+     "meaning": "galleta",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w03_44.png"
+    },
+    {
+     "hangul": "젤리",
+     "transcription": "yel-li",
+     "meaning": "gelatina",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w03_45.png"
+    },
+    {
+     "hangul": "도넛",
+     "transcription": "do-nŏt",
+     "meaning": "dónut",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w03_46.png"
+    },
+    {
+     "hangul": "꿀",
+     "transcription": "kkul",
+     "meaning": "miel",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w03_47.png"
+    },
+    {
+     "hangul": "요거트",
+     "transcription": "yo-gŏ-tŭ",
+     "meaning": "yogur",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w03_48.png"
+    }
+   ]
+  },
+  {
+   "id": "v-04-a",
+   "code": "04-A",
+   "part": 4,
+   "title": "Cocina y mesa",
+   "title_ko": "주방 & 식탁",
+   "subtitle": "ocho palabras para ver, decir y escribir",
+   "page": 33,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-04-a/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-04-a.mp3",
+   "duration": 112.64,
+   "words": [
+    {
+     "hangul": "냉장고",
+     "transcription": "neng-yang-go",
+     "meaning": "nevera",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w04_01.png"
+    },
+    {
+     "hangul": "냄비",
+     "transcription": "nem-bi",
+     "meaning": "olla",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w04_02.png"
+    },
+    {
+     "hangul": "프라이팬",
+     "transcription": "pŭ-ra-i-pen",
+     "meaning": "sartén",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w04_03.png"
+    },
+    {
+     "hangul": "그릇",
+     "transcription": "gŭ-rŭt",
+     "meaning": "cuenco",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w04_04.png"
+    },
+    {
+     "hangul": "컵",
+     "transcription": "kŏp",
+     "meaning": "vaso",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w04_05.png"
+    },
+    {
+     "hangul": "숟가락",
+     "transcription": "sut-ga-rak",
+     "meaning": "cuchara",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w04_06.png"
+    },
+    {
+     "hangul": "젓가락",
+     "transcription": "yŏt-ga-rak",
+     "meaning": "palillos",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w04_07.png"
+    },
+    {
+     "hangul": "도마",
+     "transcription": "do-ma",
+     "meaning": "tabla de cortar",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w04_08.png"
+    }
+   ]
+  },
+  {
+   "id": "v-04-b",
+   "code": "04-B",
+   "part": 4,
+   "title": "En la mesa",
+   "title_ko": "식탁 위에서",
+   "subtitle": "cuchillos, platos y la mesa de comer",
+   "page": 34,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-04-b/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-04-b.mp3",
+   "duration": 110.27,
+   "words": [
+    {
+     "hangul": "칼",
+     "transcription": "kal",
+     "meaning": "cuchillo",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w04_09.png"
+    },
+    {
+     "hangul": "가위",
+     "transcription": "ga-wi",
+     "meaning": "tijeras",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w04_10.png"
+    },
+    {
+     "hangul": "주전자",
+     "transcription": "yu-yŏn-ya",
+     "meaning": "tetera",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w04_11.png"
+    },
+    {
+     "hangul": "접시",
+     "transcription": "yŏp-shi",
+     "meaning": "plato",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w04_12.png"
+    },
+    {
+     "hangul": "포크",
+     "transcription": "po-kŭ",
+     "meaning": "tenedor",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w04_13.png"
+    },
+    {
+     "hangul": "냅킨",
+     "transcription": "nep-kin",
+     "meaning": "servilleta",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w04_14.png"
+    },
+    {
+     "hangul": "식탁",
+     "transcription": "shik-tak",
+     "meaning": "mesa",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w04_15.png"
+    },
+    {
+     "hangul": "머그컵",
+     "transcription": "mŏ-gŭ-kŏp",
+     "meaning": "taza",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w04_16.png"
+    }
+   ]
+  },
+  {
+   "id": "v-04-c",
+   "code": "04-C",
+   "part": 4,
+   "title": "Electrodomésticos",
+   "title_ko": "주방 기계",
+   "subtitle": "aparatos que cocinan y calientan tu comida",
+   "page": 35,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-04-c/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-04-c.mp3",
+   "duration": 118.85,
+   "words": [
+    {
+     "hangul": "전자레인지",
+     "transcription": "yŏn-ya-re-in-yi",
+     "meaning": "microondas",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w04_17.png"
+    },
+    {
+     "hangul": "오븐",
+     "transcription": "o-bŭn",
+     "meaning": "horno",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w04_18.png"
+    },
+    {
+     "hangul": "가스레인지",
+     "transcription": "ga-sŭ-re-in-yi",
+     "meaning": "cocina de gas",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w04_19.png"
+    },
+    {
+     "hangul": "밥솥",
+     "transcription": "bap-sot",
+     "meaning": "arrocera",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w04_20.png"
+    },
+    {
+     "hangul": "믹서기",
+     "transcription": "mik-sŏ-gi",
+     "meaning": "licuadora",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w04_21.png"
+    },
+    {
+     "hangul": "토스터",
+     "transcription": "to-sŭ-tŏ",
+     "meaning": "tostadora",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w04_22.png"
+    },
+    {
+     "hangul": "싱크대",
+     "transcription": "shing-kŭ-de",
+     "meaning": "fregadero",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w04_23.png"
+    },
+    {
+     "hangul": "찬장",
+     "transcription": "chan-yang",
+     "meaning": "alacena",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w04_24.png"
+    }
+   ]
+  },
+  {
+   "id": "v-04-d",
+   "code": "04-D",
+   "part": 4,
+   "title": "Utensilios de cocina",
+   "title_ko": "요리 도구",
+   "subtitle": "cucharones, espátulas y otros ayudantes",
+   "page": 36,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-04-d/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-04-d.mp3",
+   "duration": 121.36,
+   "words": [
+    {
+     "hangul": "수저",
+     "transcription": "su-ye",
+     "meaning": "cuchara y palillos",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w04_25.png"
+    },
+    {
+     "hangul": "행주",
+     "transcription": "heng-yu",
+     "meaning": "paño de cocina",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w04_26.png"
+    },
+    {
+     "hangul": "국자",
+     "transcription": "guk-ya",
+     "meaning": "cucharón",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w04_27.png"
+    },
+    {
+     "hangul": "뒤집개",
+     "transcription": "dwi-yip-ge",
+     "meaning": "espátula",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w04_28.png"
+    },
+    {
+     "hangul": "채칼",
+     "transcription": "che-kal",
+     "meaning": "mandolina",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w04_29.png"
+    },
+    {
+     "hangul": "깔때기",
+     "transcription": "kkal-tte-gi",
+     "meaning": "embudo",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w04_30.png"
+    },
+    {
+     "hangul": "계량컵",
+     "transcription": "gye-ryang-kŏp",
+     "meaning": "taza medidora",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w04_31.png"
+    },
+    {
+     "hangul": "밀폐용기",
+     "transcription": "mil-pye-yong-gi",
+     "meaning": "fiambrera",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w04_32.png"
+    }
+   ]
+  },
+  {
+   "id": "v-04-e",
+   "code": "04-E",
+   "part": 4,
+   "title": "Fiambrera y botellas",
+   "title_ko": "도시락과 물병",
+   "subtitle": "cosas que preparas y llevas cada día",
+   "page": 37,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-04-e/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-04-e.mp3",
+   "duration": 113.95,
+   "words": [
+    {
+     "hangul": "보온병",
+     "transcription": "bo-on-byŏng",
+     "meaning": "termo",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w04_33.png"
+    },
+    {
+     "hangul": "얼음",
+     "transcription": "ŏl-ŭm",
+     "meaning": "hielo",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w04_34.png"
+    },
+    {
+     "hangul": "얼음틀",
+     "transcription": "ŏl-ŭm-tŭl",
+     "meaning": "cubitera",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w04_35.png"
+    },
+    {
+     "hangul": "도시락",
+     "transcription": "do-shi-rak",
+     "meaning": "lonchera",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w04_36.png"
+    },
+    {
+     "hangul": "랩",
+     "transcription": "rep",
+     "meaning": "film transparente",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w04_37.png"
+    },
+    {
+     "hangul": "호일",
+     "transcription": "ho-il",
+     "meaning": "papel de aluminio",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w04_38.png"
+    },
+    {
+     "hangul": "물병",
+     "transcription": "mul-byŏng",
+     "meaning": "botella de agua",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w04_39.png"
+    },
+    {
+     "hangul": "빨대",
+     "transcription": "ppal-de",
+     "meaning": "pajita",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w04_40.png"
+    }
+   ]
+  },
+  {
+   "id": "v-04-f",
+   "code": "04-F",
+   "part": 4,
+   "title": "Ayudantes de cocina",
+   "title_ko": "주방 소품",
+   "subtitle": "varillas, báscula y jabón para fregar",
+   "page": 38,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-04-f/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-04-f.mp3",
+   "duration": 112.14,
+   "words": [
+    {
+     "hangul": "거품기",
+     "transcription": "gŏ-pum-gi",
+     "meaning": "batidor",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w04_41.png"
+    },
+    {
+     "hangul": "강판",
+     "transcription": "gang-pan",
+     "meaning": "rallador",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w04_42.png"
+    },
+    {
+     "hangul": "저울",
+     "transcription": "yŏ-ul",
+     "meaning": "báscula",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w04_43.png"
+    },
+    {
+     "hangul": "타이머",
+     "transcription": "ta-i-mŏ",
+     "meaning": "temporizador",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w04_44.png"
+    },
+    {
+     "hangul": "앞치마",
+     "transcription": "ap-chi-ma",
+     "meaning": "delantal",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w04_45.png"
+    },
+    {
+     "hangul": "오븐 장갑",
+     "transcription": "o-bŭn yang-gap",
+     "meaning": "guante de horno",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w04_46.png"
+    },
+    {
+     "hangul": "수세미",
+     "transcription": "su-se-mi",
+     "meaning": "estropajo",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w04_47.png"
+    },
+    {
+     "hangul": "세제",
+     "transcription": "se-ye",
+     "meaning": "lavavajillas",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w04_48.png"
+    }
+   ]
+  },
+  {
+   "id": "v-05-a",
+   "code": "05-A",
+   "part": 5,
+   "title": "Habitación y hogar",
+   "title_ko": "내 방 & 집 안",
+   "subtitle": "ocho palabras para ver, decir y escribir",
+   "page": 41,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-05-a/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-05-a.mp3",
+   "duration": 105.96,
+   "words": [
+    {
+     "hangul": "침대",
+     "transcription": "chil-de",
+     "meaning": "cama",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w05_01.png"
+    },
+    {
+     "hangul": "베개",
+     "transcription": "be-ge",
+     "meaning": "almohada",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w05_02.png"
+    },
+    {
+     "hangul": "이불",
+     "transcription": "i-bul",
+     "meaning": "manta",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w05_03.png"
+    },
+    {
+     "hangul": "책상",
+     "transcription": "chek-sang",
+     "meaning": "escritorio",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w05_04.png"
+    },
+    {
+     "hangul": "의자",
+     "transcription": "ŭi-ya",
+     "meaning": "silla",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w05_05.png"
+    },
+    {
+     "hangul": "거울",
+     "transcription": "gŏ-ul",
+     "meaning": "espejo",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w05_06.png"
+    },
+    {
+     "hangul": "창문",
+     "transcription": "chang-mun",
+     "meaning": "ventana",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w05_07.png"
+    },
+    {
+     "hangul": "문",
+     "transcription": "mun",
+     "meaning": "puerta",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w05_08.png"
+    }
+   ]
+  },
+  {
+   "id": "v-05-b",
+   "code": "05-B",
+   "part": 5,
+   "title": "Las partes de la casa",
+   "title_ko": "집 안 곳곳",
+   "subtitle": "habitaciones y partes de cualquier hogar",
+   "page": 42,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-05-b/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-05-b.mp3",
+   "duration": 110.75,
+   "words": [
+    {
+     "hangul": "방",
+     "transcription": "bang",
+     "meaning": "habitación",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w05_09.png"
+    },
+    {
+     "hangul": "거실",
+     "transcription": "gŏ-shil",
+     "meaning": "salón",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w05_10.png"
+    },
+    {
+     "hangul": "부엌",
+     "transcription": "bu-ŏk",
+     "meaning": "cocina",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w05_11.png"
+    },
+    {
+     "hangul": "화장실",
+     "transcription": "hwa-yang-shil",
+     "meaning": "baño",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w05_12.png"
+    },
+    {
+     "hangul": "현관",
+     "transcription": "hyŏn-gwan",
+     "meaning": "entrada",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w05_13.png"
+    },
+    {
+     "hangul": "마루",
+     "transcription": "ma-ru",
+     "meaning": "suelo de madera",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w05_14.png"
+    },
+    {
+     "hangul": "벽",
+     "transcription": "byŏk",
+     "meaning": "pared",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w05_15.png"
+    },
+    {
+     "hangul": "천장",
+     "transcription": "chŏn-yang",
+     "meaning": "techo",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w05_16.png"
+    }
+   ]
+  },
+  {
+   "id": "v-05-c",
+   "code": "05-C",
+   "part": 5,
+   "title": "Muebles y cosas",
+   "title_ko": "가구와 소품",
+   "subtitle": "lo que hace tuya una habitación",
+   "page": 43,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-05-c/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-05-c.mp3",
+   "duration": 107.19,
+   "words": [
+    {
+     "hangul": "소파",
+     "transcription": "so-pa",
+     "meaning": "sofá",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w05_17.png"
+    },
+    {
+     "hangul": "텔레비전",
+     "transcription": "tel-le-bi-yŏn",
+     "meaning": "televisión",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w05_18.png"
+    },
+    {
+     "hangul": "책장",
+     "transcription": "chek-yang",
+     "meaning": "estantería",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w05_19.png"
+    },
+    {
+     "hangul": "옷장",
+     "transcription": "ot-yang",
+     "meaning": "armario",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w05_20.png"
+    },
+    {
+     "hangul": "서랍",
+     "transcription": "sŏ-rap",
+     "meaning": "cajón",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w05_21.png"
+    },
+    {
+     "hangul": "화분",
+     "transcription": "hwa-bun",
+     "meaning": "maceta",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w05_22.png"
+    },
+    {
+     "hangul": "시계",
+     "transcription": "shi-gye",
+     "meaning": "reloj",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w05_23.png"
+    },
+    {
+     "hangul": "전등",
+     "transcription": "yŏn-dŭng",
+     "meaning": "lámpara",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w05_24.png"
+    }
+   ]
+  },
+  {
+   "id": "v-05-d",
+   "code": "05-D",
+   "part": 5,
+   "title": "En el baño",
+   "title_ko": "욕실에서",
+   "subtitle": "cosas de cada día para lavarse",
+   "page": 44,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-05-d/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-05-d.mp3",
+   "duration": 111.78,
+   "words": [
+    {
+     "hangul": "욕조",
+     "transcription": "yok-yo",
+     "meaning": "bañera",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w05_25.png"
+    },
+    {
+     "hangul": "샤워기",
+     "transcription": "shya-wŏ-gi",
+     "meaning": "ducha",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w05_26.png"
+    },
+    {
+     "hangul": "변기",
+     "transcription": "byŏn-gi",
+     "meaning": "inodoro",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w05_27.png"
+    },
+    {
+     "hangul": "세면대",
+     "transcription": "se-myŏn-de",
+     "meaning": "lavabo",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w05_28.png"
+    },
+    {
+     "hangul": "수건",
+     "transcription": "su-gŏn",
+     "meaning": "toalla",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w05_29.png"
+    },
+    {
+     "hangul": "칫솔",
+     "transcription": "chi-sol",
+     "meaning": "cepillo de dientes",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w05_30.png"
+    },
+    {
+     "hangul": "치약",
+     "transcription": "chi-yak",
+     "meaning": "pasta de dientes",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w05_31.png"
+    },
+    {
+     "hangul": "비누",
+     "transcription": "bi-nu",
+     "meaning": "jabón",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w05_32.png"
+    }
+   ]
+  },
+  {
+   "id": "v-05-e",
+   "code": "05-E",
+   "part": 5,
+   "title": "Fuera de casa",
+   "title_ko": "집 밖",
+   "subtitle": "puertas, escaleras y la fachada",
+   "page": 45,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-05-e/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-05-e.mp3",
+   "duration": 110.09,
+   "words": [
+    {
+     "hangul": "계단",
+     "transcription": "gye-dan",
+     "meaning": "escaleras",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w05_33.png"
+    },
+    {
+     "hangul": "베란다",
+     "transcription": "be-ran-da",
+     "meaning": "balcón",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w05_34.png"
+    },
+    {
+     "hangul": "지붕",
+     "transcription": "yi-bung",
+     "meaning": "tejado",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w05_35.png"
+    },
+    {
+     "hangul": "담장",
+     "transcription": "dam-yang",
+     "meaning": "muro",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w05_36.png"
+    },
+    {
+     "hangul": "대문",
+     "transcription": "de-mun",
+     "meaning": "portón",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w05_37.png"
+    },
+    {
+     "hangul": "열쇠",
+     "transcription": "yŏl-swe",
+     "meaning": "llave",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w05_38.png"
+    },
+    {
+     "hangul": "초인종",
+     "transcription": "cho-in-yong",
+     "meaning": "timbre",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w05_39.png"
+    },
+    {
+     "hangul": "우편함",
+     "transcription": "u-pyŏn-ham",
+     "meaning": "buzón",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w05_40.png"
+    }
+   ]
+  },
+  {
+   "id": "v-05-f",
+   "code": "05-F",
+   "part": 5,
+   "title": "Limpieza y confort",
+   "title_ko": "청소와 정리",
+   "subtitle": "cortinas, cojines y útiles de limpieza",
+   "page": 46,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-05-f/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-05-f.mp3",
+   "duration": 113.35,
+   "words": [
+    {
+     "hangul": "커튼",
+     "transcription": "kŏ-tŭn",
+     "meaning": "cortina",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w05_41.png"
+    },
+    {
+     "hangul": "양탄자",
+     "transcription": "yang-tan-ya",
+     "meaning": "alfombra",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w05_42.png"
+    },
+    {
+     "hangul": "쿠션",
+     "transcription": "ku-shyŏn",
+     "meaning": "cojín",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w05_43.png"
+    },
+    {
+     "hangul": "담요",
+     "transcription": "dam-yo",
+     "meaning": "frazada",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w05_44.png"
+    },
+    {
+     "hangul": "자물쇠",
+     "transcription": "ya-mul-swe",
+     "meaning": "candado",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w05_45.png"
+    },
+    {
+     "hangul": "청소기",
+     "transcription": "chŏng-so-gi",
+     "meaning": "aspiradora",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w05_46.png"
+    },
+    {
+     "hangul": "쓰레기통",
+     "transcription": "ssŭ-re-gi-tong",
+     "meaning": "basurero",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w05_47.png"
+    },
+    {
+     "hangul": "빗자루",
+     "transcription": "bit-ya-ru",
+     "meaning": "escoba",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w05_48.png"
+    }
+   ]
+  },
+  {
+   "id": "v-06-a",
+   "code": "06-A",
+   "part": 6,
+   "title": "Ropa y accesorios",
+   "title_ko": "옷 & 패션 소품",
+   "subtitle": "ocho palabras para ver, decir y escribir",
+   "page": 49,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-06-a/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-06-a.mp3",
+   "duration": 108.04,
+   "words": [
+    {
+     "hangul": "티셔츠",
+     "transcription": "ti-shyŏ-chŭ",
+     "meaning": "camiseta",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w06_01.png"
+    },
+    {
+     "hangul": "바지",
+     "transcription": "ba-yi",
+     "meaning": "pantalones",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w06_02.png"
+    },
+    {
+     "hangul": "치마",
+     "transcription": "chi-ma",
+     "meaning": "falda",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w06_03.png"
+    },
+    {
+     "hangul": "외투",
+     "transcription": "we-tu",
+     "meaning": "abrigo",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w06_04.png"
+    },
+    {
+     "hangul": "양말",
+     "transcription": "yang-mal",
+     "meaning": "calcetines",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w06_05.png"
+    },
+    {
+     "hangul": "신발",
+     "transcription": "shin-bal",
+     "meaning": "zapatos",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w06_06.png"
+    },
+    {
+     "hangul": "모자",
+     "transcription": "mo-ya",
+     "meaning": "gorra",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w06_07.png"
+    },
+    {
+     "hangul": "안경",
+     "transcription": "an-gyŏng",
+     "meaning": "gafas",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w06_08.png"
+    }
+   ]
+  },
+  {
+   "id": "v-06-b",
+   "code": "06-B",
+   "part": 6,
+   "title": "Camisas y abrigos",
+   "title_ko": "윗옷과 겉옷",
+   "subtitle": "camisas, chaquetas y todo lo que te pones encima",
+   "page": 50,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-06-b/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-06-b.mp3",
+   "duration": 111.7,
+   "words": [
+    {
+     "hangul": "셔츠",
+     "transcription": "shyŏ-chŭ",
+     "meaning": "camisa",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w06_09.png"
+    },
+    {
+     "hangul": "블라우스",
+     "transcription": "bŭl-la-u-sŭ",
+     "meaning": "blusa",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w06_10.png"
+    },
+    {
+     "hangul": "원피스",
+     "transcription": "wŏn-pi-sŭ",
+     "meaning": "vestido",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w06_11.png"
+    },
+    {
+     "hangul": "코트",
+     "transcription": "ko-tŭ",
+     "meaning": "abrigo largo",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w06_12.png"
+    },
+    {
+     "hangul": "재킷",
+     "transcription": "ye-kit",
+     "meaning": "chaqueta",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w06_13.png"
+    },
+    {
+     "hangul": "바람막이",
+     "transcription": "ba-ram-ma-gi",
+     "meaning": "cortavientos",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w06_14.png"
+    },
+    {
+     "hangul": "조끼",
+     "transcription": "yo-kki",
+     "meaning": "chaleco",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w06_15.png"
+    },
+    {
+     "hangul": "후드티",
+     "transcription": "hu-dŭ-ti",
+     "meaning": "sudadera con capucha",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w06_16.png"
+    }
+   ]
+  },
+  {
+   "id": "v-06-c",
+   "code": "06-C",
+   "part": 6,
+   "title": "Pantalones y ropa especial",
+   "title_ko": "바지와 특별한 옷",
+   "subtitle": "lo que te pones para trabajar, jugar, dormir y hacer deporte",
+   "page": 51,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-06-c/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-06-c.mp3",
+   "duration": 111.35,
+   "words": [
+    {
+     "hangul": "청바지",
+     "transcription": "chŏng-ba-yi",
+     "meaning": "vaqueros",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w06_17.png"
+    },
+    {
+     "hangul": "반바지",
+     "transcription": "ban-ba-yi",
+     "meaning": "pantalones cortos",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w06_18.png"
+    },
+    {
+     "hangul": "운동복",
+     "transcription": "un-dong-bok",
+     "meaning": "chándal",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w06_19.png"
+    },
+    {
+     "hangul": "잠옷",
+     "transcription": "yam-ot",
+     "meaning": "pijama",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w06_20.png"
+    },
+    {
+     "hangul": "수영복",
+     "transcription": "su-yŏng-bok",
+     "meaning": "bañador",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w06_21.png"
+    },
+    {
+     "hangul": "속옷",
+     "transcription": "sok-ot",
+     "meaning": "ropa interior",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w06_22.png"
+    },
+    {
+     "hangul": "내복",
+     "transcription": "ne-bok",
+     "meaning": "ropa térmica",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w06_23.png"
+    },
+    {
+     "hangul": "정장",
+     "transcription": "yŏng-yang",
+     "meaning": "traje",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w06_24.png"
+    }
+   ]
+  },
+  {
+   "id": "v-06-d",
+   "code": "06-D",
+   "part": 6,
+   "title": "Zapatos",
+   "title_ko": "신발",
+   "subtitle": "zapatillas, botas y todo para tus pies",
+   "page": 52,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-06-d/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-06-d.mp3",
+   "duration": 109.47,
+   "words": [
+    {
+     "hangul": "운동화",
+     "transcription": "un-dong-hwa",
+     "meaning": "zapatillas",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w06_25.png"
+    },
+    {
+     "hangul": "구두",
+     "transcription": "gu-du",
+     "meaning": "zapatos de vestir",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w06_26.png"
+    },
+    {
+     "hangul": "샌들",
+     "transcription": "sen-dŭl",
+     "meaning": "sandalias",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w06_27.png"
+    },
+    {
+     "hangul": "슬리퍼",
+     "transcription": "sŭl-li-pŏ",
+     "meaning": "zapatillas de casa",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w06_28.png"
+    },
+    {
+     "hangul": "부츠",
+     "transcription": "bu-chŭ",
+     "meaning": "botas",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w06_29.png"
+    },
+    {
+     "hangul": "장화",
+     "transcription": "yang-hwa",
+     "meaning": "botas de agua",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w06_30.png"
+    },
+    {
+     "hangul": "신발끈",
+     "transcription": "shin-bal-kkŭn",
+     "meaning": "cordón",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w06_31.png"
+    },
+    {
+     "hangul": "깔창",
+     "transcription": "kkal-chang",
+     "meaning": "plantilla",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w06_32.png"
+    }
+   ]
+  },
+  {
+   "id": "v-06-e",
+   "code": "06-E",
+   "part": 6,
+   "title": "Accesorios",
+   "title_ko": "액세서리",
+   "subtitle": "bolsos, cinturones, bufandas y cosas que llevas",
+   "page": 53,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-06-e/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-06-e.mp3",
+   "duration": 105.3,
+   "words": [
+    {
+     "hangul": "가방",
+     "transcription": "ga-bang",
+     "meaning": "bolso",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w06_33.png"
+    },
+    {
+     "hangul": "배낭",
+     "transcription": "be-nang",
+     "meaning": "mochila",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w06_34.png"
+    },
+    {
+     "hangul": "지갑",
+     "transcription": "yi-gap",
+     "meaning": "cartera",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w06_35.png"
+    },
+    {
+     "hangul": "벨트",
+     "transcription": "bel-tŭ",
+     "meaning": "cinturón",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w06_36.png"
+    },
+    {
+     "hangul": "목도리",
+     "transcription": "mok-do-ri",
+     "meaning": "bufanda",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w06_37.png"
+    },
+    {
+     "hangul": "장갑",
+     "transcription": "yang-gap",
+     "meaning": "guantes",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w06_38.png"
+    },
+    {
+     "hangul": "우산",
+     "transcription": "u-san",
+     "meaning": "paraguas",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w06_39.png"
+    },
+    {
+     "hangul": "팔찌",
+     "transcription": "pal-tchi",
+     "meaning": "pulsera",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w06_40.png"
+    }
+   ]
+  },
+  {
+   "id": "v-06-f",
+   "code": "06-F",
+   "part": 6,
+   "title": "Joyas y detalles",
+   "title_ko": "장신구와 소품",
+   "subtitle": "pequeños detalles que completan tu look",
+   "page": 54,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-06-f/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-06-f.mp3",
+   "duration": 110.5,
+   "words": [
+    {
+     "hangul": "목걸이",
+     "transcription": "mok-gŏl-i",
+     "meaning": "collar",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w06_41.png"
+    },
+    {
+     "hangul": "귀걸이",
+     "transcription": "gwi-gŏl-i",
+     "meaning": "pendientes",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w06_42.png"
+    },
+    {
+     "hangul": "반지",
+     "transcription": "ban-yi",
+     "meaning": "anillo",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w06_43.png"
+    },
+    {
+     "hangul": "머리핀",
+     "transcription": "mŏ-ri-pin",
+     "meaning": "pinza",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w06_44.png"
+    },
+    {
+     "hangul": "빗",
+     "transcription": "bit",
+     "meaning": "peine",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w06_45.png"
+    },
+    {
+     "hangul": "선글라스",
+     "transcription": "sŏn-gŭl-la-sŭ",
+     "meaning": "gafas de sol",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w06_46.png"
+    },
+    {
+     "hangul": "넥타이",
+     "transcription": "nek-ta-i",
+     "meaning": "corbata",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w06_47.png"
+    },
+    {
+     "hangul": "단추",
+     "transcription": "dan-chu",
+     "meaning": "botón",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w06_48.png"
+    }
+   ]
+  },
+  {
+   "id": "v-07-a",
+   "code": "07-A",
+   "part": 7,
+   "title": "Familia y personas",
+   "title_ko": "가족 & 사람",
+   "subtitle": "ocho palabras para ver, decir y escribir",
+   "page": 57,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-07-a/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-07-a.mp3",
+   "duration": 119.48,
+   "words": [
+    {
+     "hangul": "엄마",
+     "transcription": "ŏm-ma",
+     "meaning": "mamá",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w07_01.png"
+    },
+    {
+     "hangul": "아빠",
+     "transcription": "a-ppa",
+     "meaning": "papá",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w07_02.png"
+    },
+    {
+     "hangul": "할머니",
+     "transcription": "hal-mŏ-ni",
+     "meaning": "abuela",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w07_03.png"
+    },
+    {
+     "hangul": "할아버지",
+     "transcription": "ha-ra-bŏ-yi",
+     "meaning": "abuelo",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w07_04.png"
+    },
+    {
+     "hangul": "언니",
+     "transcription": "ŏn-ni",
+     "meaning": "hermana mayor (chica)",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w07_05.png"
+    },
+    {
+     "hangul": "오빠",
+     "transcription": "o-ppa",
+     "meaning": "hermano mayor (chica)",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w07_06.png"
+    },
+    {
+     "hangul": "동생",
+     "transcription": "dong-seng",
+     "meaning": "hermano menor",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w07_07.png"
+    },
+    {
+     "hangul": "누나",
+     "transcription": "nu-na",
+     "meaning": "hermana mayor (chico)",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w07_08.png"
+    }
+   ]
+  },
+  {
+   "id": "v-07-b",
+   "code": "07-B",
+   "part": 7,
+   "title": "Hermanos y parientes",
+   "title_ko": "형제와 친척",
+   "subtitle": "hermanos, hermanas y la familia extensa",
+   "page": 58,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-07-b/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-07-b.mp3",
+   "duration": 119.73,
+   "words": [
+    {
+     "hangul": "형",
+     "transcription": "hyŏng",
+     "meaning": "hermano mayor (chico)",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w07_09.png"
+    },
+    {
+     "hangul": "남동생",
+     "transcription": "nam-dong-seng",
+     "meaning": "hermano menor",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w07_10.png"
+    },
+    {
+     "hangul": "여동생",
+     "transcription": "yŏ-dong-seng",
+     "meaning": "hermana menor",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w07_11.png"
+    },
+    {
+     "hangul": "삼촌",
+     "transcription": "sam-chon",
+     "meaning": "tío",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w07_12.png"
+    },
+    {
+     "hangul": "이모",
+     "transcription": "i-mo",
+     "meaning": "tía materna",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w07_13.png"
+    },
+    {
+     "hangul": "고모",
+     "transcription": "go-mo",
+     "meaning": "tía paterna",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w07_14.png"
+    },
+    {
+     "hangul": "외삼촌",
+     "transcription": "we-sam-chon",
+     "meaning": "tío materno",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w07_15.png"
+    },
+    {
+     "hangul": "사촌",
+     "transcription": "sa-chon",
+     "meaning": "primo, prima",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w07_16.png"
+    }
+   ]
+  },
+  {
+   "id": "v-07-c",
+   "code": "07-C",
+   "part": 7,
+   "title": "Miembros de la familia",
+   "title_ko": "가족",
+   "subtitle": "las personas más cercanas a ti",
+   "page": 59,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-07-c/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-07-c.mp3",
+   "duration": 112.35,
+   "words": [
+    {
+     "hangul": "가족",
+     "transcription": "ga-yok",
+     "meaning": "familia",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w07_17.png"
+    },
+    {
+     "hangul": "부모님",
+     "transcription": "bu-mo-nim",
+     "meaning": "padres",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w07_18.png"
+    },
+    {
+     "hangul": "아들",
+     "transcription": "a-dŭl",
+     "meaning": "hijo",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w07_19.png"
+    },
+    {
+     "hangul": "딸",
+     "transcription": "ttal",
+     "meaning": "hija",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w07_20.png"
+    },
+    {
+     "hangul": "남편",
+     "transcription": "nam-pyŏn",
+     "meaning": "marido",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w07_21.png"
+    },
+    {
+     "hangul": "아내",
+     "transcription": "a-ne",
+     "meaning": "esposa",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w07_22.png"
+    },
+    {
+     "hangul": "손자",
+     "transcription": "son-ya",
+     "meaning": "nieto",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w07_23.png"
+    },
+    {
+     "hangul": "손녀",
+     "transcription": "son-nyŏ",
+     "meaning": "nieta",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w07_24.png"
+    }
+   ]
+  },
+  {
+   "id": "v-07-d",
+   "code": "07-D",
+   "part": 7,
+   "title": "Amigos y escuela",
+   "title_ko": "친구와 학교",
+   "subtitle": "personas que ves cada día",
+   "page": 60,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-07-d/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-07-d.mp3",
+   "duration": 111.27,
+   "words": [
+    {
+     "hangul": "친구",
+     "transcription": "chin-gu",
+     "meaning": "amigo, amiga",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w07_25.png"
+    },
+    {
+     "hangul": "선생님",
+     "transcription": "sŏn-seng-nim",
+     "meaning": "profesor",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w07_26.png"
+    },
+    {
+     "hangul": "학생",
+     "transcription": "hak-seng",
+     "meaning": "estudiante",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w07_27.png"
+    },
+    {
+     "hangul": "아기",
+     "transcription": "a-gi",
+     "meaning": "bebé",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w07_28.png"
+    },
+    {
+     "hangul": "어른",
+     "transcription": "ŏ-rŭn",
+     "meaning": "adulto",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w07_29.png"
+    },
+    {
+     "hangul": "아이",
+     "transcription": "a-i",
+     "meaning": "niño",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w07_30.png"
+    },
+    {
+     "hangul": "남자",
+     "transcription": "nam-ya",
+     "meaning": "hombre",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w07_31.png"
+    },
+    {
+     "hangul": "여자",
+     "transcription": "yŏ-ya",
+     "meaning": "mujer",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w07_32.png"
+    }
+   ]
+  },
+  {
+   "id": "v-07-e",
+   "code": "07-E",
+   "part": 7,
+   "title": "Gente de nuestro entorno",
+   "title_ko": "주변 사람들",
+   "subtitle": "vecinos, trabajadores y personas que encontramos",
+   "page": 61,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-07-e/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-07-e.mp3",
+   "duration": 114.39,
+   "words": [
+    {
+     "hangul": "사람",
+     "transcription": "sa-ram",
+     "meaning": "persona",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w07_33.png"
+    },
+    {
+     "hangul": "이름",
+     "transcription": "i-rŭm",
+     "meaning": "nombre",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w07_34.png"
+    },
+    {
+     "hangul": "이웃",
+     "transcription": "i-ut",
+     "meaning": "vecino",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w07_35.png"
+    },
+    {
+     "hangul": "손님",
+     "transcription": "son-nim",
+     "meaning": "cliente",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w07_36.png"
+    },
+    {
+     "hangul": "주인",
+     "transcription": "yu-in",
+     "meaning": "dueño",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w07_37.png"
+    },
+    {
+     "hangul": "직원",
+     "transcription": "yig-wŏn",
+     "meaning": "empleado",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w07_38.png"
+    },
+    {
+     "hangul": "사장님",
+     "transcription": "sa-yang-nim",
+     "meaning": "jefe",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w07_39.png"
+    },
+    {
+     "hangul": "동료",
+     "transcription": "dong-ryo",
+     "meaning": "compañero de trabajo",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w07_40.png"
+    }
+   ]
+  },
+  {
+   "id": "v-07-f",
+   "code": "07-F",
+   "part": 7,
+   "title": "Días y personas especiales",
+   "title_ko": "특별한 날과 사람",
+   "subtitle": "bodas, familia y caras amigas",
+   "page": 62,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-07-f/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-07-f.mp3",
+   "duration": 116.47,
+   "words": [
+    {
+     "hangul": "부부",
+     "transcription": "bu-bu",
+     "meaning": "pareja casada",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w07_41.png"
+    },
+    {
+     "hangul": "형제",
+     "transcription": "hyŏng-ye",
+     "meaning": "hermanos",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w07_42.png"
+    },
+    {
+     "hangul": "자매",
+     "transcription": "ya-me",
+     "meaning": "hermanas",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w07_43.png"
+    },
+    {
+     "hangul": "신랑",
+     "transcription": "shin-rang",
+     "meaning": "novio",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w07_44.png"
+    },
+    {
+     "hangul": "신부",
+     "transcription": "shin-bu",
+     "meaning": "novia",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w07_45.png"
+    },
+    {
+     "hangul": "아저씨",
+     "transcription": "a-yŏ-ssi",
+     "meaning": "señor",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w07_46.png"
+    },
+    {
+     "hangul": "아주머니",
+     "transcription": "a-yu-mŏ-ni",
+     "meaning": "señora",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w07_47.png"
+    },
+    {
+     "hangul": "어린이",
+     "transcription": "ŏ-rin-i",
+     "meaning": "niños, niñas",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w07_48.png"
+    }
+   ]
+  },
+  {
+   "id": "v-08-a",
+   "code": "08-A",
+   "part": 8,
+   "title": "Tiempo y clima",
+   "title_ko": "날짜·시간·날씨",
+   "subtitle": "ocho palabras para ver, decir y escribir",
+   "page": 65,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-08-a/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-08-a.mp3",
+   "duration": 107.31,
+   "words": [
+    {
+     "hangul": "오늘",
+     "transcription": "o-nŭl",
+     "meaning": "hoy",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w08_01.png"
+    },
+    {
+     "hangul": "내일",
+     "transcription": "ne-il",
+     "meaning": "mañana",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w08_02.png"
+    },
+    {
+     "hangul": "어제",
+     "transcription": "ŏ-ye",
+     "meaning": "ayer",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w08_03.png"
+    },
+    {
+     "hangul": "아침",
+     "transcription": "a-chim",
+     "meaning": "la mañana",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w08_04.png"
+    },
+    {
+     "hangul": "점심",
+     "transcription": "yŏm-shim",
+     "meaning": "almuerzo",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w08_05.png"
+    },
+    {
+     "hangul": "저녁",
+     "transcription": "yŏ-nyŏk",
+     "meaning": "atardecer",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w08_06.png"
+    },
+    {
+     "hangul": "밤",
+     "transcription": "bam",
+     "meaning": "noche",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w08_07.png"
+    },
+    {
+     "hangul": "새벽",
+     "transcription": "se-byŏk",
+     "meaning": "madrugada",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w08_08.png"
+    }
+   ]
+  },
+  {
+   "id": "v-08-b",
+   "code": "08-B",
+   "part": 8,
+   "title": "Cuatro estaciones y días",
+   "title_ko": "사계절과 요일",
+   "subtitle": "primavera, verano, otoño, invierno y los días de la semana",
+   "page": 66,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-08-b/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-08-b.mp3",
+   "duration": 120.43,
+   "words": [
+    {
+     "hangul": "봄",
+     "transcription": "bom",
+     "meaning": "primavera",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w08_09.png"
+    },
+    {
+     "hangul": "여름",
+     "transcription": "yŏ-rŭm",
+     "meaning": "verano",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w08_10.png"
+    },
+    {
+     "hangul": "가을",
+     "transcription": "ga-ŭl",
+     "meaning": "otoño",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w08_11.png"
+    },
+    {
+     "hangul": "겨울",
+     "transcription": "gyŏ-ul",
+     "meaning": "invierno",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w08_12.png"
+    },
+    {
+     "hangul": "월요일",
+     "transcription": "wŏ-ryo-il",
+     "meaning": "lunes",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w08_13.png"
+    },
+    {
+     "hangul": "화요일",
+     "transcription": "hwa-yo-il",
+     "meaning": "martes",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w08_14.png"
+    },
+    {
+     "hangul": "수요일",
+     "transcription": "su-yo-il",
+     "meaning": "miércoles",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w08_15.png"
+    },
+    {
+     "hangul": "목요일",
+     "transcription": "mo-gyo-il",
+     "meaning": "jueves",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w08_16.png"
+    }
+   ]
+  },
+  {
+   "id": "v-08-c",
+   "code": "08-C",
+   "part": 8,
+   "title": "Días y partes del día",
+   "title_ko": "요일과 하루",
+   "subtitle": "el final de la semana y las horas del día",
+   "page": 67,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-08-c/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-08-c.mp3",
+   "duration": 113.46,
+   "words": [
+    {
+     "hangul": "금요일",
+     "transcription": "gŭ-myo-il",
+     "meaning": "viernes",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w08_17.png"
+    },
+    {
+     "hangul": "토요일",
+     "transcription": "to-yo-il",
+     "meaning": "sábado",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w08_18.png"
+    },
+    {
+     "hangul": "일요일",
+     "transcription": "i-ryo-il",
+     "meaning": "domingo",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w08_19.png"
+    },
+    {
+     "hangul": "주말",
+     "transcription": "yu-mal",
+     "meaning": "fin de semana",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w08_20.png"
+    },
+    {
+     "hangul": "평일",
+     "transcription": "pyŏng-il",
+     "meaning": "día laborable",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w08_21.png"
+    },
+    {
+     "hangul": "오전",
+     "transcription": "o-yŏn",
+     "meaning": "mañana (a. m.)",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w08_22.png"
+    },
+    {
+     "hangul": "오후",
+     "transcription": "o-hu",
+     "meaning": "tarde (p. m.)",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w08_23.png"
+    },
+    {
+     "hangul": "정오",
+     "transcription": "yŏng-o",
+     "meaning": "mediodía",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w08_24.png"
+    }
+   ]
+  },
+  {
+   "id": "v-08-d",
+   "code": "08-D",
+   "part": 8,
+   "title": "El clima",
+   "title_ko": "날씨",
+   "subtitle": "sol, lluvia, viento y lo que trae el cielo",
+   "page": 68,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-08-d/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-08-d.mp3",
+   "duration": 108.37,
+   "words": [
+    {
+     "hangul": "날씨",
+     "transcription": "nal-ssi",
+     "meaning": "clima",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w08_25.png"
+    },
+    {
+     "hangul": "비",
+     "transcription": "bi",
+     "meaning": "lluvia",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w08_26.png"
+    },
+    {
+     "hangul": "눈",
+     "transcription": "nun",
+     "meaning": "nieve",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w08_27.png"
+    },
+    {
+     "hangul": "바람",
+     "transcription": "ba-ram",
+     "meaning": "viento",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w08_28.png"
+    },
+    {
+     "hangul": "구름",
+     "transcription": "gu-rŭm",
+     "meaning": "nube",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w08_29.png"
+    },
+    {
+     "hangul": "맑음",
+     "transcription": "mal-gŭm",
+     "meaning": "despejado",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w08_30.png"
+    },
+    {
+     "hangul": "흐림",
+     "transcription": "hŭ-rim",
+     "meaning": "nublado",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w08_31.png"
+    },
+    {
+     "hangul": "무지개",
+     "transcription": "mu-yi-ge",
+     "meaning": "arcoíris",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w08_32.png"
+    }
+   ]
+  },
+  {
+   "id": "v-08-e",
+   "code": "08-E",
+   "part": 8,
+   "title": "Calor, frío y tormentas",
+   "title_ko": "더위와 추위",
+   "subtitle": "palabras del clima para cualquier día",
+   "page": 69,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-08-e/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-08-e.mp3",
+   "duration": 110.62,
+   "words": [
+    {
+     "hangul": "기온",
+     "transcription": "gi-on",
+     "meaning": "temperatura",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w08_33.png"
+    },
+    {
+     "hangul": "더위",
+     "transcription": "dŏ-wi",
+     "meaning": "calor",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w08_34.png"
+    },
+    {
+     "hangul": "추위",
+     "transcription": "chu-wi",
+     "meaning": "frío",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w08_35.png"
+    },
+    {
+     "hangul": "장마",
+     "transcription": "yang-ma",
+     "meaning": "temporada de lluvias",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w08_36.png"
+    },
+    {
+     "hangul": "태풍",
+     "transcription": "te-pung",
+     "meaning": "tifón",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w08_37.png"
+    },
+    {
+     "hangul": "안개",
+     "transcription": "an-ge",
+     "meaning": "niebla",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w08_38.png"
+    },
+    {
+     "hangul": "천둥",
+     "transcription": "chŏn-dung",
+     "meaning": "trueno",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w08_39.png"
+    },
+    {
+     "hangul": "번개",
+     "transcription": "bŏn-ge",
+     "meaning": "relámpago",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w08_40.png"
+    }
+   ]
+  },
+  {
+   "id": "v-08-f",
+   "code": "08-F",
+   "part": 8,
+   "title": "Cómo decir la hora",
+   "title_ko": "시간 말하기",
+   "subtitle": "horas, minutos y días que pasan",
+   "page": 70,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-08-f/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-08-f.mp3",
+   "duration": 106.12,
+   "words": [
+    {
+     "hangul": "시",
+     "transcription": "shi",
+     "meaning": "hora",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w08_41.png"
+    },
+    {
+     "hangul": "분",
+     "transcription": "bun",
+     "meaning": "minuto",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w08_42.png"
+    },
+    {
+     "hangul": "초",
+     "transcription": "cho",
+     "meaning": "segundo",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w08_43.png"
+    },
+    {
+     "hangul": "시간",
+     "transcription": "shi-gan",
+     "meaning": "tiempo",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w08_44.png"
+    },
+    {
+     "hangul": "하루",
+     "transcription": "ha-ru",
+     "meaning": "día",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w08_45.png"
+    },
+    {
+     "hangul": "주",
+     "transcription": "yu",
+     "meaning": "semana",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w08_46.png"
+    },
+    {
+     "hangul": "달",
+     "transcription": "dal",
+     "meaning": "mes",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w08_47.png"
+    },
+    {
+     "hangul": "년",
+     "transcription": "nyŏn",
+     "meaning": "año",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w08_48.png"
+    }
+   ]
+  },
+  {
+   "id": "v-09-a",
+   "code": "09-A",
+   "part": 9,
+   "title": "Colores, formas y contrarios",
+   "title_ko": "색깔·모양·반대말",
+   "subtitle": "ocho palabras para ver, decir y escribir",
+   "page": 73,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-09-a/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-09-a.mp3",
+   "duration": 111.74,
+   "words": [
+    {
+     "hangul": "빨강",
+     "transcription": "ppal-gang",
+     "meaning": "rojo",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w09_01.png"
+    },
+    {
+     "hangul": "파랑",
+     "transcription": "pa-rang",
+     "meaning": "azul",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w09_02.png"
+    },
+    {
+     "hangul": "노랑",
+     "transcription": "no-rang",
+     "meaning": "amarillo",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w09_03.png"
+    },
+    {
+     "hangul": "초록",
+     "transcription": "cho-rok",
+     "meaning": "verde",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w09_04.png"
+    },
+    {
+     "hangul": "주황",
+     "transcription": "yu-hwang",
+     "meaning": "naranja",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w09_05.png"
+    },
+    {
+     "hangul": "보라",
+     "transcription": "bo-ra",
+     "meaning": "morado",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w09_06.png"
+    },
+    {
+     "hangul": "하양",
+     "transcription": "ha-yang",
+     "meaning": "blanco",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w09_07.png"
+    },
+    {
+     "hangul": "검정",
+     "transcription": "gŏm-yŏng",
+     "meaning": "negro",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w09_08.png"
+    }
+   ]
+  },
+  {
+   "id": "v-09-b",
+   "code": "09-B",
+   "part": 9,
+   "title": "Más colores y formas",
+   "title_ko": "색깔과 모양",
+   "subtitle": "rosa, marrón, gris y las primeras formas",
+   "page": 74,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-09-b/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-09-b.mp3",
+   "duration": 112.18,
+   "words": [
+    {
+     "hangul": "분홍",
+     "transcription": "bun-hong",
+     "meaning": "rosa",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w09_09.png"
+    },
+    {
+     "hangul": "갈색",
+     "transcription": "gal-sek",
+     "meaning": "marrón",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w09_10.png"
+    },
+    {
+     "hangul": "회색",
+     "transcription": "hwe-sek",
+     "meaning": "gris",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w09_11.png"
+    },
+    {
+     "hangul": "금색",
+     "transcription": "gŭm-sek",
+     "meaning": "dorado",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w09_12.png"
+    },
+    {
+     "hangul": "은색",
+     "transcription": "ŭn-sek",
+     "meaning": "plateado",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w09_13.png"
+    },
+    {
+     "hangul": "동그라미",
+     "transcription": "dong-gŭ-ra-mi",
+     "meaning": "círculo",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w09_14.png"
+    },
+    {
+     "hangul": "세모",
+     "transcription": "se-mo",
+     "meaning": "triángulo",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w09_15.png"
+    },
+    {
+     "hangul": "네모",
+     "transcription": "ne-mo",
+     "meaning": "cuadrado",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w09_16.png"
+    }
+   ]
+  },
+  {
+   "id": "v-09-c",
+   "code": "09-C",
+   "part": 9,
+   "title": "Más formas",
+   "title_ko": "여러 가지 모양",
+   "subtitle": "estrellas, corazones y líneas",
+   "page": 75,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-09-c/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-09-c.mp3",
+   "duration": 114.79,
+   "words": [
+    {
+     "hangul": "별",
+     "transcription": "byŏl",
+     "meaning": "estrella",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w09_17.png"
+    },
+    {
+     "hangul": "하트",
+     "transcription": "ha-tŭ",
+     "meaning": "corazón",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w09_18.png"
+    },
+    {
+     "hangul": "마름모",
+     "transcription": "ma-rŭm-mo",
+     "meaning": "rombo",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w09_19.png"
+    },
+    {
+     "hangul": "오각형",
+     "transcription": "o-gak-hyŏng",
+     "meaning": "pentágono",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w09_20.png"
+    },
+    {
+     "hangul": "육각형",
+     "transcription": "yuk-gak-hyŏng",
+     "meaning": "hexágono",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w09_21.png"
+    },
+    {
+     "hangul": "타원",
+     "transcription": "ta-wŏn",
+     "meaning": "óvalo",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w09_22.png"
+    },
+    {
+     "hangul": "반원",
+     "transcription": "ban-wŏn",
+     "meaning": "semicírculo",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w09_23.png"
+    },
+    {
+     "hangul": "선",
+     "transcription": "sŏn",
+     "meaning": "línea",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w09_24.png"
+    }
+   ]
+  },
+  {
+   "id": "v-09-d",
+   "code": "09-D",
+   "part": 9,
+   "title": "Contrarios: tamaño",
+   "title_ko": "반대말 (1)",
+   "subtitle": "pares de tamaño y altura",
+   "page": 76,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-09-d/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-09-d.mp3",
+   "duration": 118.44,
+   "words": [
+    {
+     "hangul": "크다",
+     "transcription": "kŭ-da",
+     "meaning": "grande",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w09_25.png"
+    },
+    {
+     "hangul": "작다",
+     "transcription": "yak-da",
+     "meaning": "pequeño",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w09_26.png"
+    },
+    {
+     "hangul": "길다",
+     "transcription": "gil-da",
+     "meaning": "largo",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w09_27.png"
+    },
+    {
+     "hangul": "짧다",
+     "transcription": "tchal-da",
+     "meaning": "corto",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w09_28.png"
+    },
+    {
+     "hangul": "높다",
+     "transcription": "nop-da",
+     "meaning": "alto",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w09_29.png"
+    },
+    {
+     "hangul": "낮다",
+     "transcription": "nat-da",
+     "meaning": "bajo",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w09_30.png"
+    },
+    {
+     "hangul": "많다",
+     "transcription": "man-ta",
+     "meaning": "mucho",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w09_31.png"
+    },
+    {
+     "hangul": "적다",
+     "transcription": "yŏk-da",
+     "meaning": "poco",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w09_32.png"
+    }
+   ]
+  },
+  {
+   "id": "v-09-e",
+   "code": "09-E",
+   "part": 9,
+   "title": "Contrarios: calor y velocidad",
+   "title_ko": "반대말 (2)",
+   "subtitle": "pares de temperatura, velocidad y peso",
+   "page": 77,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-09-e/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-09-e.mp3",
+   "duration": 113.85,
+   "words": [
+    {
+     "hangul": "뜨겁다",
+     "transcription": "ttŭ-gŏp-da",
+     "meaning": "caliente",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w09_33.png"
+    },
+    {
+     "hangul": "차갑다",
+     "transcription": "cha-gap-da",
+     "meaning": "frío",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w09_34.png"
+    },
+    {
+     "hangul": "빠르다",
+     "transcription": "ppa-rŭ-da",
+     "meaning": "rápido",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w09_35.png"
+    },
+    {
+     "hangul": "느리다",
+     "transcription": "nŭ-ri-da",
+     "meaning": "lento",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w09_36.png"
+    },
+    {
+     "hangul": "무겁다",
+     "transcription": "mu-gŏp-da",
+     "meaning": "pesado",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w09_37.png"
+    },
+    {
+     "hangul": "가볍다",
+     "transcription": "ga-byŏp-da",
+     "meaning": "ligero",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w09_38.png"
+    },
+    {
+     "hangul": "밝다",
+     "transcription": "bak-da",
+     "meaning": "luminoso",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w09_39.png"
+    },
+    {
+     "hangul": "어둡다",
+     "transcription": "ŏ-dup-da",
+     "meaning": "oscuro",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w09_40.png"
+    }
+   ]
+  },
+  {
+   "id": "v-09-f",
+   "code": "09-F",
+   "part": 9,
+   "title": "Contrarios: bueno y malo",
+   "title_ko": "반대말 (3)",
+   "subtitle": "gustos, sabores, belleza y cosas nuevas",
+   "page": 78,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-09-f/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-09-f.mp3",
+   "duration": 122.17,
+   "words": [
+    {
+     "hangul": "좋다",
+     "transcription": "yo-ta",
+     "meaning": "bueno",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w09_41.png"
+    },
+    {
+     "hangul": "싫다",
+     "transcription": "shil-ta",
+     "meaning": "no gustar",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w09_42.png"
+    },
+    {
+     "hangul": "맛있다",
+     "transcription": "ma-shit-da",
+     "meaning": "delicioso",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w09_43.png"
+    },
+    {
+     "hangul": "맵다",
+     "transcription": "mep-da",
+     "meaning": "picante",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w09_44.png"
+    },
+    {
+     "hangul": "예쁘다",
+     "transcription": "ye-ppŭ-da",
+     "meaning": "bonito",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w09_45.png"
+    },
+    {
+     "hangul": "귀엽다",
+     "transcription": "gwi-yŏp-da",
+     "meaning": "adorable",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w09_46.png"
+    },
+    {
+     "hangul": "새것",
+     "transcription": "se-gŏt",
+     "meaning": "cosa nueva",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w09_47.png"
+    },
+    {
+     "hangul": "헌것",
+     "transcription": "hŏn-gŏt",
+     "meaning": "cosa vieja",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w09_48.png"
+    }
+   ]
+  },
+  {
+   "id": "v-10-a",
+   "code": "10-A",
+   "part": 10,
+   "title": "Lugares de la ciudad",
+   "title_ko": "동네 & 장소",
+   "subtitle": "ocho palabras para ver, decir y escribir",
+   "page": 81,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-10-a/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-10-a.mp3",
+   "duration": 107.26,
+   "words": [
+    {
+     "hangul": "집",
+     "transcription": "yip",
+     "meaning": "casa",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w10_01.png"
+    },
+    {
+     "hangul": "학교",
+     "transcription": "hak-gyo",
+     "meaning": "escuela",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w10_02.png"
+    },
+    {
+     "hangul": "회사",
+     "transcription": "hwe-sa",
+     "meaning": "empresa",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w10_03.png"
+    },
+    {
+     "hangul": "마트",
+     "transcription": "ma-tŭ",
+     "meaning": "supermercado",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w10_04.png"
+    },
+    {
+     "hangul": "편의점",
+     "transcription": "pyŏn-ŭi-yŏm",
+     "meaning": "tienda de conveniencia",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w10_05.png"
+    },
+    {
+     "hangul": "카페",
+     "transcription": "ka-pe",
+     "meaning": "cafetería",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w10_06.png"
+    },
+    {
+     "hangul": "약국",
+     "transcription": "yak-guk",
+     "meaning": "farmacia",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w10_07.png"
+    },
+    {
+     "hangul": "공원",
+     "transcription": "gong-wŏn",
+     "meaning": "parque",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w10_08.png"
+    }
+   ]
+  },
+  {
+   "id": "v-10-b",
+   "code": "10-B",
+   "part": 10,
+   "title": "Tiendas y paradas del barrio",
+   "title_ko": "골목길 가게들",
+   "subtitle": "las tiendas y paradas de tu barrio",
+   "page": 82,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-10-b/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-10-b.mp3",
+   "duration": 119.85,
+   "words": [
+    {
+     "hangul": "지하철역",
+     "transcription": "yi-ha-chŏl-yŏk",
+     "meaning": "estación de metro",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w10_09.png"
+    },
+    {
+     "hangul": "버스 정류장",
+     "transcription": "bŏ-sŭ yŏng-ryu-yang",
+     "meaning": "parada de autobús",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w10_10.png"
+    },
+    {
+     "hangul": "은행",
+     "transcription": "ŭn-heng",
+     "meaning": "banco",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w10_11.png"
+    },
+    {
+     "hangul": "우체국",
+     "transcription": "u-che-guk",
+     "meaning": "oficina de correos",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w10_12.png"
+    },
+    {
+     "hangul": "식당",
+     "transcription": "shik-dang",
+     "meaning": "restaurante",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w10_13.png"
+    },
+    {
+     "hangul": "빵집",
+     "transcription": "ppang-yip",
+     "meaning": "panadería",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w10_14.png"
+    },
+    {
+     "hangul": "서점",
+     "transcription": "sŏ-yŏm",
+     "meaning": "librería",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w10_15.png"
+    },
+    {
+     "hangul": "세탁소",
+     "transcription": "se-tak-so",
+     "meaning": "lavandería",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w10_16.png"
+    }
+   ]
+  },
+  {
+   "id": "v-10-c",
+   "code": "10-C",
+   "part": 10,
+   "title": "Tiendas y cultura",
+   "title_ko": "가게와 문화 공간",
+   "subtitle": "lugares para comprar, leer y ver",
+   "page": 83,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-10-c/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-10-c.mp3",
+   "duration": 120.38,
+   "words": [
+    {
+     "hangul": "미용실",
+     "transcription": "mi-yong-shil",
+     "meaning": "peluquería",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w10_17.png"
+    },
+    {
+     "hangul": "도서관",
+     "transcription": "do-sŏ-gwan",
+     "meaning": "biblioteca",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w10_18.png"
+    },
+    {
+     "hangul": "영화관",
+     "transcription": "yŏng-hwa-gwan",
+     "meaning": "cine",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w10_19.png"
+    },
+    {
+     "hangul": "백화점",
+     "transcription": "bek-hwa-yŏm",
+     "meaning": "grandes almacenes",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w10_20.png"
+    },
+    {
+     "hangul": "시장",
+     "transcription": "shi-yang",
+     "meaning": "mercado",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w10_21.png"
+    },
+    {
+     "hangul": "슈퍼마켓",
+     "transcription": "shyu-pŏ-ma-ket",
+     "meaning": "tienda de barrio",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w10_22.png"
+    },
+    {
+     "hangul": "문구점",
+     "transcription": "mun-gu-yŏm",
+     "meaning": "papelería",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w10_23.png"
+    },
+    {
+     "hangul": "꽃집",
+     "transcription": "kkot-yip",
+     "meaning": "floristería",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w10_24.png"
+    }
+   ]
+  },
+  {
+   "id": "v-10-d",
+   "code": "10-D",
+   "part": 10,
+   "title": "Lugares públicos",
+   "title_ko": "공공 장소",
+   "subtitle": "estaciones, servicios y edificios grandes",
+   "page": 84,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-10-d/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-10-d.mp3",
+   "duration": 119.0,
+   "words": [
+    {
+     "hangul": "경찰서",
+     "transcription": "gyŏng-chal-sŏ",
+     "meaning": "comisaría",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w10_25.png"
+    },
+    {
+     "hangul": "소방서",
+     "transcription": "so-bang-sŏ",
+     "meaning": "parque de bomberos",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w10_26.png"
+    },
+    {
+     "hangul": "주유소",
+     "transcription": "yu-yu-so",
+     "meaning": "gasolinera",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w10_27.png"
+    },
+    {
+     "hangul": "주차장",
+     "transcription": "yu-cha-yang",
+     "meaning": "aparcamiento",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w10_28.png"
+    },
+    {
+     "hangul": "아파트",
+     "transcription": "a-pa-tŭ",
+     "meaning": "apartamento",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w10_29.png"
+    },
+    {
+     "hangul": "공항",
+     "transcription": "gong-hang",
+     "meaning": "aeropuerto",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w10_30.png"
+    },
+    {
+     "hangul": "기차역",
+     "transcription": "gi-cha-yŏk",
+     "meaning": "estación de tren",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w10_31.png"
+    },
+    {
+     "hangul": "버스터미널",
+     "transcription": "bŏ-sŭ-tŏ-mi-nŏl",
+     "meaning": "terminal de autobuses",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w10_32.png"
+    }
+   ]
+  },
+  {
+   "id": "v-10-e",
+   "code": "10-E",
+   "part": 10,
+   "title": "En la calle",
+   "title_ko": "거리",
+   "subtitle": "calles, cruces y edificios",
+   "page": 85,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-10-e/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-10-e.mp3",
+   "duration": 108.94,
+   "words": [
+    {
+     "hangul": "길",
+     "transcription": "gil",
+     "meaning": "camino",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w10_33.png"
+    },
+    {
+     "hangul": "골목",
+     "transcription": "gol-mok",
+     "meaning": "callejón",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w10_34.png"
+    },
+    {
+     "hangul": "인도",
+     "transcription": "in-do",
+     "meaning": "acera",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w10_35.png"
+    },
+    {
+     "hangul": "육교",
+     "transcription": "yuk-gyo",
+     "meaning": "paso elevado",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w10_36.png"
+    },
+    {
+     "hangul": "횡단보도",
+     "transcription": "hweng-dan-bo-do",
+     "meaning": "paso de cebra",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w10_37.png"
+    },
+    {
+     "hangul": "신호등",
+     "transcription": "shin-ho-dŭng",
+     "meaning": "semáforo",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w10_38.png"
+    },
+    {
+     "hangul": "가게",
+     "transcription": "ga-ge",
+     "meaning": "tienda",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w10_39.png"
+    },
+    {
+     "hangul": "건물",
+     "transcription": "gŏn-mul",
+     "meaning": "edificio",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w10_40.png"
+    }
+   ]
+  },
+  {
+   "id": "v-10-f",
+   "code": "10-F",
+   "part": 10,
+   "title": "Cómo moverse",
+   "title_ko": "교통과 동네",
+   "subtitle": "autobuses, trenes y lugares para jugar",
+   "page": 86,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-10-f/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-10-f.mp3",
+   "duration": 109.05,
+   "words": [
+    {
+     "hangul": "버스",
+     "transcription": "bŏ-sŭ",
+     "meaning": "autobús",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w10_41.png"
+    },
+    {
+     "hangul": "지하철",
+     "transcription": "yi-ha-chŏl",
+     "meaning": "metro",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w10_42.png"
+    },
+    {
+     "hangul": "택시",
+     "transcription": "tek-shi",
+     "meaning": "taxi",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w10_43.png"
+    },
+    {
+     "hangul": "기차",
+     "transcription": "gi-cha",
+     "meaning": "tren",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w10_44.png"
+    },
+    {
+     "hangul": "비행기",
+     "transcription": "bi-heng-gi",
+     "meaning": "avión",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w10_45.png"
+    },
+    {
+     "hangul": "자전거",
+     "transcription": "ya-yŏn-gŏ",
+     "meaning": "bicicleta",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w10_46.png"
+    },
+    {
+     "hangul": "놀이터",
+     "transcription": "no-i-tŏ",
+     "meaning": "parque infantil",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w10_47.png"
+    },
+    {
+     "hangul": "도시",
+     "transcription": "do-shi",
+     "meaning": "ciudad",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w10_48.png"
+    }
+   ]
+  },
+  {
+   "id": "v-11-a",
+   "code": "11-A",
+   "part": 11,
+   "title": "Animales y naturaleza",
+   "title_ko": "동물 & 자연",
+   "subtitle": "ocho palabras para ver, decir y escribir",
+   "page": 89,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-11-a/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-11-a.mp3",
+   "duration": 112.54,
+   "words": [
+    {
+     "hangul": "강아지",
+     "transcription": "gang-a-yi",
+     "meaning": "cachorro",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w11_01.png"
+    },
+    {
+     "hangul": "고양이",
+     "transcription": "go-yang-i",
+     "meaning": "gato",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w11_02.png"
+    },
+    {
+     "hangul": "호랑이",
+     "transcription": "ho-rang-i",
+     "meaning": "tigre",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w11_03.png"
+    },
+    {
+     "hangul": "까치",
+     "transcription": "kka-chi",
+     "meaning": "urraca",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w11_04.png"
+    },
+    {
+     "hangul": "새",
+     "transcription": "se",
+     "meaning": "pájaro",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w11_05.png"
+    },
+    {
+     "hangul": "물고기",
+     "transcription": "mul-go-gi",
+     "meaning": "pez",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w11_06.png"
+    },
+    {
+     "hangul": "토끼",
+     "transcription": "to-kki",
+     "meaning": "conejo",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w11_07.png"
+    },
+    {
+     "hangul": "곰",
+     "transcription": "gom",
+     "meaning": "oso",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w11_08.png"
+    }
+   ]
+  },
+  {
+   "id": "v-11-b",
+   "code": "11-B",
+   "part": 11,
+   "title": "Animales salvajes",
+   "title_ko": "야생 동물",
+   "subtitle": "animales del bosque y de la sabana",
+   "page": 90,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-11-b/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-11-b.mp3",
+   "duration": 118.17,
+   "words": [
+    {
+     "hangul": "사자",
+     "transcription": "sa-ya",
+     "meaning": "león",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w11_09.png"
+    },
+    {
+     "hangul": "코끼리",
+     "transcription": "ko-kki-ri",
+     "meaning": "elefante",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w11_10.png"
+    },
+    {
+     "hangul": "기린",
+     "transcription": "gi-rin",
+     "meaning": "jirafa",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w11_11.png"
+    },
+    {
+     "hangul": "원숭이",
+     "transcription": "wŏn-sung-i",
+     "meaning": "mono",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w11_12.png"
+    },
+    {
+     "hangul": "판다",
+     "transcription": "pan-da",
+     "meaning": "panda",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w11_13.png"
+    },
+    {
+     "hangul": "여우",
+     "transcription": "yŏ-u",
+     "meaning": "zorro",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w11_14.png"
+    },
+    {
+     "hangul": "늑대",
+     "transcription": "nŭk-de",
+     "meaning": "lobo",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w11_15.png"
+    },
+    {
+     "hangul": "사슴",
+     "transcription": "sa-sŭm",
+     "meaning": "ciervo",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w11_16.png"
+    }
+   ]
+  },
+  {
+   "id": "v-11-c",
+   "code": "11-C",
+   "part": 11,
+   "title": "Granja y bichos",
+   "title_ko": "농장 동물과 곤충",
+   "subtitle": "animales de la granja y criaturas diminutas",
+   "page": 91,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-11-c/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-11-c.mp3",
+   "duration": 111.91,
+   "words": [
+    {
+     "hangul": "소",
+     "transcription": "so",
+     "meaning": "vaca",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w11_17.png"
+    },
+    {
+     "hangul": "돼지",
+     "transcription": "dwe-yi",
+     "meaning": "cerdo",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w11_18.png"
+    },
+    {
+     "hangul": "말",
+     "transcription": "mal",
+     "meaning": "caballo",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w11_19.png"
+    },
+    {
+     "hangul": "양",
+     "transcription": "yang",
+     "meaning": "oveja",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w11_20.png"
+    },
+    {
+     "hangul": "염소",
+     "transcription": "yŏm-so",
+     "meaning": "cabra",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w11_21.png"
+    },
+    {
+     "hangul": "닭",
+     "transcription": "dak",
+     "meaning": "gallina",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w11_22.png"
+    },
+    {
+     "hangul": "오리",
+     "transcription": "o-ri",
+     "meaning": "pato",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w11_23.png"
+    },
+    {
+     "hangul": "개미",
+     "transcription": "ge-mi",
+     "meaning": "hormiga",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w11_24.png"
+    }
+   ]
+  },
+  {
+   "id": "v-11-d",
+   "code": "11-D",
+   "part": 11,
+   "title": "Bichos y vida marina",
+   "title_ko": "작은 동물과 바다 생물",
+   "subtitle": "animales que vuelan, se arrastran y nadan",
+   "page": 92,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-11-d/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-11-d.mp3",
+   "duration": 118.94,
+   "words": [
+    {
+     "hangul": "꿀벌",
+     "transcription": "kkul-bŏl",
+     "meaning": "abeja",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w11_25.png"
+    },
+    {
+     "hangul": "나비",
+     "transcription": "na-bi",
+     "meaning": "mariposa",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w11_26.png"
+    },
+    {
+     "hangul": "거미",
+     "transcription": "gŏ-mi",
+     "meaning": "araña",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w11_27.png"
+    },
+    {
+     "hangul": "개구리",
+     "transcription": "ge-gu-ri",
+     "meaning": "rana",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w11_28.png"
+    },
+    {
+     "hangul": "뱀",
+     "transcription": "bem",
+     "meaning": "serpiente",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w11_29.png"
+    },
+    {
+     "hangul": "거북이",
+     "transcription": "gŏ-bu-gi",
+     "meaning": "tortuga",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w11_30.png"
+    },
+    {
+     "hangul": "다람쥐",
+     "transcription": "da-ram-ywi",
+     "meaning": "ardilla",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w11_31.png"
+    },
+    {
+     "hangul": "고래",
+     "transcription": "go-re",
+     "meaning": "ballena",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w11_32.png"
+    }
+   ]
+  },
+  {
+   "id": "v-11-e",
+   "code": "11-E",
+   "part": 11,
+   "title": "Naturaleza",
+   "title_ko": "자연",
+   "subtitle": "árboles, flores, montañas y el mar",
+   "page": 93,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-11-e/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-11-e.mp3",
+   "duration": 107.92,
+   "words": [
+    {
+     "hangul": "나무",
+     "transcription": "na-mu",
+     "meaning": "árbol",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w11_33.png"
+    },
+    {
+     "hangul": "꽃",
+     "transcription": "kkot",
+     "meaning": "flor",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w11_34.png"
+    },
+    {
+     "hangul": "풀",
+     "transcription": "pul",
+     "meaning": "hierba",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w11_35.png"
+    },
+    {
+     "hangul": "산",
+     "transcription": "san",
+     "meaning": "montaña",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w11_36.png"
+    },
+    {
+     "hangul": "바다",
+     "transcription": "ba-da",
+     "meaning": "mar",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w11_37.png"
+    },
+    {
+     "hangul": "하늘",
+     "transcription": "ha-nŭl",
+     "meaning": "cielo",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w11_38.png"
+    },
+    {
+     "hangul": "해",
+     "transcription": "he",
+     "meaning": "sol",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w11_39.png"
+    },
+    {
+     "hangul": "돌",
+     "transcription": "dol",
+     "meaning": "piedra",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w11_40.png"
+    }
+   ]
+  },
+  {
+   "id": "v-11-f",
+   "code": "11-F",
+   "part": 11,
+   "title": "Tierra y agua",
+   "title_ko": "땅과 물",
+   "subtitle": "ríos, bosques, islas y más",
+   "page": 94,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-11-f/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-11-f.mp3",
+   "duration": 113.25,
+   "words": [
+    {
+     "hangul": "흙",
+     "transcription": "hŭk",
+     "meaning": "tierra",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w11_41.png"
+    },
+    {
+     "hangul": "모래",
+     "transcription": "mo-re",
+     "meaning": "arena",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w11_42.png"
+    },
+    {
+     "hangul": "강",
+     "transcription": "gang",
+     "meaning": "río",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w11_43.png"
+    },
+    {
+     "hangul": "호수",
+     "transcription": "ho-su",
+     "meaning": "lago",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w11_44.png"
+    },
+    {
+     "hangul": "섬",
+     "transcription": "sŏm",
+     "meaning": "isla",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w11_45.png"
+    },
+    {
+     "hangul": "숲",
+     "transcription": "sup",
+     "meaning": "bosque",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w11_46.png"
+    },
+    {
+     "hangul": "초원",
+     "transcription": "cho-wŏn",
+     "meaning": "pradera",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w11_47.png"
+    },
+    {
+     "hangul": "폭포",
+     "transcription": "pok-po",
+     "meaning": "cascada",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w11_48.png"
+    }
+   ]
+  },
+  {
+   "id": "v-12-a",
+   "code": "12-A",
+   "part": 12,
+   "title": "Verbos de cada día",
+   "title_ko": "매일 쓰는 기초 동사",
+   "subtitle": "ocho palabras para ver, decir y escribir",
+   "page": 97,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-12-a/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-12-a.mp3",
+   "duration": 104.2,
+   "words": [
+    {
+     "hangul": "자다",
+     "transcription": "ya-da",
+     "meaning": "dormir",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w12_01.png"
+    },
+    {
+     "hangul": "일어나다",
+     "transcription": "i-rŏ-na-da",
+     "meaning": "levantarse",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w12_02.png"
+    },
+    {
+     "hangul": "먹다",
+     "transcription": "mŏk-da",
+     "meaning": "comer",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w12_03.png"
+    },
+    {
+     "hangul": "마시다",
+     "transcription": "ma-shi-da",
+     "meaning": "beber",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w12_04.png"
+    },
+    {
+     "hangul": "가다",
+     "transcription": "ga-da",
+     "meaning": "ir",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w12_05.png"
+    },
+    {
+     "hangul": "오다",
+     "transcription": "o-da",
+     "meaning": "venir",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w12_06.png"
+    },
+    {
+     "hangul": "보다",
+     "transcription": "bo-da",
+     "meaning": "ver, mirar",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w12_07.png"
+    },
+    {
+     "hangul": "듣다",
+     "transcription": "dŭt-da",
+     "meaning": "escuchar",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w12_08.png"
+    }
+   ]
+  },
+  {
+   "id": "v-12-b",
+   "code": "12-B",
+   "part": 12,
+   "title": "Hablar, leer y escribir",
+   "title_ko": "말하고 읽고 쓰기",
+   "subtitle": "verbos para las palabras y los libros",
+   "page": 98,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-12-b/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-12-b.mp3",
+   "duration": 102.9,
+   "words": [
+    {
+     "hangul": "말하다",
+     "transcription": "mal-ha-da",
+     "meaning": "hablar",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w12_09.png"
+    },
+    {
+     "hangul": "읽다",
+     "transcription": "ik-da",
+     "meaning": "leer",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w12_10.png"
+    },
+    {
+     "hangul": "쓰다",
+     "transcription": "ssŭ-da",
+     "meaning": "escribir",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w12_11.png"
+    },
+    {
+     "hangul": "걷다",
+     "transcription": "gŏt-da",
+     "meaning": "caminar",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w12_12.png"
+    },
+    {
+     "hangul": "뛰다",
+     "transcription": "ttwi-da",
+     "meaning": "correr",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w12_13.png"
+    },
+    {
+     "hangul": "사다",
+     "transcription": "sa-da",
+     "meaning": "comprar",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w12_14.png"
+    },
+    {
+     "hangul": "팔다",
+     "transcription": "pal-da",
+     "meaning": "vender",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w12_15.png"
+    },
+    {
+     "hangul": "주다",
+     "transcription": "yu-da",
+     "meaning": "dar",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w12_16.png"
+    }
+   ]
+  },
+  {
+   "id": "v-12-c",
+   "code": "12-C",
+   "part": 12,
+   "title": "Abrir, sentarse y sentir",
+   "title_ko": "열고 앉고 웃고 울고",
+   "subtitle": "más acciones de cada día",
+   "page": 99,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-12-c/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-12-c.mp3",
+   "duration": 104.91,
+   "words": [
+    {
+     "hangul": "받다",
+     "transcription": "bat-da",
+     "meaning": "recibir",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w12_17.png"
+    },
+    {
+     "hangul": "열다",
+     "transcription": "yŏl-da",
+     "meaning": "abrir",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w12_18.png"
+    },
+    {
+     "hangul": "닫다",
+     "transcription": "dat-da",
+     "meaning": "cerrar",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w12_19.png"
+    },
+    {
+     "hangul": "앉다",
+     "transcription": "an-da",
+     "meaning": "sentarse",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w12_20.png"
+    },
+    {
+     "hangul": "서다",
+     "transcription": "sŏ-da",
+     "meaning": "ponerse de pie",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w12_21.png"
+    },
+    {
+     "hangul": "웃다",
+     "transcription": "ut-da",
+     "meaning": "reír, sonreír",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w12_22.png"
+    },
+    {
+     "hangul": "울다",
+     "transcription": "ul-da",
+     "meaning": "llorar",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w12_23.png"
+    },
+    {
+     "hangul": "씻다",
+     "transcription": "ssit-da",
+     "meaning": "lavar(se)",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w12_24.png"
+    }
+   ]
+  },
+  {
+   "id": "v-12-d",
+   "code": "12-D",
+   "part": 12,
+   "title": "Jugar, trabajar y descansar",
+   "title_ko": "놀고 일하고 쉬기",
+   "subtitle": "verbos para tu día",
+   "page": 100,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-12-d/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-12-d.mp3",
+   "duration": 110.95,
+   "words": [
+    {
+     "hangul": "놀다",
+     "transcription": "nol-da",
+     "meaning": "jugar",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w12_25.png"
+    },
+    {
+     "hangul": "공부하다",
+     "transcription": "gong-bu-ha-da",
+     "meaning": "estudiar",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w12_26.png"
+    },
+    {
+     "hangul": "일하다",
+     "transcription": "il-ha-da",
+     "meaning": "trabajar",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w12_27.png"
+    },
+    {
+     "hangul": "요리하다",
+     "transcription": "yo-ri-ha-da",
+     "meaning": "cocinar",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w12_28.png"
+    },
+    {
+     "hangul": "청소하다",
+     "transcription": "chŏng-so-ha-da",
+     "meaning": "limpiar",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w12_29.png"
+    },
+    {
+     "hangul": "빨래하다",
+     "transcription": "ppal-le-ha-da",
+     "meaning": "lavar la ropa",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w12_30.png"
+    },
+    {
+     "hangul": "쉬다",
+     "transcription": "swi-da",
+     "meaning": "descansar",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w12_31.png"
+    },
+    {
+     "hangul": "만나다",
+     "transcription": "man-na-da",
+     "meaning": "encontrarse",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w12_32.png"
+    }
+   ]
+  },
+  {
+   "id": "v-12-e",
+   "code": "12-E",
+   "part": 12,
+   "title": "Esperar, llamar y divertirse",
+   "title_ko": "기다리고 전화하고 놀기",
+   "subtitle": "verbos para planes con otras personas",
+   "page": 101,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-12-e/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-12-e.mp3",
+   "duration": 111.01,
+   "words": [
+    {
+     "hangul": "기다리다",
+     "transcription": "gi-da-ri-da",
+     "meaning": "esperar",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w12_33.png"
+    },
+    {
+     "hangul": "전화하다",
+     "transcription": "yŏn-hwa-ha-da",
+     "meaning": "llamar por teléfono",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w12_34.png"
+    },
+    {
+     "hangul": "찍다",
+     "transcription": "tchik-da",
+     "meaning": "hacer fotos",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w12_35.png"
+    },
+    {
+     "hangul": "그리다",
+     "transcription": "gŭ-ri-da",
+     "meaning": "dibujar",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w12_36.png"
+    },
+    {
+     "hangul": "노래하다",
+     "transcription": "no-re-ha-da",
+     "meaning": "cantar",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w12_37.png"
+    },
+    {
+     "hangul": "춤추다",
+     "transcription": "chum-chu-da",
+     "meaning": "bailar",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w12_38.png"
+    },
+    {
+     "hangul": "타다",
+     "transcription": "ta-da",
+     "meaning": "montar, tomar",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w12_39.png"
+    },
+    {
+     "hangul": "내리다",
+     "transcription": "ne-ri-da",
+     "meaning": "bajarse",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w12_40.png"
+    }
+   ]
+  },
+  {
+   "id": "v-12-f",
+   "code": "12-F",
+   "part": 12,
+   "title": "Empezar, encontrar y terminar",
+   "title_ko": "시작하고 찾고 버리기",
+   "subtitle": "verbos para terminar las tareas de cada día",
+   "page": 102,
+   "url": "https://jennypress.github.io/hangul-tiger/es/vocab/v-12-f/",
+   "audio": "https://jennypress.github.io/hangul-tiger/es/vocab/audio/v-12-f.mp3",
+   "duration": 110.05,
+   "words": [
+    {
+     "hangul": "시작하다",
+     "transcription": "shi-yak-ha-da",
+     "meaning": "empezar",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w12_41.png"
+    },
+    {
+     "hangul": "끝나다",
+     "transcription": "kkŭt-na-da",
+     "meaning": "terminar",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w12_42.png"
+    },
+    {
+     "hangul": "찾다",
+     "transcription": "chat-da",
+     "meaning": "buscar, encontrar",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w12_43.png"
+    },
+    {
+     "hangul": "잃다",
+     "transcription": "il-ta",
+     "meaning": "perder",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w12_44.png"
+    },
+    {
+     "hangul": "넣다",
+     "transcription": "nŏt-da",
+     "meaning": "meter",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w12_45.png"
+    },
+    {
+     "hangul": "빼다",
+     "transcription": "ppe-da",
+     "meaning": "sacar",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w12_46.png"
+    },
+    {
+     "hangul": "잡다",
+     "transcription": "yap-da",
+     "meaning": "agarrar, atrapar",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w12_47.png"
+    },
+    {
+     "hangul": "버리다",
+     "transcription": "bŏ-ri-da",
+     "meaning": "tirar",
+     "icon": "https://jennypress.github.io/hangul-tiger/es/vocab/assets/icons/w12_48.png"
+    }
+   ]
+  }
+ ]
+}
