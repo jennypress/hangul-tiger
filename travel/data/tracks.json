@@ -1,0 +1,2923 @@
+{
+ "project": "Travel Korean with the Tiger",
+ "author": "Jenny Press",
+ "series": "Jenny Press Adult Beginner Series · Book Three",
+ "site_base": "https://jennypress.github.io/hangul-tiger/travel",
+ "hub_url": "https://jennypress.github.io/hangul-tiger/travel/hub",
+ "welcome_audio": "https://jennypress.github.io/hangul-tiger/travel/audio/welcome.mp3",
+ "welcome_duration": 40.3,
+ "track_count": 62,
+ "phrase_count": 176,
+ "page_count": 124,
+ "tracks": [
+  {
+   "id": "welcome",
+   "code": "WELCOME",
+   "kind": "welcome",
+   "chapter": null,
+   "page": 3,
+   "title": "Welcome & how to listen",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/welcome/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/welcome.mp3",
+   "duration": 40.3
+  },
+  {
+   "id": "t-01-a",
+   "code": "01-A",
+   "kind": "phrases",
+   "chapter": 1,
+   "page": 10,
+   "title": "Phrases 1–4",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-01-a/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-01-a.mp3",
+   "duration": 47.07,
+   "chapter_en": "Airport & Immigration",
+   "chapter_ko": "공항·입국",
+   "phrases": [
+    {
+     "no": 1,
+     "hangul": "안녕하세요.",
+     "romanization": "an-nyeong-ha-se-yo",
+     "english": "Hello.",
+     "tip": "Almost any interaction opens with this — a small nod is a polite bonus."
+    },
+    {
+     "no": 2,
+     "hangul": "입국심사가 어디예요?",
+     "romanization": "ip-guk sim-sa-ga eo-di-ye-yo?",
+     "english": "Where is immigration?",
+     "tip": "Follow the signs: 입국 (ip-guk) Arrivals, 입국심사 (ip-guk sim-sa) Immigration, 출국 (chul-guk) Departures."
+    },
+    {
+     "no": 3,
+     "hangul": "여권입니다.",
+     "romanization": "yeo-gwon-im-ni-da",
+     "english": "Here is my passport.",
+     "tip": "Hand it over with both hands — a small habit Koreans appreciate."
+    },
+    {
+     "no": 4,
+     "hangul": "관광하러 왔어요.",
+     "romanization": "gwan-gwang-ha-reo wa-sseo-yo",
+     "english": "I'm here for sightseeing.",
+     "tip": "Immigration often asks purpose & length of stay."
+    }
+   ]
+  },
+  {
+   "id": "t-01-b",
+   "code": "01-B",
+   "kind": "phrases",
+   "chapter": 1,
+   "page": 11,
+   "title": "Phrases 5–8",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-01-b/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-01-b.mp3",
+   "duration": 52.28,
+   "chapter_en": "Airport & Immigration",
+   "chapter_ko": "공항·입국",
+   "phrases": [
+    {
+     "no": 5,
+     "hangul": "일주일 동안 있을 거예요.",
+     "romanization": "il-ju-il dong-an i-sseul geo-ye-yo",
+     "english": "I'll stay for one week.",
+     "tip": "Swap 일주일 (il-ju-il) for 2일/이일 (i-il, 2 days) · 3일/삼일 (sam-il, 3 days) — easiest for beginners! (Natives also say 이틀 (i-teul) / 사흘 (sa-heul).)"
+    },
+    {
+     "no": 6,
+     "hangul": "호텔에 묵을 거예요.",
+     "romanization": "ho-te-re muk-eul geo-ye-yo",
+     "english": "I'm staying at a hotel.",
+     "tip": "Keep your hotel name & address saved on your phone."
+    },
+    {
+     "no": 7,
+     "hangul": "짐 찾는 곳이 어디예요?",
+     "romanization": "jim chat-neun go-si eo-di-ye-yo?",
+     "english": "Where is baggage claim?",
+     "tip": "Look for 짐 찾는 곳 (jim chat-neun got) / Baggage Claim."
+    },
+    {
+     "no": 8,
+     "hangul": "제 가방이 안 나와요.",
+     "romanization": "je ga-bang-i an na-wa-yo",
+     "english": "My bag hasn't come out.",
+     "tip": "Report to your airline's baggage desk before leaving."
+    }
+   ]
+  },
+  {
+   "id": "t-01-c",
+   "code": "01-C",
+   "kind": "phrases",
+   "chapter": 1,
+   "page": 12,
+   "title": "Phrases 9–12",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-01-c/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-01-c.mp3",
+   "duration": 54.08,
+   "chapter_en": "Airport & Immigration",
+   "chapter_ko": "공항·입국",
+   "phrases": [
+    {
+     "no": 9,
+     "hangul": "이 가방이 제 가방이에요.",
+     "romanization": "i ga-bang-i je ga-bang-i-e-yo",
+     "english": "This bag is mine.",
+     "tip": "Check the name tag before you walk away."
+    },
+    {
+     "no": 10,
+     "hangul": "공항철도는 어디서 타요?",
+     "romanization": "gong-hang-cheol-do-neun eo-di-seo ta-yo?",
+     "english": "Where do I take the airport train (AREX)?",
+     "tip": "AREX runs express and all-stop trains to Seoul Station."
+    },
+    {
+     "no": 11,
+     "hangul": "서울역까지 얼마나 걸려요?",
+     "romanization": "seo-ul-yeok-kka-ji eol-ma-na geol-lyeo-yo?",
+     "english": "How long does it take to Seoul Station?",
+     "tip": "Express ≈ 43 min, all-stop ≈ 60 min."
+    },
+    {
+     "no": 12,
+     "hangul": "표 한 장 주세요.",
+     "romanization": "pyo han jang ju-se-yo",
+     "english": "One ticket, please.",
+     "tip": "Ticket machines have an English button."
+    }
+   ]
+  },
+  {
+   "id": "t-01-d",
+   "code": "01-D",
+   "kind": "phrases",
+   "chapter": 1,
+   "page": 13,
+   "title": "Phrases 13–16",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-01-d/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-01-d.mp3",
+   "duration": 54.43,
+   "chapter_en": "Airport & Immigration",
+   "chapter_ko": "공항·입국",
+   "phrases": [
+    {
+     "no": 13,
+     "hangul": "티머니 카드는 어디서 사요?",
+     "romanization": "ti-meo-ni ka-deu-neun eo-di-seo sa-yo?",
+     "english": "Where can I buy a T-money card?",
+     "tip": "Buy & top up at convenience stores (top-up is cash only)."
+    },
+    {
+     "no": 14,
+     "hangul": "공항버스는 몇 번이에요?",
+     "romanization": "gong-hang-beo-seu-neun myeot beon-i-e-yo?",
+     "english": "Which number is the airport bus?",
+     "tip": "Big limousine buses run to Myeongdong, Hongdae, Gangnam and Jamsil."
+    },
+    {
+     "no": 15,
+     "hangul": "택시 타는 곳이 어디예요?",
+     "romanization": "taek-si ta-neun go-si eo-di-ye-yo?",
+     "english": "Where is the taxi stand?",
+     "tip": "Queue at the taxi stand outside the terminal."
+    },
+    {
+     "no": 16,
+     "hangul": "실례합니다.",
+     "romanization": "sil-le-ham-ni-da",
+     "english": "Excuse me.",
+     "tip": "The polite way to get someone's attention."
+    }
+   ]
+  },
+  {
+   "id": "t-01-dlg",
+   "code": "01-DLG",
+   "kind": "dialogue",
+   "chapter": 1,
+   "page": 16,
+   "title": "Mini role-play dialogue",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-01-dlg/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-01-dlg.mp3",
+   "duration": 84.24,
+   "chapter_en": "Airport & Immigration",
+   "dialogue": [
+    {
+     "who": "B",
+     "hangul": "여권 주세요.",
+     "romanization": "yeo-gwon ju-se-yo.",
+     "english": "Passport, please."
+    },
+    {
+     "who": "A",
+     "hangul": "여권입니다.",
+     "romanization": "yeo-gwon-im-ni-da.",
+     "english": "Here is my passport."
+    },
+    {
+     "who": "B",
+     "hangul": "무슨 일로 오셨어요?",
+     "romanization": "mu-seun il-lo o-syeo-sseo-yo?",
+     "english": "What is the purpose of your visit?"
+    },
+    {
+     "who": "A",
+     "hangul": "관광하러 왔어요.",
+     "romanization": "gwan-gwang-ha-reo wa-sseo-yo.",
+     "english": "I am here for sightseeing."
+    },
+    {
+     "who": "B",
+     "hangul": "얼마나 있을 거예요?",
+     "romanization": "eol-ma-na i-sseul geo-ye-yo?",
+     "english": "How long will you stay?"
+    },
+    {
+     "who": "A",
+     "hangul": "일주일 동안 있을 거예요.",
+     "romanization": "il-ju-il dong-an i-sseul geo-ye-yo.",
+     "english": "I will stay for one week."
+    },
+    {
+     "who": "B",
+     "hangul": "어디에 묵을 거예요?",
+     "romanization": "eo-di-e muk-eul geo-ye-yo?",
+     "english": "Where will you stay?"
+    },
+    {
+     "who": "A",
+     "hangul": "호텔에 묵을 거예요.",
+     "romanization": "ho-te-re muk-eul geo-ye-yo.",
+     "english": "I am staying at a hotel."
+    }
+   ]
+  },
+  {
+   "id": "t-02-a",
+   "code": "02-A",
+   "kind": "phrases",
+   "chapter": 2,
+   "page": 18,
+   "title": "Phrases 1–4",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-02-a/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-02-a.mp3",
+   "duration": 51.01,
+   "chapter_en": "Hotel Check-in & Check-out",
+   "chapter_ko": "호텔·체크인",
+   "phrases": [
+    {
+     "no": 1,
+     "hangul": "체크인하려고요.",
+     "romanization": "che-keu-in-ha-ryeo-go-yo",
+     "english": "I'd like to check in.",
+     "tip": "Check-in is usually from 15:00."
+    },
+    {
+     "no": 2,
+     "hangul": "예약했어요.",
+     "romanization": "ye-yak-haesseo-yo",
+     "english": "I have a reservation.",
+     "tip": "Have your booking name and passport ready."
+    },
+    {
+     "no": 3,
+     "hangul": "이름은 김서연입니다.",
+     "romanization": "i-reu-meun kim-seo-yeon-im-ni-da",
+     "english": "My name is Seoyeon Kim.",
+     "tip": "Korean names put the family name first."
+    },
+    {
+     "no": 4,
+     "hangul": "여권 여기 있습니다.",
+     "romanization": "yeo-gwon yeo-gi i-sseum-ni-da",
+     "english": "Here is my passport.",
+     "tip": "Hand it over with both hands — a small, polite habit."
+    }
+   ]
+  },
+  {
+   "id": "t-02-b",
+   "code": "02-B",
+   "kind": "phrases",
+   "chapter": 2,
+   "page": 19,
+   "title": "Phrases 5–8",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-02-b/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-02-b.mp3",
+   "duration": 52.51,
+   "chapter_en": "Hotel Check-in & Check-out",
+   "chapter_ko": "호텔·체크인",
+   "phrases": [
+    {
+     "no": 5,
+     "hangul": "삼박 예약했어요.",
+     "romanization": "sam-bak ye-yak-haesseo-yo",
+     "english": "I booked for three nights.",
+     "tip": "박 (bak) = nights: 이박 (i-bak, 2), 삼박 (sam-bak, 3), 일주일 (il-ju-il, one week)."
+    },
+    {
+     "no": 6,
+     "hangul": "체크아웃은 몇 시예요?",
+     "romanization": "che-keu-a-ut-eun myeot si-ye-yo?",
+     "english": "What time is check-out?",
+     "tip": "Usually 11:00–12:00; ask 레이트 체크아웃 돼요? (re-i-teu che-keu-a-ut dwae-yo?, late check-out?)"
+    },
+    {
+     "no": 7,
+     "hangul": "짐 좀 맡아 주실 수 있어요?",
+     "romanization": "jim jom ma-ta ju-sil su i-sseo-yo?",
+     "english": "Could you keep my luggage?",
+     "tip": "Most hotels store bags free before check-in and after check-out."
+    },
+    {
+     "no": 8,
+     "hangul": "와이파이 비밀번호가 뭐예요?",
+     "romanization": "wa-i-pa-i bi-mil-beon-ho-ga mwo-ye-yo?",
+     "english": "What's the Wi-Fi password?",
+     "tip": "Often printed on the key card holder."
+    }
+   ]
+  },
+  {
+   "id": "t-02-c",
+   "code": "02-C",
+   "kind": "phrases",
+   "chapter": 2,
+   "page": 20,
+   "title": "Phrases 9–12",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-02-c/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-02-c.mp3",
+   "duration": 50.29,
+   "chapter_en": "Hotel Check-in & Check-out",
+   "chapter_ko": "호텔·체크인",
+   "phrases": [
+    {
+     "no": 9,
+     "hangul": "방이 너무 추워요.",
+     "romanization": "bang-i neo-mu chu-wo-yo",
+     "english": "The room is too cold.",
+     "tip": "Too hot: 너무 더워요 (neo-mu deo-wo-yo)."
+    },
+    {
+     "no": 10,
+     "hangul": "수건 더 주세요.",
+     "romanization": "su-geon deo ju-se-yo",
+     "english": "More towels, please.",
+     "tip": "Swap 수건 (su-geon) for 물 (mul, water) or 베개 (be-gae, pillow)."
+    },
+    {
+     "no": 11,
+     "hangul": "조식은 몇 시부터예요?",
+     "romanization": "jo-si-geun myeot si-bu-teo-ye-yo?",
+     "english": "What time does breakfast start?",
+     "tip": "Ask 조식 포함이에요? (jo-sik po-ham-i-e-yo?) — is breakfast included?"
+    },
+    {
+     "no": 12,
+     "hangul": "엘리베이터가 어디예요?",
+     "romanization": "el-li-be-i-teo-ga eo-di-ye-yo?",
+     "english": "Where is the elevator?",
+     "tip": "Look for the elevator pictogram — or ask: 엘리베이터 (el-li-be-i-teo) is on every floor sign."
+    }
+   ]
+  },
+  {
+   "id": "t-02-d",
+   "code": "02-D",
+   "kind": "phrases",
+   "chapter": 2,
+   "page": 21,
+   "title": "Phrases 13–16",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-02-d/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-02-d.mp3",
+   "duration": 49.33,
+   "chapter_en": "Hotel Check-in & Check-out",
+   "chapter_ko": "호텔·체크인",
+   "phrases": [
+    {
+     "no": 13,
+     "hangul": "체크아웃할게요.",
+     "romanization": "che-keu-a-ut-hal-ge-yo",
+     "english": "I'd like to check out.",
+     "tip": "Say it at the front desk and leave your 카드 키 (ka-deu ki, key card) on the counter."
+    },
+    {
+     "no": 14,
+     "hangul": "계산서 주세요.",
+     "romanization": "gye-san-seo ju-se-yo",
+     "english": "Could I get the receipt?",
+     "tip": "You can also ask for the receipt: 영수증 주세요 (yeong-su-jeung ju-se-yo)."
+    },
+    {
+     "no": 15,
+     "hangul": "택시 좀 불러 주세요.",
+     "romanization": "taek-si jom bul-leo ju-se-yo",
+     "english": "Could you call a taxi for me?",
+     "tip": "The front desk will call the taxi and write the destination in Korean for you."
+    },
+    {
+     "no": 16,
+     "hangul": "잘 머물다 갑니다.",
+     "romanization": "jal meo-mul-da gam-ni-da",
+     "english": "I had a lovely stay — thank you.",
+     "tip": "A warm goodbye: the staff will bow back."
+    }
+   ]
+  },
+  {
+   "id": "t-02-dlg",
+   "code": "02-DLG",
+   "kind": "dialogue",
+   "chapter": 2,
+   "page": 24,
+   "title": "Mini role-play dialogue",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-02-dlg/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-02-dlg.mp3",
+   "duration": 90.19,
+   "chapter_en": "Hotel Check-in & Check-out",
+   "dialogue": [
+    {
+     "who": "B",
+     "hangul": "안녕하세요. 예약하셨어요?",
+     "romanization": "an-nyeong-ha-se-yo. ye-yak-ha-syeo-sseo-yo?",
+     "english": "Hello. Do you have a reservation?"
+    },
+    {
+     "who": "A",
+     "hangul": "예약했어요. 이름은 김서연입니다.",
+     "romanization": "ye-yak-haesseo-yo. i-reu-meun kim-seo-yeon-im-ni-da.",
+     "english": "I have a reservation. My name is Seoyeon Kim."
+    },
+    {
+     "who": "B",
+     "hangul": "여권 좀 주세요.",
+     "romanization": "yeo-gwon jom ju-se-yo.",
+     "english": "Your passport, please."
+    },
+    {
+     "who": "A",
+     "hangul": "여권 여기 있습니다.",
+     "romanization": "yeo-gwon yeo-gi i-sseum-ni-da.",
+     "english": "Here is my passport."
+    },
+    {
+     "who": "B",
+     "hangul": "삼박이시죠?",
+     "romanization": "sam-bak-i-si-jyo?",
+     "english": "Three nights, right?"
+    },
+    {
+     "who": "A",
+     "hangul": "네. 와이파이 비밀번호가 뭐예요?",
+     "romanization": "ne. wa-i-pa-i bi-mil-beon-ho-ga mwo-ye-yo?",
+     "english": "Yes. What's the Wi-Fi password?"
+    },
+    {
+     "who": "B",
+     "hangul": "카드에 적혀 있어요.",
+     "romanization": "ka-deu-e jeok-hyeo i-sseo-yo.",
+     "english": "It's written on the card."
+    },
+    {
+     "who": "A",
+     "hangul": "감사합니다.",
+     "romanization": "gam-sa-ham-ni-da.",
+     "english": "Thank you."
+    }
+   ]
+  },
+  {
+   "id": "t-03-a",
+   "code": "03-A",
+   "kind": "phrases",
+   "chapter": 3,
+   "page": 26,
+   "title": "Phrases 1–4",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-03-a/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-03-a.mp3",
+   "duration": 48.3,
+   "chapter_en": "Subway, Taxi & Directions",
+   "chapter_ko": "지하철·택시·길 찾기",
+   "phrases": [
+    {
+     "no": 1,
+     "hangul": "지하철역이 어디예요?",
+     "romanization": "ji-ha-cheol-yeok-i eo-di-ye-yo?",
+     "english": "Where is the subway station?",
+     "tip": "Subway signs are also in English; stations are numbered."
+    },
+    {
+     "no": 2,
+     "hangul": "이 주소로 가 주세요.",
+     "romanization": "i ju-so-ro ga ju-se-yo",
+     "english": "Please take me to this address.",
+     "tip": "Show the Hangul address — drivers follow navigation, not English."
+    },
+    {
+     "no": 3,
+     "hangul": "여기서 세워 주세요.",
+     "romanization": "yeo-gi-seo se-wo ju-se-yo",
+     "english": "Please stop here.",
+     "tip": "Say it as you near your stop — the driver will pull over where it is safe."
+    },
+    {
+     "no": 4,
+     "hangul": "얼마나 걸려요?",
+     "romanization": "eol-ma-na geol-lyeo-yo?",
+     "english": "How long does it take?",
+     "tip": "Add the place first: 서울역까지 (seo-ul-yeok-kka-ji) 얼마나 걸려요? (eol-ma-na geol-lyeo-yo?) — how long to Seoul Station?"
+    }
+   ]
+  },
+  {
+   "id": "t-03-b",
+   "code": "03-B",
+   "kind": "phrases",
+   "chapter": 3,
+   "page": 27,
+   "title": "Phrases 5–8",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-03-b/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-03-b.mp3",
+   "duration": 48.77,
+   "chapter_en": "Subway, Taxi & Directions",
+   "chapter_ko": "지하철·택시·길 찾기",
+   "phrases": [
+    {
+     "no": 5,
+     "hangul": "멀어요?",
+     "romanization": "meo-reo-yo?",
+     "english": "Is it far?",
+     "tip": "If it's close, the answer is 가까워요 (ga-kka-wo-yo) — it's near."
+    },
+    {
+     "no": 6,
+     "hangul": "걸어갈 수 있어요?",
+     "romanization": "geo-reo-gal su i-sseo-yo?",
+     "english": "Can I walk there?",
+     "tip": "If it's far, the answer is 멀어요 (meo-reo-yo) — it's far."
+    },
+    {
+     "no": 7,
+     "hangul": "강남역에 가려면 어느 쪽이에요?",
+     "romanization": "gang-nam-yeok-e ga-ryeo-myeon eo-neu jjok-i-e-yo?",
+     "english": "Which way is Gangnam Station?",
+     "tip": "Swap 강남역 (gang-nam-yeok) for any station name."
+    },
+    {
+     "no": 8,
+     "hangul": "몇 번 출구로 나가요?",
+     "romanization": "myeot beon chul-gu-ro na-ga-yo?",
+     "english": "Which exit do I take?",
+     "tip": "Big stations have 8–12 exits; check the map before you go up."
+    }
+   ]
+  },
+  {
+   "id": "t-03-c",
+   "code": "03-C",
+   "kind": "phrases",
+   "chapter": 3,
+   "page": 28,
+   "title": "Phrases 9–12",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-03-c/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-03-c.mp3",
+   "duration": 53.44,
+   "chapter_en": "Subway, Taxi & Directions",
+   "chapter_ko": "지하철·택시·길 찾기",
+   "phrases": [
+    {
+     "no": 9,
+     "hangul": "어느 방향이에요?",
+     "romanization": "eo-neu bang-hyang-i-e-yo?",
+     "english": "Which direction is it?",
+     "tip": "Point at your map and repeat the station name — most people will point the way."
+    },
+    {
+     "no": 10,
+     "hangul": "이거 갈아타야 돼요?",
+     "romanization": "i-geo ga-ra-ta-ya dwae-yo?",
+     "english": "Do I have to transfer here?",
+     "tip": "갈아타는 곳 (ga-ra-ta-neun got) = Transfer — look for it on every subway sign."
+    },
+    {
+     "no": 11,
+     "hangul": "서울역은 몇 정거장이에요?",
+     "romanization": "seo-ul-yeok-eun myeot jeong-geo-jang-i-e-yo?",
+     "english": "How many stops to Seoul Station?",
+     "tip": "Count the stops on the line map — 노선도 (no-seon-do) means route map."
+    },
+    {
+     "no": 12,
+     "hangul": "이 버스 서울역 가요?",
+     "romanization": "i beo-seu seo-ul-yeok ga-yo?",
+     "english": "Does this bus go to Seoul Station?",
+     "tip": "Check the bus number on the front and the route map at the stop."
+    }
+   ]
+  },
+  {
+   "id": "t-03-d",
+   "code": "03-D",
+   "kind": "phrases",
+   "chapter": 3,
+   "page": 29,
+   "title": "Phrases 13–16",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-03-d/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-03-d.mp3",
+   "duration": 53.42,
+   "chapter_en": "Subway, Taxi & Directions",
+   "chapter_ko": "지하철·택시·길 찾기",
+   "phrases": [
+    {
+     "no": 13,
+     "hangul": "이 근처에 편의점이 있어요?",
+     "romanization": "i geun-cheo-e pyeon-ui-jeom-i i-sseo-yo?",
+     "english": "Is there a convenience store nearby?",
+     "tip": "Swap 편의점 (pyeon-ui-jeom) for 화장실 (hwa-jang-sil, restroom) or 약국 (yak-guk, pharmacy)."
+    },
+    {
+     "no": 14,
+     "hangul": "여기서 걸어서 몇 분이에요?",
+     "romanization": "yeo-gi-seo geo-reo-seo myeot bun-i-e-yo?",
+     "english": "How many minutes on foot from here?",
+     "tip": "A short answer: 십 분 (sip bun, 10 minutes) or 오 분 (o bun, 5 minutes)."
+    },
+    {
+     "no": 15,
+     "hangul": "길을 잃었어요.",
+     "romanization": "gi-reul i-reo-sseo-yo",
+     "english": "I'm lost.",
+     "tip": "Show the address to a passer-by, or open the map on your phone."
+    },
+    {
+     "no": 16,
+     "hangul": "이 지도로 보여 주세요.",
+     "romanization": "i ji-do-ro bo-yeo ju-se-yo",
+     "english": "Could you show me on this map?",
+     "tip": "Most Koreans navigate with Naver Map or Kakao Map."
+    }
+   ]
+  },
+  {
+   "id": "t-03-dlg",
+   "code": "03-DLG",
+   "kind": "dialogue",
+   "chapter": 3,
+   "page": 32,
+   "title": "Mini role-play dialogue",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-03-dlg/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-03-dlg.mp3",
+   "duration": 83.21,
+   "chapter_en": "Subway, Taxi & Directions",
+   "dialogue": [
+    {
+     "who": "A",
+     "hangul": "안녕하세요. 이 주소로 가 주세요.",
+     "romanization": "an-nyeong-ha-se-yo. i ju-so-ro ga ju-se-yo.",
+     "english": "Hello. Please take me to this address."
+    },
+    {
+     "who": "B",
+     "hangul": "네, 알겠습니다.",
+     "romanization": "ne, al-get-sseum-ni-da.",
+     "english": "Sure, got it."
+    },
+    {
+     "who": "A",
+     "hangul": "얼마나 걸려요?",
+     "romanization": "eol-ma-na geol-lyeo-yo?",
+     "english": "How long does it take?"
+    },
+    {
+     "who": "B",
+     "hangul": "이십 분쯤 걸려요.",
+     "romanization": "i-sip bun-jjeum geol-lyeo-yo.",
+     "english": "About 20 minutes."
+    },
+    {
+     "who": "A",
+     "hangul": "여기서 세워 주세요.",
+     "romanization": "yeo-gi-seo se-wo ju-se-yo.",
+     "english": "Please stop here."
+    },
+    {
+     "who": "B",
+     "hangul": "만 오천 원입니다.",
+     "romanization": "man o-cheon won-im-ni-da.",
+     "english": "That is 15,000 won."
+    },
+    {
+     "who": "A",
+     "hangul": "카드로 계산할게요.",
+     "romanization": "ka-deu-ro gye-san-hal-ge-yo.",
+     "english": "I'll pay by card."
+    },
+    {
+     "who": "B",
+     "hangul": "여기 영수증이요.",
+     "romanization": "yeo-gi yeong-su-jeung-i-yo.",
+     "english": "Here is your receipt."
+    }
+   ]
+  },
+  {
+   "id": "t-04-a",
+   "code": "04-A",
+   "kind": "phrases",
+   "chapter": 4,
+   "page": 34,
+   "title": "Phrases 1–4",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-04-a/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-04-a.mp3",
+   "duration": 47.39,
+   "chapter_en": "Café & Bakery",
+   "chapter_ko": "카페·베이커리",
+   "phrases": [
+    {
+     "no": 1,
+     "hangul": "아메리카노 한 잔 주세요.",
+     "romanization": "a-me-ri-ka-no han jan ju-se-yo",
+     "english": "One americano, please.",
+     "tip": "한 잔 (han jan) = one cup, 두 잔 (du jan) = two cups."
+    },
+    {
+     "no": 2,
+     "hangul": "아이스로 주세요.",
+     "romanization": "a-i-seu-ro ju-se-yo",
+     "english": "Iced, please.",
+     "tip": "Hot: 따뜻한 걸로 주세요 (tta-tteu-tan geol-lo ju-se-yo)."
+    },
+    {
+     "no": 3,
+     "hangul": "따뜻한 거 주세요.",
+     "romanization": "tta-tteu-tan geo ju-se-yo",
+     "english": "I'd like a hot one.",
+     "tip": "The casual \"거\" (geo, one) is everyday spoken Korean."
+    },
+    {
+     "no": 4,
+     "hangul": "큰 사이즈로 주세요.",
+     "romanization": "keun sa-i-jeu-ro ju-se-yo",
+     "english": "A large, please.",
+     "tip": "Sizes vary by chain — 큰 (keun, large) / 보통 (bo-tong, regular)."
+    }
+   ]
+  },
+  {
+   "id": "t-04-b",
+   "code": "04-B",
+   "kind": "phrases",
+   "chapter": 4,
+   "page": 35,
+   "title": "Phrases 5–8",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-04-b/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-04-b.mp3",
+   "duration": 46.42,
+   "chapter_en": "Café & Bakery",
+   "chapter_ko": "카페·베이커리",
+   "phrases": [
+    {
+     "no": 5,
+     "hangul": "카페라떼 한 잔 주세요.",
+     "romanization": "ka-pe-la-tte han jan ju-se-yo",
+     "english": "One café latte, please.",
+     "tip": "라떼 (ra-tte, latte) and 바닐라 라떼 (ba-nil-la ra-tte, vanilla latte) work the same way."
+    },
+    {
+     "no": 6,
+     "hangul": "덜 달게 해 주세요.",
+     "romanization": "deol dal-ge hae ju-se-yo",
+     "english": "Less sweet, please.",
+     "tip": "Swap 덜 (deol, less) for 더 (deo, more) for extra syrup."
+    },
+    {
+     "no": 7,
+     "hangul": "포장해 주세요.",
+     "romanization": "po-jang-hae ju-se-yo",
+     "english": "To go, please.",
+     "tip": "포장 (po-jang, to go) vs 매장 (mae-jang, eat in)."
+    },
+    {
+     "no": 8,
+     "hangul": "여기서 마실게요.",
+     "romanization": "yeo-gi-seo ma-sil-ge-yo",
+     "english": "I'll drink it here.",
+     "tip": "For here — stay in the café."
+    }
+   ]
+  },
+  {
+   "id": "t-04-c",
+   "code": "04-C",
+   "kind": "phrases",
+   "chapter": 4,
+   "page": 36,
+   "title": "Phrases 9–12",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-04-c/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-04-c.mp3",
+   "duration": 46.73,
+   "chapter_en": "Café & Bakery",
+   "chapter_ko": "카페·베이커리",
+   "phrases": [
+    {
+     "no": 9,
+     "hangul": "와이파이 있어요?",
+     "romanization": "wa-i-pa-i i-sseo-yo?",
+     "english": "Do you have Wi-Fi?",
+     "tip": "The answer: 있어요 (i-sseo-yo, we have it) — said with a smile."
+    },
+    {
+     "no": 10,
+     "hangul": "비밀번호가 뭐예요?",
+     "romanization": "bi-mil-beon-ho-ga mwo-ye-yo?",
+     "english": "What's the password?",
+     "tip": "Often printed on the receipt 영수증 (yeong-su-jeung)."
+    },
+    {
+     "no": 11,
+     "hangul": "뭐가 인기예요?",
+     "romanization": "mwo-ga in-gi-ye-yo?",
+     "english": "What's popular?",
+     "tip": "Popular picks change by season — try the 시그니처 (si-geu-ni-cheo, signature) drink."
+    },
+    {
+     "no": 12,
+     "hangul": "추천해 주세요.",
+     "romanization": "chu-cheon-hae ju-se-yo",
+     "english": "What do you recommend?",
+     "tip": "Another way to ask: 뭐가 맛있어요? (mwo-ga ma-si-sseo-yo, what is good?)"
+    }
+   ]
+  },
+  {
+   "id": "t-04-d",
+   "code": "04-D",
+   "kind": "phrases",
+   "chapter": 4,
+   "page": 37,
+   "title": "Phrases 13–16",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-04-d/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-04-d.mp3",
+   "duration": 45.24,
+   "chapter_en": "Café & Bakery",
+   "chapter_ko": "카페·베이커리",
+   "phrases": [
+    {
+     "no": 13,
+     "hangul": "이거 뭐예요?",
+     "romanization": "i-geo mwo-ye-yo?",
+     "english": "What is this?",
+     "tip": "Point at the pastry case."
+    },
+    {
+     "no": 14,
+     "hangul": "샷 추가해 주세요.",
+     "romanization": "syat chu-ga-hae ju-se-yo",
+     "english": "An extra shot, please.",
+     "tip": "Extra syrup too: 시럽 추가해 주세요 (si-reop chu-ga-hae ju-se-yo)."
+    },
+    {
+     "no": 15,
+     "hangul": "빵은 얼마예요?",
+     "romanization": "ppang-eun eol-ma-ye-yo?",
+     "english": "How much is the bread?",
+     "tip": "Point at the bread and ask: 이거 (i-geo, this one) 얼마예요? (eol-ma-ye-yo?)"
+    },
+    {
+     "no": 16,
+     "hangul": "디카페인 있어요?",
+     "romanization": "di-ka-pe-in i-sseo-yo?",
+     "english": "Do you have decaf?",
+     "tip": "Also ask about milk: 우유 (u-yu) or 두유 (du-yu, soy milk)."
+    }
+   ]
+  },
+  {
+   "id": "t-04-dlg",
+   "code": "04-DLG",
+   "kind": "dialogue",
+   "chapter": 4,
+   "page": 40,
+   "title": "Mini role-play dialogue",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-04-dlg/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-04-dlg.mp3",
+   "duration": 81.44,
+   "chapter_en": "Café & Bakery",
+   "dialogue": [
+    {
+     "who": "B",
+     "hangul": "어서 오세요. 주문하시겠어요?",
+     "romanization": "eo-seo o-se-yo. ju-mun-ha-si-get-sseo-yo?",
+     "english": "Welcome — what can I get you?"
+    },
+    {
+     "who": "A",
+     "hangul": "아메리카노 한 잔 주세요.",
+     "romanization": "a-me-ri-ka-no han jan ju-se-yo.",
+     "english": "One americano, please."
+    },
+    {
+     "who": "B",
+     "hangul": "아이스로 드릴까요?",
+     "romanization": "a-i-seu-ro deu-ril-kka-yo?",
+     "english": "Iced?"
+    },
+    {
+     "who": "A",
+     "hangul": "네, 아이스로 주세요. 큰 사이즈로 주세요.",
+     "romanization": "ne, a-i-seu-ro ju-se-yo. keun sa-i-jeu-ro ju-se-yo.",
+     "english": "Yes, iced. A large, please."
+    },
+    {
+     "who": "B",
+     "hangul": "오천 원입니다.",
+     "romanization": "o-cheon won-im-ni-da.",
+     "english": "That is 5,000 won."
+    },
+    {
+     "who": "A",
+     "hangul": "포장해 주세요.",
+     "romanization": "po-jang-hae ju-se-yo.",
+     "english": "To go, please."
+    },
+    {
+     "who": "B",
+     "hangul": "네, 잠시만 기다려 주세요.",
+     "romanization": "ne, jam-si-man gi-da-ryeo ju-se-yo.",
+     "english": "Yes, please wait a moment."
+    },
+    {
+     "who": "A",
+     "hangul": "감사합니다.",
+     "romanization": "gam-sa-ham-ni-da.",
+     "english": "Thank you."
+    }
+   ]
+  },
+  {
+   "id": "t-05-a",
+   "code": "05-A",
+   "kind": "phrases",
+   "chapter": 5,
+   "page": 42,
+   "title": "Phrases 1–4",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-05-a/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-05-a.mp3",
+   "duration": 45.58,
+   "chapter_en": "Restaurant & Allergies",
+   "chapter_ko": "식당·주문·알레르기",
+   "phrases": [
+    {
+     "no": 1,
+     "hangul": "두 명이요.",
+     "romanization": "du myeong-i-yo",
+     "english": "Table for two.",
+     "tip": "한 명이요 (han myeong-i-yo, 1), 세 명이요 (se myeong-i-yo, 3)."
+    },
+    {
+     "no": 2,
+     "hangul": "메뉴판 좀 주세요.",
+     "romanization": "me-nyu-pan jom ju-se-yo",
+     "english": "Could we see the menu, please?",
+     "tip": "Ask for English: 영어 메뉴판 있어요? (yeong-eo me-nyu-pan i-sseo-yo?)"
+    },
+    {
+     "no": 3,
+     "hangul": "뭐가 맛있어요?",
+     "romanization": "mwo-ga ma-si-sseo-yo?",
+     "english": "What's good here?",
+     "tip": "Point at the menu and ask — the server will recommend today's best dish."
+    },
+    {
+     "no": 4,
+     "hangul": "이거 주세요.",
+     "romanization": "i-geo ju-se-yo",
+     "english": "I'll have this (pointing).",
+     "tip": "Works everywhere — point and smile."
+    }
+   ]
+  },
+  {
+   "id": "t-05-b",
+   "code": "05-B",
+   "kind": "phrases",
+   "chapter": 5,
+   "page": 43,
+   "title": "Phrases 5–8",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-05-b/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-05-b.mp3",
+   "duration": 49.56,
+   "chapter_en": "Restaurant & Allergies",
+   "chapter_ko": "식당·주문·알레르기",
+   "phrases": [
+    {
+     "no": 5,
+     "hangul": "이거 하나 주세요.",
+     "romanization": "i-geo ha-na ju-se-yo",
+     "english": "One of this, please.",
+     "tip": "둘 (dul, two), 하나 (ha-na, one)."
+    },
+    {
+     "no": 6,
+     "hangul": "안 맵게 해 주세요.",
+     "romanization": "an maep-ge hae ju-se-yo",
+     "english": "Not spicy, please.",
+     "tip": "Use it for anything: 안 뜨겁게 해 주세요 (an tteu-geop-ge hae ju-se-yo, not too hot)."
+    },
+    {
+     "no": 7,
+     "hangul": "덜 맵게 해 주세요.",
+     "romanization": "deol maep-ge hae ju-se-yo",
+     "english": "Mild, please.",
+     "tip": "Mild, not zero heat — go 안 맵게 (an maep-ge, not spicy) for no spice at all."
+    },
+    {
+     "no": 8,
+     "hangul": "땅콩 알레르기가 있어요.",
+     "romanization": "ttang-kong al-le-reu-gi-ga i-sseo-yo",
+     "english": "I have a peanut allergy.",
+     "tip": "Swap 땅콩 (ttang-kong) for 우유 (u-yu, milk), 해산물 (hae-san-mul, seafood), 계란 (gye-ran, egg), 밀 (mil, wheat), or 견과류 (gyeon-gwa-ryu, nuts)."
+    }
+   ]
+  },
+  {
+   "id": "t-05-c",
+   "code": "05-C",
+   "kind": "phrases",
+   "chapter": 5,
+   "page": 44,
+   "title": "Phrases 9–12",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-05-c/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-05-c.mp3",
+   "duration": 49.89,
+   "chapter_en": "Restaurant & Allergies",
+   "chapter_ko": "식당·주문·알레르기",
+   "phrases": [
+    {
+     "no": 9,
+     "hangul": "해산물을 못 먹어요.",
+     "romanization": "hae-san-mu-reul mon meo-geo-yo",
+     "english": "I can't eat seafood.",
+     "tip": "Swap 해산물 (hae-san-mul) for 돼지고기 (dwae-ji-go-gi, pork) or 소고기 (so-go-gi, beef)."
+    },
+    {
+     "no": 10,
+     "hangul": "돼지고기 들어 있어요?",
+     "romanization": "dwae-ji-go-gi deu-re i-sseo-yo?",
+     "english": "Does this contain pork?",
+     "tip": "돼지고기 (dwae-ji-go-gi, pork) · 소고기 (so-go-gi, beef) · 닭고기 (dak-go-gi, chicken)."
+    },
+    {
+     "no": 11,
+     "hangul": "채식 메뉴 있어요?",
+     "romanization": "chae-sik me-nyu i-sseo-yo?",
+     "english": "Do you have vegetarian dishes?",
+     "tip": "Or simply: 채식해요 (chae-sik-hae-yo, I eat vegetarian food)."
+    },
+    {
+     "no": 12,
+     "hangul": "물 좀 주세요.",
+     "romanization": "mul jom ju-se-yo",
+     "english": "Water, please.",
+     "tip": "Water is often self-service — look for the water station."
+    }
+   ]
+  },
+  {
+   "id": "t-05-d",
+   "code": "05-D",
+   "kind": "phrases",
+   "chapter": 5,
+   "page": 45,
+   "title": "Phrases 13–16",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-05-d/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-05-d.mp3",
+   "duration": 48.32,
+   "chapter_en": "Restaurant & Allergies",
+   "chapter_ko": "식당·주문·알레르기",
+   "phrases": [
+    {
+     "no": 13,
+     "hangul": "여기요!",
+     "romanization": "yeo-gi-yo!",
+     "english": "Excuse me! (calling the server)",
+     "tip": "Perfectly normal and polite in restaurants."
+    },
+    {
+     "no": 14,
+     "hangul": "반찬 더 주세요.",
+     "romanization": "ban-chan deo ju-se-yo",
+     "english": "More side dishes, please.",
+     "tip": "Refills are usually free."
+    },
+    {
+     "no": 15,
+     "hangul": "너무 매워요.",
+     "romanization": "neo-mu mae-wo-yo",
+     "english": "It's too spicy.",
+     "tip": "Cool the heat with milk or a sweet drink."
+    },
+    {
+     "no": 16,
+     "hangul": "계산해 주세요.",
+     "romanization": "gye-san-hae ju-se-yo",
+     "english": "Could I have the check?",
+     "tip": "Pay at the table or at the counter — ask."
+    }
+   ]
+  },
+  {
+   "id": "t-05-dlg",
+   "code": "05-DLG",
+   "kind": "dialogue",
+   "chapter": 5,
+   "page": 48,
+   "title": "Mini role-play dialogue",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-05-dlg/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-05-dlg.mp3",
+   "duration": 87.59,
+   "chapter_en": "Restaurant & Allergies",
+   "dialogue": [
+    {
+     "who": "B",
+     "hangul": "몇 분이세요?",
+     "romanization": "myeot bun-i-se-yo?",
+     "english": "How many people?"
+    },
+    {
+     "who": "A",
+     "hangul": "두 명이요.",
+     "romanization": "du myeong-i-yo.",
+     "english": "Table for two."
+    },
+    {
+     "who": "B",
+     "hangul": "주문하시겠어요?",
+     "romanization": "ju-mun-ha-si-get-sseo-yo?",
+     "english": "What would you like to order?"
+    },
+    {
+     "who": "A",
+     "hangul": "이거 하나 주세요. 땅콩 알레르기가 있어요. 땅콩 안 들어간 거 있어요?",
+     "romanization": "i-geo ha-na ju-se-yo. ttang-kong al-le-reu-gi-ga i-sseo-yo. ttang-kong an deu-reo-gan geo i-sseo-yo?",
+     "english": "One of this, please. I have a peanut allergy. Does it have peanuts in it?"
+    },
+    {
+     "who": "B",
+     "hangul": "비빔밥이 괜찮아요. 땅콩 안 들어가요.",
+     "romanization": "bi-bim-bap-i gwaen-chan-a-yo. ttang-kong an deu-reo-ga-yo.",
+     "english": "Bibimbap is fine. There are no peanuts in it."
+    },
+    {
+     "who": "A",
+     "hangul": "안 맵게 해 주세요.",
+     "romanization": "an maep-ge hae ju-se-yo.",
+     "english": "Not spicy, please."
+    },
+    {
+     "who": "B",
+     "hangul": "네, 알겠습니다.",
+     "romanization": "ne, al-get-sseum-ni-da.",
+     "english": "Yes, got it."
+    }
+   ]
+  },
+  {
+   "id": "t-06-a",
+   "code": "06-A",
+   "kind": "phrases",
+   "chapter": 6,
+   "page": 50,
+   "title": "Phrases 1–4",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-06-a/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-06-a.mp3",
+   "duration": 46.38,
+   "chapter_en": "Convenience Store",
+   "chapter_ko": "편의점",
+   "phrases": [
+    {
+     "no": 1,
+     "hangul": "편의점이 어디예요?",
+     "romanization": "pyeon-ui-jeom-i eo-di-ye-yo?",
+     "english": "Where is a convenience store?",
+     "tip": "Look for CU, GS25, 7-Eleven, emart24 on every block."
+    },
+    {
+     "no": 2,
+     "hangul": "이거 얼마예요?",
+     "romanization": "i-geo eol-ma-ye-yo?",
+     "english": "How much is this?",
+     "tip": "Korea uses the won: 천 원 (cheon won, 1,000 won) is the smallest note."
+    },
+    {
+     "no": 3,
+     "hangul": "봉투 주세요.",
+     "romanization": "bong-tu ju-se-yo",
+     "english": "A bag, please.",
+     "tip": "Bags cost a small fee."
+    },
+    {
+     "no": 4,
+     "hangul": "봉투 필요 없어요.",
+     "romanization": "bong-tu pil-yo eop-seo-yo",
+     "english": "I don't need a bag.",
+     "tip": "Two words at the counter: 봉투 (bong-tu, bag) and 영수증 (yeong-su-jeung, receipt)."
+    }
+   ]
+  },
+  {
+   "id": "t-06-b",
+   "code": "06-B",
+   "kind": "phrases",
+   "chapter": 6,
+   "page": 51,
+   "title": "Phrases 5–8",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-06-b/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-06-b.mp3",
+   "duration": 48.35,
+   "chapter_en": "Convenience Store",
+   "chapter_ko": "편의점",
+   "phrases": [
+    {
+     "no": 5,
+     "hangul": "삼각김밥이 어디 있어요?",
+     "romanization": "sam-gak-gim-bap-i eo-di i-sseo-yo?",
+     "english": "Where's the triangle kimbap?",
+     "tip": "Look in the open fridge near the door — 삼각김밥 (sam-gak-gim-bap) is a triangle rice ball."
+    },
+    {
+     "no": 6,
+     "hangul": "이거 데워 주세요.",
+     "romanization": "i-geo de-wo ju-se-yo",
+     "english": "Could you heat this up?",
+     "tip": "The microwave is usually by the counter."
+    },
+    {
+     "no": 7,
+     "hangul": "따뜻한 거 있어요?",
+     "romanization": "tta-tteu-tan geo i-sseo-yo?",
+     "english": "Do you have something hot?",
+     "tip": "Hot water for cup noodles is free: 뜨거운 물 (tteu-geo-un mul, hot water)."
+    },
+    {
+     "no": 8,
+     "hangul": "생수 한 병 주세요.",
+     "romanization": "saeng-su han byeong ju-se-yo",
+     "english": "One bottle of water, please.",
+     "tip": "한 병 (han byeong, 1 bottle), 두 병 (du byeong, 2 bottles)."
+    }
+   ]
+  },
+  {
+   "id": "t-06-c",
+   "code": "06-C",
+   "kind": "phrases",
+   "chapter": 6,
+   "page": 52,
+   "title": "Phrases 9–12",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-06-c/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-06-c.mp3",
+   "duration": 43.85,
+   "chapter_en": "Convenience Store",
+   "chapter_ko": "편의점",
+   "phrases": [
+    {
+     "no": 9,
+     "hangul": "우유 하나 주세요.",
+     "romanization": "u-yu ha-na ju-se-yo",
+     "english": "One milk, please.",
+     "tip": "Try 바나나맛 우유 (ba-na-na-mat u-yu) — banana milk is a Korean favourite."
+    },
+    {
+     "no": 10,
+     "hangul": "카드 돼요?",
+     "romanization": "ka-deu dwae-yo?",
+     "english": "Can I pay by card?",
+     "tip": "Card works almost everywhere; T-money top-up needs cash."
+    },
+    {
+     "no": 11,
+     "hangul": "현금으로 할게요.",
+     "romanization": "hyeon-geu-meu-ro hal-ge-yo",
+     "english": "I'll pay in cash.",
+     "tip": "Cash is still king at the T-money recharge: 현금 (hyeon-geum, cash)."
+    },
+    {
+     "no": 12,
+     "hangul": "봉투에 넣어 주세요.",
+     "romanization": "bong-tu-e neo-eo ju-se-yo",
+     "english": "Please put it in a bag.",
+     "tip": "Or skip it: 봉투 필요 없어요 (bong-tu pil-yo eop-seo-yo, I do not need a bag)."
+    }
+   ]
+  },
+  {
+   "id": "t-06-d",
+   "code": "06-D",
+   "kind": "phrases",
+   "chapter": 6,
+   "page": 53,
+   "title": "Phrases 13–16",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-06-d/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-06-d.mp3",
+   "duration": 48.17,
+   "chapter_en": "Convenience Store",
+   "chapter_ko": "편의점",
+   "phrases": [
+    {
+     "no": 13,
+     "hangul": "영수증 필요 없어요.",
+     "romanization": "yeong-su-jeung pil-yo eop-seo-yo",
+     "english": "I don't need a receipt.",
+     "tip": "Saying no saves paper: 필요 없어요 (pil-yo eop-seo-yo, I do not need it)."
+    },
+    {
+     "no": 14,
+     "hangul": "화장실 어디예요?",
+     "romanization": "hwa-jang-sil eo-di-ye-yo?",
+     "english": "Where is the restroom?",
+     "tip": "Store restrooms are often for staff — try the subway or a mall."
+    },
+    {
+     "no": 15,
+     "hangul": "ATM 있어요?",
+     "romanization": "e-i-ti-em i-sseo-yo?",
+     "english": "Is there an ATM?",
+     "tip": "Global ATMs offer English."
+    },
+    {
+     "no": 16,
+     "hangul": "몇 시까지 열어요?",
+     "romanization": "myeot si-kka-ji yeo-reo-yo?",
+     "english": "Until what time do you open?",
+     "tip": "Many are open 24 hours: 이십사 시간 (i-sip-sa si-gan)."
+    }
+   ]
+  },
+  {
+   "id": "t-06-dlg",
+   "code": "06-DLG",
+   "kind": "dialogue",
+   "chapter": 6,
+   "page": 56,
+   "title": "Mini role-play dialogue",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-06-dlg/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-06-dlg.mp3",
+   "duration": 78.49,
+   "chapter_en": "Convenience Store",
+   "dialogue": [
+    {
+     "who": "A",
+     "hangul": "편의점이 어디예요?",
+     "romanization": "pyeon-ui-jeom-i eo-di-ye-yo?",
+     "english": "Where is a convenience store?"
+    },
+    {
+     "who": "B",
+     "hangul": "저기 CU가 있어요.",
+     "romanization": "jeo-gi ssi-yu-ga i-sseo-yo.",
+     "english": "There's a CU over there."
+    },
+    {
+     "who": "A",
+     "hangul": "감사합니다.",
+     "romanization": "gam-sa-ham-ni-da.",
+     "english": "Thank you."
+    },
+    {
+     "who": "A",
+     "hangul": "이거 얼마예요?",
+     "romanization": "i-geo eol-ma-ye-yo?",
+     "english": "How much is this?"
+    },
+    {
+     "who": "B",
+     "hangul": "이천 원입니다.",
+     "romanization": "i-cheon won-im-ni-da.",
+     "english": "It's 2,000 won."
+    },
+    {
+     "who": "A",
+     "hangul": "이거 데워 주세요. 카드 돼요?",
+     "romanization": "i-geo de-wo ju-se-yo. ka-deu dwae-yo?",
+     "english": "Could you heat this up? Can I pay by card?"
+    },
+    {
+     "who": "B",
+     "hangul": "네, 여기 놓으세요.",
+     "romanization": "ne, yeo-gi no-eu-se-yo.",
+     "english": "Yes, put it here."
+    }
+   ]
+  },
+  {
+   "id": "t-07-a",
+   "code": "07-A",
+   "kind": "phrases",
+   "chapter": 7,
+   "page": 58,
+   "title": "Phrases 1–4",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-07-a/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-07-a.mp3",
+   "duration": 47.25,
+   "chapter_en": "Shopping & Tax Refund",
+   "chapter_ko": "쇼핑·택스리펀",
+   "phrases": [
+    {
+     "no": 1,
+     "hangul": "좀 더 큰 거 있어요?",
+     "romanization": "jom deo keun geo i-sseo-yo?",
+     "english": "Do you have a bigger one?",
+     "tip": "Swap 큰 (keun, big) for 작은 (ja-geun, smaller) or 다른 색 (da-reun saek, other color)."
+    },
+    {
+     "no": 2,
+     "hangul": "다른 색 있어요?",
+     "romanization": "da-reun saek i-sseo-yo?",
+     "english": "Do you have another colour?",
+     "tip": "색 (saek) = colour: 빨간색 (ppal-gan-saek, red), 파란색 (pa-ran-saek, blue), 검은색 (geo-meun-saek, black)."
+    },
+    {
+     "no": 3,
+     "hangul": "입어 봐도 돼요?",
+     "romanization": "i-beo bwa-do dwae-yo?",
+     "english": "Can I try this on?",
+     "tip": "Fitting room: 탈의실 (ta-ri-sil) / 피팅룸 (pi-ting-rum)."
+    },
+    {
+     "no": 4,
+     "hangul": "이거 두 개 주세요.",
+     "romanization": "i-geo du gae ju-se-yo",
+     "english": "Two of these, please.",
+     "tip": "Counters: 개 (gae, things), 장 (jang, tickets), 잔 (jan, cups), 병 (byeong, bottles)."
+    }
+   ]
+  },
+  {
+   "id": "t-07-b",
+   "code": "07-B",
+   "kind": "phrases",
+   "chapter": 7,
+   "page": 59,
+   "title": "Phrases 5–8",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-07-b/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-07-b.mp3",
+   "duration": 45.15,
+   "chapter_en": "Shopping & Tax Refund",
+   "chapter_ko": "쇼핑·택스리펀",
+   "phrases": [
+    {
+     "no": 5,
+     "hangul": "이거 살게요.",
+     "romanization": "i-geo sal-ge-yo",
+     "english": "I'll take this one.",
+     "tip": "Or simply: 이거 주세요 (i-geo ju-se-yo, this one please)."
+    },
+    {
+     "no": 6,
+     "hangul": "선물 포장해 주세요.",
+     "romanization": "seon-mul po-jang-hae ju-se-yo",
+     "english": "Gift wrap, please.",
+     "tip": "선물 (seon-mul) = gift; 포장 (po-jang) = wrapping."
+    },
+    {
+     "no": 7,
+     "hangul": "환불돼요?",
+     "romanization": "hwan-bul-dwae-yo?",
+     "english": "Can I get a refund?",
+     "tip": "Bring the receipt and leave the tags on."
+    },
+    {
+     "no": 8,
+     "hangul": "교환하고 싶어요.",
+     "romanization": "gyo-hwan-ha-go si-peo-yo",
+     "english": "I'd like to exchange this.",
+     "tip": "교환 (gyo-hwan) = exchange, 환불 (hwan-bul) = refund."
+    }
+   ]
+  },
+  {
+   "id": "t-07-c",
+   "code": "07-C",
+   "kind": "phrases",
+   "chapter": 7,
+   "page": 60,
+   "title": "Phrases 9–12",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-07-c/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-07-c.mp3",
+   "duration": 50.0,
+   "chapter_en": "Shopping & Tax Refund",
+   "chapter_ko": "쇼핑·택스리펀",
+   "phrases": [
+    {
+     "no": 9,
+     "hangul": "영수증 여기 있어요.",
+     "romanization": "yeong-su-jeung yeo-gi i-sseo-yo",
+     "english": "Here is my receipt.",
+     "tip": "Keep it safe — most shops ask for the receipt for a refund."
+    },
+    {
+     "no": 10,
+     "hangul": "택스리펀드 돼요?",
+     "romanization": "taek-seu-ri-peon-deu dwae-yo?",
+     "english": "Is tax refund available?",
+     "tip": "Look for the Tax Refund sign; bring your passport."
+    },
+    {
+     "no": 11,
+     "hangul": "면세점이 어디예요?",
+     "romanization": "myeon-se-jeom-i eo-di-ye-yo?",
+     "english": "Where is the duty-free shop?",
+     "tip": "Take your passport and flight details to duty-free shops."
+    },
+    {
+     "no": 12,
+     "hangul": "여권 여기 있어요.",
+     "romanization": "yeo-gwon yeo-gi i-sseo-yo",
+     "english": "Here's my passport.",
+     "tip": "Duty-free and tax-refund counters always ask for your 여권 (yeo-gwon, passport)."
+    }
+   ]
+  },
+  {
+   "id": "t-07-d",
+   "code": "07-D",
+   "kind": "phrases",
+   "chapter": 7,
+   "page": 61,
+   "title": "Phrases 13–16",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-07-d/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-07-d.mp3",
+   "duration": 51.59,
+   "chapter_en": "Shopping & Tax Refund",
+   "chapter_ko": "쇼핑·택스리펀",
+   "phrases": [
+    {
+     "no": 13,
+     "hangul": "이게 최저가예요?",
+     "romanization": "i-ge choe-jeo-ga-ye-yo?",
+     "english": "Is this the lowest price?",
+     "tip": "Plain shops have fixed prices."
+    },
+    {
+     "no": 14,
+     "hangul": "좀 깎아 주세요.",
+     "romanization": "jom kka-kka ju-se-yo",
+     "english": "Could you give me a discount?",
+     "tip": "Markets only — with a smile."
+    },
+    {
+     "no": 15,
+     "hangul": "선물용 봉투 있어요?",
+     "romanization": "seon-mul-yong bong-tu i-sseo-yo?",
+     "english": "Do you have a gift bag?",
+     "tip": "선물용 (seon-mul-yong) = for a gift; 봉투 (bong-tu) = bag."
+    },
+    {
+     "no": 16,
+     "hangul": "환전소가 어디예요?",
+     "romanization": "hwan-jeon-so-ga eo-di-ye-yo?",
+     "english": "Where is the currency exchange?",
+     "tip": "환전 (hwan-jeon) = currency exchange; look for the 환전소 (hwan-jeon-so) sign."
+    }
+   ]
+  },
+  {
+   "id": "t-07-dlg",
+   "code": "07-DLG",
+   "kind": "dialogue",
+   "chapter": 7,
+   "page": 64,
+   "title": "Mini role-play dialogue",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-07-dlg/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-07-dlg.mp3",
+   "duration": 77.79,
+   "chapter_en": "Shopping & Tax Refund",
+   "dialogue": [
+    {
+     "who": "A",
+     "hangul": "이거 얼마예요?",
+     "romanization": "i-geo eol-ma-ye-yo?",
+     "english": "How much is this?"
+    },
+    {
+     "who": "B",
+     "hangul": "이만 원입니다.",
+     "romanization": "i-man won-im-ni-da.",
+     "english": "It's 20,000 won."
+    },
+    {
+     "who": "A",
+     "hangul": "이거 살게요. 택스리펀드 돼요?",
+     "romanization": "i-geo sal-ge-yo. taek-seu-ri-peon-deu dwae-yo?",
+     "english": "I'll take this one. Is tax refund available?"
+    },
+    {
+     "who": "B",
+     "hangul": "네, 여권 주세요.",
+     "romanization": "ne, yeo-gwon ju-se-yo.",
+     "english": "Yes, your passport please."
+    },
+    {
+     "who": "A",
+     "hangul": "여권 여기 있어요.",
+     "romanization": "yeo-gwon yeo-gi i-sseo-yo.",
+     "english": "Here is my passport."
+    },
+    {
+     "who": "B",
+     "hangul": "여기 영수증입니다.",
+     "romanization": "yeo-gi yeong-su-jeung-im-ni-da.",
+     "english": "Here is your receipt."
+    },
+    {
+     "who": "A",
+     "hangul": "감사합니다.",
+     "romanization": "gam-sa-ham-ni-da.",
+     "english": "Thank you."
+    }
+   ]
+  },
+  {
+   "id": "t-08-a",
+   "code": "08-A",
+   "kind": "phrases",
+   "chapter": 8,
+   "page": 66,
+   "title": "Phrases 1–4",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-08-a/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-08-a.mp3",
+   "duration": 50.53,
+   "chapter_en": "Palaces, K-Pop & Sightseeing",
+   "chapter_ko": "궁궐·관광·K-Pop",
+   "phrases": [
+    {
+     "no": 1,
+     "hangul": "경복궁 입장권 두 장 주세요.",
+     "romanization": "gyeong-bok-gung ip-jang-gwon du jang ju-se-yo",
+     "english": "Two tickets to Gyeongbokgung, please.",
+     "tip": "Gyeongbokgung is closed on Tuesdays; hanbok wearers enter free."
+    },
+    {
+     "no": 2,
+     "hangul": "몇 시에 열어요?",
+     "romanization": "myeot si-e yeo-reo-yo?",
+     "english": "What time do you open?",
+     "tip": "Add the place: 궁궐 (gung-gwol, palace) or 박물관 (bang-mul-gwan, museum)."
+    },
+    {
+     "no": 3,
+     "hangul": "몇 시에 닫아요?",
+     "romanization": "myeot si-e da-da-yo?",
+     "english": "What time do you close?",
+     "tip": "Last entry is often 30–60 minutes before closing."
+    },
+    {
+     "no": 4,
+     "hangul": "한복 대여 얼마예요?",
+     "romanization": "han-bok dae-yeo eol-ma-ye-yo?",
+     "english": "How much is hanbok rental?",
+     "tip": "Shops near the palace often include a simple hairstyle."
+    }
+   ]
+  },
+  {
+   "id": "t-08-b",
+   "code": "08-B",
+   "kind": "phrases",
+   "chapter": 8,
+   "page": 67,
+   "title": "Phrases 5–8",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-08-b/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-08-b.mp3",
+   "duration": 50.16,
+   "chapter_en": "Palaces, K-Pop & Sightseeing",
+   "chapter_ko": "궁궐·관광·K-Pop",
+   "phrases": [
+    {
+     "no": 5,
+     "hangul": "사진 찍어 주세요.",
+     "romanization": "sa-jin jji-geo ju-se-yo",
+     "english": "Could you take a photo of me?",
+     "tip": "Offer in return: 제가 찍어 드릴게요 (je-ga jjik-eo deu-ril-ge-yo, I'll take yours)."
+    },
+    {
+     "no": 6,
+     "hangul": "같이 찍어도 돼요?",
+     "romanization": "ga-chi jji-geo-do dwae-yo?",
+     "english": "Can I take a photo with you?",
+     "tip": "Ask first — most people say yes with a smile."
+    },
+    {
+     "no": 7,
+     "hangul": "여기서 사진 찍어도 돼요?",
+     "romanization": "yeo-gi-seo sa-jin jji-geo-do dwae-yo?",
+     "english": "Can I take photos here?",
+     "tip": "Watch for 사진 금지 (sa-jin geum-ji, no photos) signs in halls."
+    },
+    {
+     "no": 8,
+     "hangul": "굿즈는 어디서 사요?",
+     "romanization": "gut-jeu-neun eo-di-seo sa-yo?",
+     "english": "Where can I buy merchandise?",
+     "tip": "굿즈 (gut-jeu) = goods and merch; 기념품 (gi-nyeom-pum) = souvenirs."
+    }
+   ]
+  },
+  {
+   "id": "t-08-c",
+   "code": "08-C",
+   "kind": "phrases",
+   "chapter": 8,
+   "page": 68,
+   "title": "Phrases 9–12",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-08-c/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-08-c.mp3",
+   "duration": 48.15,
+   "chapter_en": "Palaces, K-Pop & Sightseeing",
+   "chapter_ko": "궁궐·관광·K-Pop",
+   "phrases": [
+    {
+     "no": 9,
+     "hangul": "오늘 공연 있어요?",
+     "romanization": "o-neul gong-yeon i-sseo-yo?",
+     "english": "Is there a show today?",
+     "tip": "공연 (gong-yeon) = a show or performance."
+    },
+    {
+     "no": 10,
+     "hangul": "포토카드 있어요?",
+     "romanization": "po-to-ka-deu i-sseo-yo?",
+     "english": "Do you have photocards?",
+     "tip": "Album shops often give 포토카드 (po-to-ka-deu) with purchases — ask about POB (pre-order benefits)."
+    },
+    {
+     "no": 11,
+     "hangul": "줄이 어디예요?",
+     "romanization": "ju-ri eo-di-ye-yo?",
+     "english": "Where is the line?",
+     "tip": "줄 (jul) = the line or queue."
+    },
+    {
+     "no": 12,
+     "hangul": "얼마나 기다려요?",
+     "romanization": "eol-ma-na gi-da-ryeo-yo?",
+     "english": "How long is the wait?",
+     "tip": "A quick answer: 삼십 분 (sam-sip bun, 30 minutes)."
+    }
+   ]
+  },
+  {
+   "id": "t-08-d",
+   "code": "08-D",
+   "kind": "phrases",
+   "chapter": 8,
+   "page": 69,
+   "title": "Phrases 13–16",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-08-d/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-08-d.mp3",
+   "duration": 52.06,
+   "chapter_en": "Palaces, K-Pop & Sightseeing",
+   "chapter_ko": "궁궐·관광·K-Pop",
+   "phrases": [
+    {
+     "no": 13,
+     "hangul": "투어 안내 있어요?",
+     "romanization": "tu-eo an-nae i-sseo-yo?",
+     "english": "Is there a guided tour?",
+     "tip": "Palaces run free guided tours — check times at the entrance."
+    },
+    {
+     "no": 14,
+     "hangul": "이 근처에 가볼 만한 곳 있어요?",
+     "romanization": "i geun-cheo-e ga-bol man-han got i-sseo-yo?",
+     "english": "Any good places to visit near here?",
+     "tip": "Add 근처 (geun-cheo, nearby) to ask about anything close by."
+    },
+    {
+     "no": 15,
+     "hangul": "입장료가 얼마예요?",
+     "romanization": "ip-jang-ryo-ga eol-ma-ye-yo?",
+     "english": "How much is admission?",
+     "tip": "입장료 (ip-jang-ryo) = admission fee; 무료 (mu-ryo) = free."
+    },
+    {
+     "no": 16,
+     "hangul": "여기서 기다리면 돼요?",
+     "romanization": "yeo-gi-seo gi-da-ri-myeon dwae-yo?",
+     "english": "Should I wait here?",
+     "tip": "기다리다 (gi-da-ri-da) = to wait."
+    }
+   ]
+  },
+  {
+   "id": "t-08-dlg",
+   "code": "08-DLG",
+   "kind": "dialogue",
+   "chapter": 8,
+   "page": 72,
+   "title": "Mini role-play dialogue",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-08-dlg/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-08-dlg.mp3",
+   "duration": 78.27,
+   "chapter_en": "Palaces, K-Pop & Sightseeing",
+   "dialogue": [
+    {
+     "who": "A",
+     "hangul": "안녕하세요. 경복궁 입장권 두 장 주세요.",
+     "romanization": "an-nyeong-ha-se-yo. gyeong-bok-gung ip-jang-gwon du jang ju-se-yo.",
+     "english": "Hello. Two tickets to Gyeongbokgung, please."
+    },
+    {
+     "who": "B",
+     "hangul": "성인 두 분이세요?",
+     "romanization": "seong-in du bun-i-se-yo?",
+     "english": "Two adults?"
+    },
+    {
+     "who": "A",
+     "hangul": "네. 몇 시에 닫아요?",
+     "romanization": "ne. myeot si-e da-da-yo?",
+     "english": "Yes. What time do you close?"
+    },
+    {
+     "who": "B",
+     "hangul": "여섯 시에 닫아요.",
+     "romanization": "yeo-seot si-e da-da-yo.",
+     "english": "We close at six."
+    },
+    {
+     "who": "A",
+     "hangul": "투어 안내 있어요?",
+     "romanization": "tu-eo an-nae i-sseo-yo?",
+     "english": "Is there a guided tour?"
+    },
+    {
+     "who": "B",
+     "hangul": "네, 오전 열 시에 있어요.",
+     "romanization": "ne, o-jeon yeol si-e i-sseo-yo.",
+     "english": "Yes, at 10 a.m."
+    },
+    {
+     "who": "A",
+     "hangul": "감사합니다.",
+     "romanization": "gam-sa-ham-ni-da.",
+     "english": "Thank you."
+    }
+   ]
+  },
+  {
+   "id": "t-09-a",
+   "code": "09-A",
+   "kind": "phrases",
+   "chapter": 9,
+   "page": 74,
+   "title": "Phrases 1–4",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-09-a/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-09-a.mp3",
+   "duration": 48.13,
+   "chapter_en": "Pharmacy, Clinic & Emergency",
+   "chapter_ko": "병원·약국·긴급",
+   "phrases": [
+    {
+     "no": 1,
+     "hangul": "약국이 어디예요?",
+     "romanization": "yak-guk-i eo-di-ye-yo?",
+     "english": "Where is a pharmacy?",
+     "tip": "Look for a green 약 (yak, medicine) sign — every pharmacy has one."
+    },
+    {
+     "no": 2,
+     "hangul": "두통약 있어요?",
+     "romanization": "du-tong-yak i-sseo-yo?",
+     "english": "Do you have headache medicine?",
+     "tip": "두통 (du-tong) = headache; add 약 (yak, medicine) to any symptom."
+    },
+    {
+     "no": 3,
+     "hangul": "감기약 주세요.",
+     "romanization": "gam-gi-yak ju-se-yo",
+     "english": "Cold medicine, please.",
+     "tip": "감기 (gam-gi) = a cold; 감기약 (gam-gi-yak) = cold medicine."
+    },
+    {
+     "no": 4,
+     "hangul": "배가 아파요.",
+     "romanization": "bae-ga a-pa-yo",
+     "english": "My stomach hurts.",
+     "tip": "배 (bae) = stomach; 아파요 (a-pa-yo) = it hurts."
+    }
+   ]
+  },
+  {
+   "id": "t-09-b",
+   "code": "09-B",
+   "kind": "phrases",
+   "chapter": 9,
+   "page": 75,
+   "title": "Phrases 5–8",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-09-b/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-09-b.mp3",
+   "duration": 48.35,
+   "chapter_en": "Pharmacy, Clinic & Emergency",
+   "chapter_ko": "병원·약국·긴급",
+   "phrases": [
+    {
+     "no": 5,
+     "hangul": "열이 있어요.",
+     "romanization": "yeo-ri i-sseo-yo",
+     "english": "I have a fever.",
+     "tip": "The pharmacist may ask: 열이 있으세요? (yeo-ri i-sseu-se-yo?, do you have a fever?)"
+    },
+    {
+     "no": 6,
+     "hangul": "머리가 아파요.",
+     "romanization": "meo-ri-ga a-pa-yo",
+     "english": "I have a headache.",
+     "tip": "Swap 머리 (meo-ri, head) for 배 (bae, stomach) or 목 (mok, throat)."
+    },
+    {
+     "no": 7,
+     "hangul": "설사를 해요.",
+     "romanization": "seol-sa-reul hae-yo",
+     "english": "I have diarrhea.",
+     "tip": "설사 (seol-sa) = diarrhea; say it and point to your stomach."
+    },
+    {
+     "no": 8,
+     "hangul": "언제 먹어요?",
+     "romanization": "eon-je meo-geo-yo?",
+     "english": "When do I take it?",
+     "tip": "Dosing: 식후 (si-khu, after meals), 식전 (sik-jeon, before meals)."
+    }
+   ]
+  },
+  {
+   "id": "t-09-c",
+   "code": "09-C",
+   "kind": "phrases",
+   "chapter": 9,
+   "page": 76,
+   "title": "Phrases 9–12",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-09-c/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-09-c.mp3",
+   "duration": 51.9,
+   "chapter_en": "Pharmacy, Clinic & Emergency",
+   "chapter_ko": "병원·약국·긴급",
+   "phrases": [
+    {
+     "no": 9,
+     "hangul": "하루에 몇 번 먹어요?",
+     "romanization": "ha-ru-e myeot beon meo-geo-yo?",
+     "english": "How many times a day do I take it?",
+     "tip": "하루 (ha-ru) = one day; 몇 번 (myeot beon) = how many times."
+    },
+    {
+     "no": 10,
+     "hangul": "여기 아파요.",
+     "romanization": "yeo-gi a-pa-yo",
+     "english": "It hurts here.",
+     "tip": "Point to the spot — understood everywhere."
+    },
+    {
+     "no": 11,
+     "hangul": "병원에 가야 해요?",
+     "romanization": "byeong-won-e ga-ya hae-yo?",
+     "english": "Do I need to go to a hospital?",
+     "tip": "For emergencies dial 119 — interpretation help is available."
+    },
+    {
+     "no": 12,
+     "hangul": "진료 예약하고 싶어요.",
+     "romanization": "jin-ryo ye-yak-ha-go si-peo-yo",
+     "english": "I'd like to make an appointment.",
+     "tip": "Big hospitals have international clinics with English."
+    }
+   ]
+  },
+  {
+   "id": "t-09-d",
+   "code": "09-D",
+   "kind": "phrases",
+   "chapter": 9,
+   "page": 77,
+   "title": "Phrases 13–16",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-09-d/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-09-d.mp3",
+   "duration": 49.48,
+   "chapter_en": "Pharmacy, Clinic & Emergency",
+   "chapter_ko": "병원·약국·긴급",
+   "phrases": [
+    {
+     "no": 13,
+     "hangul": "도와주세요!",
+     "romanization": "do-wa-ju-se-yo!",
+     "english": "Help!",
+     "tip": "Save this one — 도와주세요 (do-wa-ju-se-yo) means \"help me!\""
+    },
+    {
+     "no": 14,
+     "hangul": "여권을 잃어버렸어요.",
+     "romanization": "yeo-gwo-neul i-reo-beo-ryeot-seo-yo",
+     "english": "I lost my passport.",
+     "tip": "Report to the police (112) and contact your embassy."
+    },
+    {
+     "no": 15,
+     "hangul": "경찰이 어디예요?",
+     "romanization": "gyeong-chal-i eo-di-ye-yo?",
+     "english": "Where is the police station?",
+     "tip": "경찰 (gyeong-chal) = police; the station is 경찰서 (gyeong-chal-seo)."
+    },
+    {
+     "no": 16,
+     "hangul": "구급차 불러 주세요.",
+     "romanization": "gu-geup-cha bul-leo ju-se-yo",
+     "english": "Please call an ambulance.",
+     "tip": "구급차 (gu-geup-cha) = ambulance; 불러 주세요 (bul-leo ju-se-yo) = please call."
+    }
+   ]
+  },
+  {
+   "id": "t-09-dlg",
+   "code": "09-DLG",
+   "kind": "dialogue",
+   "chapter": 9,
+   "page": 80,
+   "title": "Mini role-play dialogue",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-09-dlg/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-09-dlg.mp3",
+   "duration": 93.87,
+   "chapter_en": "Pharmacy, Clinic & Emergency",
+   "dialogue": [
+    {
+     "who": "A",
+     "hangul": "약국이 어디예요?",
+     "romanization": "yak-guk-i eo-di-ye-yo?",
+     "english": "Where is a pharmacy?"
+    },
+    {
+     "who": "B",
+     "hangul": "저기 초록색 간판이요.",
+     "romanization": "jeo-gi cho-rok-saek gan-pan-i-yo.",
+     "english": "That green sign over there."
+    },
+    {
+     "who": "A",
+     "hangul": "감사합니다.",
+     "romanization": "gam-sa-ham-ni-da.",
+     "english": "Thank you."
+    },
+    {
+     "who": "A",
+     "hangul": "감기약 주세요. 열이 있어요.",
+     "romanization": "gam-gi-yak ju-se-yo. yeo-ri i-sseo-yo.",
+     "english": "Cold medicine, please. I have a fever."
+    },
+    {
+     "who": "B",
+     "hangul": "하루 세 번, 식후에 드세요.",
+     "romanization": "ha-ru se beon, sik-hu-e deu-se-yo.",
+     "english": "Three times a day, after meals."
+    },
+    {
+     "who": "A",
+     "hangul": "언제 먹어요?",
+     "romanization": "eon-je meo-geo-yo?",
+     "english": "When do I take it?"
+    },
+    {
+     "who": "B",
+     "hangul": "식후 삼십 분 뒤에요.",
+     "romanization": "sik-hu sam-sip bun dwi-e-yo.",
+     "english": "Thirty minutes after meals."
+    },
+    {
+     "who": "A",
+     "hangul": "감사합니다.",
+     "romanization": "gam-sa-ham-ni-da.",
+     "english": "Thank you."
+    }
+   ]
+  },
+  {
+   "id": "t-10-a",
+   "code": "10-A",
+   "kind": "phrases",
+   "chapter": 10,
+   "page": 82,
+   "title": "Phrases 1–4",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-10-a/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-10-a.mp3",
+   "duration": 47.3,
+   "chapter_en": "Numbers, Money & Tipping",
+   "chapter_ko": "숫자·계산·팁",
+   "phrases": [
+    {
+     "no": 1,
+     "hangul": "얼마예요?",
+     "romanization": "eol-ma-ye-yo?",
+     "english": "How much is it?",
+     "tip": "Listen for 만 (man, 10,000) and 천 (cheon, 1,000)."
+    },
+    {
+     "no": 2,
+     "hangul": "모두 얼마예요?",
+     "romanization": "mo-du eol-ma-ye-yo?",
+     "english": "How much is it altogether?",
+     "tip": "모두 (mo-du) = all together; add it when you buy several things."
+    },
+    {
+     "no": 3,
+     "hangul": "이거 만 원이에요?",
+     "romanization": "i-geo man-won-i-e-yo?",
+     "english": "Is this 10,000 won?",
+     "tip": "Repeat the price you heard to be sure."
+    },
+    {
+     "no": 4,
+     "hangul": "삼만 오천 원입니다.",
+     "romanization": "sam-man o-cheon-won-im-ni-da",
+     "english": "It's 35,000 won.",
+     "tip": "만 (man) = 10,000; 오천 (o-cheon) = 5,000."
+    }
+   ]
+  },
+  {
+   "id": "t-10-b",
+   "code": "10-B",
+   "kind": "phrases",
+   "chapter": 10,
+   "page": 83,
+   "title": "Phrases 5–8",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-10-b/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-10-b.mp3",
+   "duration": 50.02,
+   "chapter_en": "Numbers, Money & Tipping",
+   "chapter_ko": "숫자·계산·팁",
+   "phrases": [
+    {
+     "no": 5,
+     "hangul": "잔돈 좀 주세요.",
+     "romanization": "jan-don jom ju-se-yo",
+     "english": "Could I get some change?",
+     "tip": "잔돈 (jan-don) = small change; 거스름돈 (geo-seu-reum-don) = change from a bill."
+    },
+    {
+     "no": 6,
+     "hangul": "나눠서 계산할게요.",
+     "romanization": "na-nwo-seo gye-san-hal-ge-yo",
+     "english": "We'll pay separately.",
+     "tip": "나눠서 (na-nwo-seo) = split; 계산 (gye-san) = paying."
+    },
+    {
+     "no": 7,
+     "hangul": "계산은 카운터에서 해요?",
+     "romanization": "gye-san-eun ka-un-teo-e-seo hae-yo?",
+     "english": "Do we pay at the counter?",
+     "tip": "카운터 (ka-un-teo) = the counter; often a sign says 계산 (gye-san, pay here)."
+    },
+    {
+     "no": 8,
+     "hangul": "봉사료가 포함돼 있어요?",
+     "romanization": "bong-sa-ryo-ga po-ham-dwae i-sseo-yo?",
+     "english": "Is the service charge included?",
+     "tip": "A few upscale places add 10% — otherwise there is no tipping."
+    }
+   ]
+  },
+  {
+   "id": "t-10-c",
+   "code": "10-C",
+   "kind": "phrases",
+   "chapter": 10,
+   "page": 84,
+   "title": "Phrases 9–12",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-10-c/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-10-c.mp3",
+   "duration": 48.36,
+   "chapter_en": "Numbers, Money & Tipping",
+   "chapter_ko": "숫자·계산·팁",
+   "phrases": [
+    {
+     "no": 9,
+     "hangul": "영수증 주세요.",
+     "romanization": "yeong-su-jeung ju-se-yo",
+     "english": "Receipt, please.",
+     "tip": "You will hear: 영수증 필요하세요? (yeong-su-jeung pil-yo-ha-se-yo?, do you need a receipt?)"
+    },
+    {
+     "no": 10,
+     "hangul": "거스름돈은 가지세요.",
+     "romanization": "geo-seu-reum-do-neun ga-ji-se-yo",
+     "english": "Keep the change.",
+     "tip": "Not a tip culture — nice for taxis and delivery."
+    },
+    {
+     "no": 11,
+     "hangul": "좀 비싸요.",
+     "romanization": "jom bi-ssa-yo",
+     "english": "It's a bit expensive.",
+     "tip": "비싸요 (bi-ssa-yo) = expensive; 싸요 (ssa-yo) = cheap."
+    },
+    {
+     "no": 12,
+     "hangul": "더 싼 거 있어요?",
+     "romanization": "deo ssan geo i-sseo-yo?",
+     "english": "Do you have a cheaper one?",
+     "tip": "싼 (ssan) = cheap — the same word from 싸요 (ssa-yo)."
+    }
+   ]
+  },
+  {
+   "id": "t-10-d",
+   "code": "10-D",
+   "kind": "phrases",
+   "chapter": 10,
+   "page": 85,
+   "title": "Phrases 13–16",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-10-d/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-10-d.mp3",
+   "duration": 45.61,
+   "chapter_en": "Numbers, Money & Tipping",
+   "chapter_ko": "숫자·계산·팁",
+   "phrases": [
+    {
+     "no": 13,
+     "hangul": "카드로 계산할게요.",
+     "romanization": "ka-deu-ro gye-san-hal-ge-yo",
+     "english": "I'll pay by card.",
+     "tip": "The question you will hear: 카드로 드릴까요? (ka-deu-ro deu-ril-kka-yo?, by card?)"
+    },
+    {
+     "no": 14,
+     "hangul": "팁은 안 줘도 돼요?",
+     "romanization": "ti-beun an jwo-do dwae-yo?",
+     "english": "Don't I need to tip?",
+     "tip": "In Korea: no. A bow and a thank-you is the tip."
+    },
+    {
+     "no": 15,
+     "hangul": "현금으로 낼게요.",
+     "romanization": "hyeon-geu-meu-ro nael-ge-yo",
+     "english": "I'll pay in cash.",
+     "tip": "현금 (hyeon-geum) = cash; 낼게요 (nael-ge-yo) = I will pay."
+    },
+    {
+     "no": 16,
+     "hangul": "제가 낼게요.",
+     "romanization": "je-ga nael-ge-yo",
+     "english": "This one is on me.",
+     "tip": "제가 (je-ga) = I; 낼게요 (nael-ge-yo) = will pay — the friendly way to treat someone."
+    }
+   ]
+  },
+  {
+   "id": "t-10-dlg",
+   "code": "10-DLG",
+   "kind": "dialogue",
+   "chapter": 10,
+   "page": 88,
+   "title": "Mini role-play dialogue",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-10-dlg/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-10-dlg.mp3",
+   "duration": 81.98,
+   "chapter_en": "Numbers, Money & Tipping",
+   "dialogue": [
+    {
+     "who": "A",
+     "hangul": "모두 얼마예요?",
+     "romanization": "mo-du eol-ma-ye-yo?",
+     "english": "How much is it altogether?"
+    },
+    {
+     "who": "B",
+     "hangul": "삼만 오천 원입니다.",
+     "romanization": "sam-man o-cheon won-im-ni-da.",
+     "english": "It's 35,000 won."
+    },
+    {
+     "who": "A",
+     "hangul": "카드로 계산할게요.",
+     "romanization": "ka-deu-ro gye-san-hal-ge-yo.",
+     "english": "I'll pay by card."
+    },
+    {
+     "who": "B",
+     "hangul": "네, 여기 카드 넣어 주세요.",
+     "romanization": "ne, yeo-gi ka-deu neo-eo ju-se-yo.",
+     "english": "Yes, please insert your card here."
+    },
+    {
+     "who": "A",
+     "hangul": "영수증 주세요.",
+     "romanization": "yeong-su-jeung ju-se-yo.",
+     "english": "Receipt, please."
+    },
+    {
+     "who": "B",
+     "hangul": "여기 있습니다.",
+     "romanization": "yeo-gi i-sseum-ni-da.",
+     "english": "Here it is."
+    },
+    {
+     "who": "A",
+     "hangul": "감사합니다. 팁은 안 줘도 돼요?",
+     "romanization": "gam-sa-ham-ni-da. ti-beun an jwo-do dwae-yo?",
+     "english": "Thank you. Don't I need to tip?"
+    },
+    {
+     "who": "B",
+     "hangul": "네, 괜찮아요.",
+     "romanization": "ne, gwaen-chan-a-yo.",
+     "english": "No, it's fine."
+    }
+   ]
+  },
+  {
+   "id": "t-11-a",
+   "code": "11-A",
+   "kind": "phrases",
+   "chapter": 11,
+   "page": 90,
+   "title": "Phrases 1–4",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-11-a/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-11-a.mp3",
+   "duration": 45.4,
+   "chapter_en": "Manners & Polite Words",
+   "chapter_ko": "매너·인사·도움",
+   "phrases": [
+    {
+     "no": 1,
+     "hangul": "처음 뵙겠습니다.",
+     "romanization": "cheo-eum boep-get-sseum-ni-da",
+     "english": "Nice to meet you.",
+     "tip": "Said with a slight bow at a first meeting."
+    },
+    {
+     "no": 2,
+     "hangul": "감사합니다.",
+     "romanization": "gam-sa-ham-ni-da",
+     "english": "Thank you.",
+     "tip": "The standard \"thank you\" — a nod adds warmth."
+    },
+    {
+     "no": 3,
+     "hangul": "고맙습니다.",
+     "romanization": "go-map-sseum-ni-da",
+     "english": "Thanks.",
+     "tip": "Softer and warmer; just as common."
+    },
+    {
+     "no": 4,
+     "hangul": "죄송합니다.",
+     "romanization": "joe-song-ham-ni-da",
+     "english": "I'm sorry.",
+     "tip": "Standard polite apology."
+    }
+   ]
+  },
+  {
+   "id": "t-11-b",
+   "code": "11-B",
+   "kind": "phrases",
+   "chapter": 11,
+   "page": 91,
+   "title": "Phrases 5–8",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-11-b/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-11-b.mp3",
+   "duration": 47.25,
+   "chapter_en": "Manners & Polite Words",
+   "chapter_ko": "매너·인사·도움",
+   "phrases": [
+    {
+     "no": 5,
+     "hangul": "괜찮아요.",
+     "romanization": "gwaen-chan-a-yo",
+     "english": "It's okay / I'm fine.",
+     "tip": "All-purpose: \"I'm fine\", \"no thanks\", \"it's okay\"."
+    },
+    {
+     "no": 6,
+     "hangul": "잠시만요.",
+     "romanization": "jam-si-man-yo",
+     "english": "One moment, please.",
+     "tip": "Also to squeeze past someone politely."
+    },
+    {
+     "no": 7,
+     "hangul": "저기요.",
+     "romanization": "jeo-gi-yo",
+     "english": "Excuse me! (calling someone)",
+     "tip": "To call a waiter or ask a stranger."
+    },
+    {
+     "no": 8,
+     "hangul": "네, 알겠습니다.",
+     "romanization": "ne, al-get-sseum-ni-da",
+     "english": "Yes, got it.",
+     "tip": "Use it after instructions: 알겠습니다 (al-get-sseum-ni-da, understood)."
+    }
+   ]
+  },
+  {
+   "id": "t-11-c",
+   "code": "11-C",
+   "kind": "phrases",
+   "chapter": 11,
+   "page": 92,
+   "title": "Phrases 9–12",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-11-c/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-11-c.mp3",
+   "duration": 52.49,
+   "chapter_en": "Manners & Polite Words",
+   "chapter_ko": "매너·인사·도움",
+   "phrases": [
+    {
+     "no": 9,
+     "hangul": "아니요, 괜찮아요.",
+     "romanization": "a-ni-yo, gwaen-chan-a-yo",
+     "english": "No, thank you.",
+     "tip": "Polite refusal."
+    },
+    {
+     "no": 10,
+     "hangul": "한국어를 잘 못해요.",
+     "romanization": "han-gu-geo-reul jal mo-tae-yo",
+     "english": "I don't speak Korean well.",
+     "tip": "Said as 모태요 (mo-tae-yo) — the ㅎ sound nearly disappears."
+    },
+    {
+     "no": 11,
+     "hangul": "영어로 말해 주세요.",
+     "romanization": "yeong-eo-ro mal-hae ju-se-yo",
+     "english": "Please speak in English.",
+     "tip": "영어 (yeong-eo) = English; 로 (ro) = in."
+    },
+    {
+     "no": 12,
+     "hangul": "천천히 말해 주세요.",
+     "romanization": "cheon-cheon-hi mal-hae ju-se-yo",
+     "english": "Please speak slowly.",
+     "tip": "천천히 (cheon-cheon-hi) = slowly."
+    }
+   ]
+  },
+  {
+   "id": "t-11-d",
+   "code": "11-D",
+   "kind": "phrases",
+   "chapter": 11,
+   "page": 93,
+   "title": "Phrases 13–16",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-11-d/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-11-d.mp3",
+   "duration": 52.69,
+   "chapter_en": "Manners & Polite Words",
+   "chapter_ko": "매너·인사·도움",
+   "phrases": [
+    {
+     "no": 13,
+     "hangul": "다시 한번 말해 주세요.",
+     "romanization": "da-si han-beon mal-hae ju-se-yo",
+     "english": "Could you say that again?",
+     "tip": "다시 (da-si) = again; 한번 (han-beon) = one time."
+    },
+    {
+     "no": 14,
+     "hangul": "화장실 좀 써도 돼요?",
+     "romanization": "hwa-jang-sil jom sseo-do dwae-yo?",
+     "english": "May I use the restroom?",
+     "tip": "Café restroom codes are often on the receipt."
+    },
+    {
+     "no": 15,
+     "hangul": "한국 음식 정말 맛있어요.",
+     "romanization": "han-guk eum-sik jeong-mal ma-si-sseo-yo",
+     "english": "Korean food is really delicious.",
+     "tip": "A compliment that always lands well."
+    },
+    {
+     "no": 16,
+     "hangul": "잘 먹겠습니다.",
+     "romanization": "jal meok-get-sseum-ni-da",
+     "english": "Enjoy your meal — said before eating.",
+     "tip": "After eating: 잘 먹었습니다 (jal meo-geot-sseum-ni-da)."
+    }
+   ]
+  },
+  {
+   "id": "t-11-dlg",
+   "code": "11-DLG",
+   "kind": "dialogue",
+   "chapter": 11,
+   "page": 96,
+   "title": "Mini role-play dialogue",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-11-dlg/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-11-dlg.mp3",
+   "duration": 88.09,
+   "chapter_en": "Manners & Polite Words",
+   "dialogue": [
+    {
+     "who": "A",
+     "hangul": "저기요, 한국어를 잘 못해요. 천천히 말해 주세요.",
+     "romanization": "jeo-gi-yo, han-gu-geo-reul jal mo-tae-yo. cheon-cheon-hi mal-hae ju-se-yo.",
+     "english": "Excuse me, I don't speak Korean well. Please speak slowly."
+    },
+    {
+     "who": "B",
+     "hangul": "네, 괜찮아요. 어디에 가세요?",
+     "romanization": "ne, gwaen-chan-a-yo. eo-di-e ga-se-yo?",
+     "english": "Sure. Where are you going?"
+    },
+    {
+     "who": "A",
+     "hangul": "다시 한번 말해 주세요.",
+     "romanization": "da-si han-beon mal-hae ju-se-yo.",
+     "english": "Could you say that again?"
+    },
+    {
+     "who": "B",
+     "hangul": "어디에 가세요?",
+     "romanization": "eo-di-e ga-se-yo?",
+     "english": "Where are you going?"
+    },
+    {
+     "who": "A",
+     "hangul": "지하철역에 가요. 감사합니다.",
+     "romanization": "ji-ha-cheol-yeok-e ga-yo. gam-sa-ham-ni-da.",
+     "english": "I'm going to the subway station. Thank you."
+    },
+    {
+     "who": "B",
+     "hangul": "아닙니다. 즐거운 여행 되세요!",
+     "romanization": "a-nip-ni-da. jeul-geo-un yeo-haeng doe-se-yo!",
+     "english": "You're welcome. Have a nice trip!"
+    }
+   ]
+  },
+  {
+   "id": "t-12a",
+   "code": "12-A",
+   "kind": "roleplay",
+   "chapter": null,
+   "page": 98,
+   "title": "At the Immigration Desk",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-12a/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-12a.mp3",
+   "duration": 82.14,
+   "dialogue": [
+    {
+     "who": "B",
+     "hangul": "여권 주세요.",
+     "romanization": "yeo-gwon ju-se-yo.",
+     "english": "Passport, please."
+    },
+    {
+     "who": "A",
+     "hangul": "여권입니다.",
+     "romanization": "yeo-gwon-im-ni-da.",
+     "english": "Here is my passport."
+    },
+    {
+     "who": "B",
+     "hangul": "무슨 일로 오셨어요?",
+     "romanization": "mu-seun il-lo o-syeo-sseo-yo?",
+     "english": "What is the purpose of your visit?"
+    },
+    {
+     "who": "A",
+     "hangul": "관광하러 왔어요.",
+     "romanization": "gwan-gwang-ha-reo wa-sseo-yo.",
+     "english": "I am here for sightseeing."
+    },
+    {
+     "who": "B",
+     "hangul": "얼마나 있을 거예요?",
+     "romanization": "eol-ma-na i-sseul geo-ye-yo?",
+     "english": "How long will you stay?"
+    },
+    {
+     "who": "A",
+     "hangul": "일주일 동안 있을 거예요.",
+     "romanization": "il-ju-il dong-an i-sseul geo-ye-yo.",
+     "english": "I will stay for one week."
+    },
+    {
+     "who": "B",
+     "hangul": "어디에 묵을 거예요?",
+     "romanization": "eo-di-e muk-eul geo-ye-yo?",
+     "english": "Where will you stay?"
+    },
+    {
+     "who": "A",
+     "hangul": "호텔에 묵을 거예요.",
+     "romanization": "ho-te-re muk-eul geo-ye-yo.",
+     "english": "I am staying at a hotel."
+    }
+   ]
+  },
+  {
+   "id": "t-12b",
+   "code": "12-B",
+   "kind": "roleplay",
+   "chapter": null,
+   "page": 99,
+   "title": "Hotel Check-in",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-12b/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-12b.mp3",
+   "duration": 87.49,
+   "dialogue": [
+    {
+     "who": "B",
+     "hangul": "안녕하세요. 예약하셨어요?",
+     "romanization": "an-nyeong-ha-se-yo. ye-yak-ha-syeo-sseo-yo?",
+     "english": "Hello. Do you have a reservation?"
+    },
+    {
+     "who": "A",
+     "hangul": "예약했어요. 이름은 김서연입니다.",
+     "romanization": "ye-yak-haesseo-yo. i-reu-meun kim-seo-yeon-im-ni-da.",
+     "english": "I have a reservation. My name is Seoyeon Kim."
+    },
+    {
+     "who": "B",
+     "hangul": "여권 좀 주세요.",
+     "romanization": "yeo-gwon jom ju-se-yo.",
+     "english": "Your passport, please."
+    },
+    {
+     "who": "A",
+     "hangul": "여권 여기 있습니다.",
+     "romanization": "yeo-gwon yeo-gi i-sseum-ni-da.",
+     "english": "Here is my passport."
+    },
+    {
+     "who": "B",
+     "hangul": "삼박이시죠?",
+     "romanization": "sam-bak-i-si-jyo?",
+     "english": "Three nights, right?"
+    },
+    {
+     "who": "A",
+     "hangul": "네. 와이파이 비밀번호가 뭐예요?",
+     "romanization": "ne. wa-i-pa-i bi-mil-beon-ho-ga mwo-ye-yo?",
+     "english": "Yes. What's the Wi-Fi password?"
+    },
+    {
+     "who": "B",
+     "hangul": "카드에 적혀 있어요.",
+     "romanization": "ka-deu-e jeok-hyeo i-sseo-yo.",
+     "english": "It's written on the card."
+    },
+    {
+     "who": "A",
+     "hangul": "감사합니다.",
+     "romanization": "gam-sa-ham-ni-da.",
+     "english": "Thank you."
+    }
+   ]
+  },
+  {
+   "id": "t-12c",
+   "code": "12-C",
+   "kind": "roleplay",
+   "chapter": null,
+   "page": 100,
+   "title": "Taxi & Directions",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-12c/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-12c.mp3",
+   "duration": 81.07,
+   "dialogue": [
+    {
+     "who": "A",
+     "hangul": "안녕하세요. 이 주소로 가 주세요.",
+     "romanization": "an-nyeong-ha-se-yo. i ju-so-ro ga ju-se-yo.",
+     "english": "Hello. Please take me to this address."
+    },
+    {
+     "who": "B",
+     "hangul": "네, 알겠습니다.",
+     "romanization": "ne, al-get-sseum-ni-da.",
+     "english": "Sure, got it."
+    },
+    {
+     "who": "A",
+     "hangul": "얼마나 걸려요?",
+     "romanization": "eol-ma-na geol-lyeo-yo?",
+     "english": "How long does it take?"
+    },
+    {
+     "who": "B",
+     "hangul": "이십 분쯤 걸려요.",
+     "romanization": "i-sip bun-jjeum geol-lyeo-yo.",
+     "english": "About 20 minutes."
+    },
+    {
+     "who": "A",
+     "hangul": "여기서 세워 주세요.",
+     "romanization": "yeo-gi-seo se-wo ju-se-yo.",
+     "english": "Please stop here."
+    },
+    {
+     "who": "B",
+     "hangul": "만 오천 원입니다.",
+     "romanization": "man o-cheon won-im-ni-da.",
+     "english": "That is 15,000 won."
+    },
+    {
+     "who": "A",
+     "hangul": "카드로 계산할게요.",
+     "romanization": "ka-deu-ro gye-san-hal-ge-yo.",
+     "english": "I'll pay by card."
+    },
+    {
+     "who": "B",
+     "hangul": "여기 영수증이요.",
+     "romanization": "yeo-gi yeong-su-jeung-i-yo.",
+     "english": "Here is your receipt."
+    }
+   ]
+  },
+  {
+   "id": "t-12d",
+   "code": "12-D",
+   "kind": "roleplay",
+   "chapter": null,
+   "page": 101,
+   "title": "Café & Bakery",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-12d/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-12d.mp3",
+   "duration": 82.67,
+   "dialogue": [
+    {
+     "who": "B",
+     "hangul": "어서 오세요. 주문하시겠어요?",
+     "romanization": "eo-seo o-se-yo. ju-mun-ha-si-get-sseo-yo?",
+     "english": "Welcome — what can I get you?"
+    },
+    {
+     "who": "A",
+     "hangul": "아메리카노 한 잔 주세요.",
+     "romanization": "a-me-ri-ka-no han jan ju-se-yo.",
+     "english": "One americano, please."
+    },
+    {
+     "who": "B",
+     "hangul": "아이스로 드릴까요?",
+     "romanization": "a-i-seu-ro deu-ril-kka-yo?",
+     "english": "Iced?"
+    },
+    {
+     "who": "A",
+     "hangul": "네, 아이스로 주세요. 큰 사이즈로 주세요.",
+     "romanization": "ne, a-i-seu-ro ju-se-yo. keun sa-i-jeu-ro ju-se-yo.",
+     "english": "Yes, iced. A large, please."
+    },
+    {
+     "who": "B",
+     "hangul": "오천 원입니다.",
+     "romanization": "o-cheon won-im-ni-da.",
+     "english": "That is 5,000 won."
+    },
+    {
+     "who": "A",
+     "hangul": "포장해 주세요.",
+     "romanization": "po-jang-hae ju-se-yo.",
+     "english": "To go, please."
+    },
+    {
+     "who": "B",
+     "hangul": "네, 잠시만 기다려 주세요.",
+     "romanization": "ne, jam-si-man gi-da-ryeo ju-se-yo.",
+     "english": "Yes, please wait a moment."
+    },
+    {
+     "who": "A",
+     "hangul": "감사합니다.",
+     "romanization": "gam-sa-ham-ni-da.",
+     "english": "Thank you."
+    }
+   ]
+  },
+  {
+   "id": "t-12e",
+   "code": "12-E",
+   "kind": "roleplay",
+   "chapter": null,
+   "page": 102,
+   "title": "Restaurant & Allergy",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-12e/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-12e.mp3",
+   "duration": 85.3,
+   "dialogue": [
+    {
+     "who": "B",
+     "hangul": "몇 분이세요?",
+     "romanization": "myeot bun-i-se-yo?",
+     "english": "How many people?"
+    },
+    {
+     "who": "A",
+     "hangul": "두 명이요.",
+     "romanization": "du myeong-i-yo.",
+     "english": "Table for two."
+    },
+    {
+     "who": "B",
+     "hangul": "주문하시겠어요?",
+     "romanization": "ju-mun-ha-si-get-sseo-yo?",
+     "english": "What would you like to order?"
+    },
+    {
+     "who": "A",
+     "hangul": "이거 하나 주세요. 땅콩 알레르기가 있어요.",
+     "romanization": "i-geo ha-na ju-se-yo. ttang-kong al-le-reu-gi-ga i-sseo-yo.",
+     "english": "One of this, please. I have a peanut allergy."
+    },
+    {
+     "who": "B",
+     "hangul": "비빔밥이 괜찮아요. 땅콩 안 들어가요.",
+     "romanization": "bi-bim-bap-i gwaen-chan-a-yo. ttang-kong an deu-reo-ga-yo.",
+     "english": "Bibimbap is fine. There are no peanuts in it."
+    },
+    {
+     "who": "A",
+     "hangul": "안 맵게 해 주세요. 계산해 주세요.",
+     "romanization": "an maep-ge hae ju-se-yo. gye-san-hae ju-se-yo.",
+     "english": "Not spicy, please. Could I have the check?"
+    },
+    {
+     "who": "B",
+     "hangul": "네, 알겠습니다.",
+     "romanization": "ne, al-get-sseum-ni-da.",
+     "english": "Yes, got it."
+    }
+   ]
+  },
+  {
+   "id": "t-12f",
+   "code": "12-F",
+   "kind": "roleplay",
+   "chapter": null,
+   "page": 103,
+   "title": "Shopping, Tax Refund & Pharmacy",
+   "url": "https://jennypress.github.io/hangul-tiger/travel/t-12f/",
+   "audio": "https://jennypress.github.io/hangul-tiger/travel/audio/t-12f.mp3",
+   "duration": 93.85,
+   "dialogue": [
+    {
+     "who": "A",
+     "hangul": "이거 얼마예요?",
+     "romanization": "i-geo eol-ma-ye-yo?",
+     "english": "How much is this?"
+    },
+    {
+     "who": "B",
+     "hangul": "이만 원입니다.",
+     "romanization": "i-man won-im-ni-da.",
+     "english": "It's 20,000 won."
+    },
+    {
+     "who": "A",
+     "hangul": "이거 살게요. 택스리펀드 돼요?",
+     "romanization": "i-geo sal-ge-yo. taek-seu-ri-peon-deu dwae-yo?",
+     "english": "I'll take this one. Is tax refund available?"
+    },
+    {
+     "who": "B",
+     "hangul": "네, 여권 주세요.",
+     "romanization": "ne, yeo-gwon ju-se-yo.",
+     "english": "Yes, your passport please."
+    },
+    {
+     "who": "A",
+     "hangul": "여권 여기 있어요.",
+     "romanization": "yeo-gwon yeo-gi i-sseo-yo.",
+     "english": "Here is my passport."
+    },
+    {
+     "who": "B",
+     "hangul": "여기 영수증입니다.",
+     "romanization": "yeo-gi yeong-su-jeung-im-ni-da.",
+     "english": "Here is your receipt."
+    },
+    {
+     "who": "A",
+     "hangul": "감사합니다. 약국이 어디예요?",
+     "romanization": "gam-sa-ham-ni-da. yak-guk-i eo-di-ye-yo?",
+     "english": "Thank you. Where is a pharmacy?"
+    },
+    {
+     "who": "B",
+     "hangul": "저기 초록색 간판이요.",
+     "romanization": "jeo-gi cho-rok-saek gan-pan-i-yo.",
+     "english": "That green sign over there."
+    }
+   ]
+  }
+ ]
+}
